@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-29
+**Procesado:** landing de referencia artesanasenchaquira.lovable.app (leída vía subagente) y landing Brillo Propio v6 pegada por el usuario
+**Cambios:** creado OUTPUTS/2026-11-28-landing-brillo-propio-joyeria-v7-modelo-colombia.txt (ángulo Colombia: promo de Navidad, «desde tu casa aunque nunca hayas…», tono de mesa compartida, 3 bloques de beneficios, «paquete por el precio de una», garantía «sin preguntas incómodas»). Sin tocar precios ni bonos.
+
 ## 2026-11-28 (landing v6: carteras también en el Bono 2)
 **Procesado:** ninguno de RAW/ (producción de entregable)
 **Cambios:** OUTPUTS/2026-11-28-landing-brillo-propio-joyeria-v6.txt — el Bono 2 pasa a «Accesorios para el cabello, carteras y apliques para ropa» (valor 9.900 sin cambios) en la tarjeta, la oferta, el resumen y las preguntas frecuentes; la guía principal sigue con carteras o clutches. OUTPUTS/landing-imagenes/brillo-propio-bono2-cabello-apliques.webp regenerado con una cartera y sin tiara (Higgsfield, calidad alta 2K, 2 créditos).
