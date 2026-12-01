@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 (imagen de la oferta completa v3)
+**Procesado:** ninguno de RAW/ (producción de imagen)
+**Cambios:** OUTPUTS/landing-imagenes/brillo-propio-oferta-completa-v3.webp (1:1, 1600 px) — misma imagen que la v2 con «Método de bordado hindú para crear accesorios y artesanías» en la cinta y en la tapa del libro, y «+ de 7 tipos de joyería y accesorios, paso a paso» en la lista (Higgsfield, calidad alta 2K, 2 créditos; textos verificados).
+
 ## 2026-12-01 (landing C2: carrusel por dentro, botón verde, pago seguro)
 **Procesado:** ninguno de RAW/ (edición de la landing en vivo pegada por el usuario)
 **Cambios:** OUTPUTS/2026-12-01-landing-brillo-propio-c2.txt — «Así se ve por dentro» pasa a carrusel con imagen central completa (object-fit: contain), laterales chicas, flechas, puntos, deslizar y paso automático cada 4 s; botones «Quiero empezar» del resumen y de la oferta en verde; textos bajo el botón del resumen centrados; sello «Pago seguro garantizado» con Visa, Mastercard y Mercado Pago debajo del resumen y de la tarjeta de oferta; corregido URL_FOTO_6 en la copia del carrusel del hero y el cierre de la grilla de dolores. Probado con Playwright a 390 y 1280 px, sin errores ni scroll horizontal. Segunda pasada: logo oficial de Mercado Pago enviado por el usuario (recortado, 268×72 WEBP, 6 KB, incrustado en el HTML y guardado en OUTPUTS/landing-imagenes/logo-mercado-pago.webp); tarjetas de «¿Te suena familiar?» en 3 columnas desde 900 px (la tercera centrada entre 700 y 899 px) y las dos tarjetas de beneficios en 2 columnas centradas. Probado a 390, 780 y 1280 px.
