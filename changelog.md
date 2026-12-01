@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01
+**Procesado:** métricas de los días 1 y 2 de la campaña de Brillo Propio, textos e imágenes de los anuncios y landing con carrusel (enviados por el usuario)
+**Cambios:** guardado OUTPUTS/2026-12-01-analisis-campana-brillo-propio-dias-1-2.md; primera lectura real anotada en el historial de ad-builder (ARG · Brillo Propio)
+
 ## 2026-11-29
 **Procesado:** landing de referencia artesanasenchaquira.lovable.app (leída vía subagente) y landing Brillo Propio v6 pegada por el usuario
 **Cambios:** creado OUTPUTS/2026-11-28-landing-brillo-propio-joyeria-v7-modelo-colombia.txt (ángulo Colombia: promo de Navidad, «desde tu casa aunque nunca hayas…», tono de mesa compartida, 3 bloques de beneficios, «paquete por el precio de una», garantía «sin preguntas incómodas»). Sin tocar precios ni bonos.

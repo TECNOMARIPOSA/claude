@@ -1,0 +1,108 @@
+---
+fecha: 2026-12-01
+pregunta: Análisis de los dos primeros días de la campaña de Brillo Propio (Meta Ads, Argentina). Clics que no llegan a la web, caída de inicios de pago y ventas el día 2.
+fuentes: [WIKI/lectura-de-resultados.md, WIKI/metricas-y-kpis.md, WIKI/tracking-y-atribucion.md, WIKI/diagnostico-de-checkout.md, WIKI/pagina-de-ventas.md, WIKI/metodo-v3.md, WIKI/testeo-de-creativos.md, WIKI/optimizacion-de-roas.md, claude/skills/ad-builder/references/historial-resultados.md, métricas y landing (brillo-propio-con-carrusel.html) enviadas por el usuario]
+---
+
+# Brillo Propio · campaña Meta Ads · días 1 y 2
+
+Un conjunto con 6 anuncios (4 imágenes, 2 videos). Gastaron 5: Imagen 1, 3 y 4 y Video 1 y 2. La Imagen 2 no tuvo gasto.
+
+## 1. Embudo de la campaña
+
+| | Día 1 | Día 2 | **Total** | KPI de la wiki |
+|---|---|---|---|---|
+| Gasto (USD) | 11 | 18 | **29** | |
+| Clics en el enlace | 46 | 96 | **142** | |
+| CPC (USD) | 0,24 | 0,19 | **0,20** | LatAm 0,10–0,50 ✅ |
+| Visitas según Meta (LPV) | 34 | 61 | **95** | |
+| Carga según Meta (LPV ÷ clics) | 74% | 64% | **67%** | 60–90%: dentro, pero bajo |
+| Visitas según el trackeador | 44 | 87 | **131** | |
+| Carga según el trackeador | 96% | 91% | **92%** | |
+| Costo por visita según Meta (USD) | 0,32 | 0,30 | **0,31** | |
+| Inicios de pago | 8 | 3 | **11** | |
+| Visita → inicio de pago (Meta) | 23,5% | **4,9%** | **11,6%** | ≥ 10% |
+| Visita → inicio de pago (trackeador) | 18,2% | 3,4% | 8,4% | ≥ 10% |
+| Ventas | 5 | 0 | **5** | |
+| Inicio de pago → venta | 62,5% | 0% | **45%** | 25–30% ✅ |
+| Ventas ÷ visitas (Meta) | 14,7% | 0% | **5,3%** | ≥ 2–2,5% ✅ |
+| CPA (USD) | 2,20 | — | **5,80** | |
+
+Fuentes de los KPI: `WIKI/metricas-y-kpis.md` y `WIKI/pagina-de-ventas.md` (carga).
+
+**Lectura:** los dos días juntos están sanos, y el día 1 está fuera de rango por arriba. Un 14,7% de visitas que compran y un 62,5% de pagos que se cierran no es un ritmo sostenible. Es lo que suele pasar con pocas visitas y con los primeros compradores que encuentra Meta. Lo que cayó el día 2 fue el paso **visita → inicio de pago**, de 23,5% a 4,9%. La gente siguió llegando a un costo parecido, pero casi nadie tocó el botón.
+
+**¿Puede ser mala suerte?** Con el CPA acumulado de 5,80 USD, la probabilidad de gastar 18 USD sin una venta es de alrededor del 4,5% (fórmula de `WIKI/lectura-de-resultados.md`: e^(−gasto ÷ CPA)). Es poco probable, pero posible. Lo más probable es una mezcla: el día 1 fue mejor de lo normal y el día 2 peor. Hay que descartar tres cosas antes de concluir:
+
+1. **Ventas del día 2 que todavía no aparecen:** pagos pendientes (efectivo, transferencia) o el retraso del pixel. Mirá las órdenes del día 2 en Impultienda, incluidas las pendientes.
+2. **Un cambio en la landing entre el día 1 y el día 2**, por ejemplo el carrusel.
+3. **Otro tipo de tráfico:** el día 2 el CTR subió y el CPC bajó. Eso puede significar clics más baratos y menos interesados, si Meta abrió ubicaciones como Reels, Stories o Audience Network.
+
+## 2. Por anuncio (los dos días)
+
+| Anuncio | Gasto | Clics | LPV | Carga | Inicios de pago | Ventas | CPA |
+|---|---|---|---|---|---|---|---|
+| Imagen 1 | 1,80 | 12 | 10 | **83%** | 0 | 0 | — |
+| **Imagen 3** | 3,66 | 23 | 18 | **78%** | **4 (22%)** | **2** | **1,83** |
+| Imagen 4 | 0,48 | 5 | 3 | 60% | 1 | 0 | — |
+| Video 1 | 2,21 | ~17* | 6 | **35%** | 0 | 2 (?) | — |
+| Video 2 | 20,59 | ~86* | 59 | 69% | 5 (8,5%) | 3 | 6,86 |
+
+\* El día 1 los dos videos figuran con 11 clics, pero no coincide con el gasto ÷ CPC. Video 1: 0,40 ÷ 0,13 ≈ **3 clics**. Video 2: 7,30 ÷ 0,30 ≈ **24 clics**. Con esos valores la suma da 47, igual a los 46 de la campaña. Parece un error al copiar, a confirmar.
+
+Lo que muestra la tabla:
+
+- **La pérdida de clics no es pareja: está en los videos.** Las imágenes cargan entre 78% y 83%. El Video 2 carga 69% y el Video 1, 35%. Si la causa fuera solo el peso de la landing, todos los anuncios perderían más o menos lo mismo, porque llevan a la misma página. Que pierdan más los videos apunta a **clics de baja calidad en ciertas ubicaciones** (toques accidentales en Reels, Stories o Audience Network). Se confirma con el desglose por ubicación.
+- **El Video 2 se lleva el 72% del gasto** y convierte peor que la Imagen 3. Según `WIKI/lectura-de-resultados.md`, que un solo creativo sostenga casi todo el gasto es una alarma. Con estas muestras todavía es ruido: la Imagen 3 tiene 3,66 USD de gasto y `WIKI/metodo-v3.md` advierte sobre los ROAS altos de muestra chica. Es la señal a seguir, no una decisión.
+- **Video 1, día 1: 2 ventas sin ningún inicio de pago y con 1 sola visita.** Probablemente son atribuciones por visualización (1 día de vista) o desde otro dispositivo, no compras que pasaron por ese clic. Además, la suma de ventas por anuncio del día 1 da **7** y la campaña dice **5**. La verdad son las órdenes de Impultienda (`WIKI/tracking-y-atribucion.md`).
+
+## 3. ¿Los clics no llegan, o Meta no los cuenta? (tu hipótesis)
+
+Tu hipótesis: la gente entra y se va tan rápido que el pixel no llega a dispararse, por eso el trackeador ve más visitas que Meta.
+
+**Veredicto: es probable en parte, pero no está demostrada.** Esto la apoya:
+
+- Meta cuenta una visita (LPV) recién cuando el pixel se dispara con la página cargada. Un script de trackeo liviano suele dispararse antes. Si la persona se va en ese intervalo, la ve el trackeador y no Meta.
+- **La landing es pesada arriba:** la imagen del hero y las 6 del carrusel se cargan de entrada (`loading="eager"`). Medido sobre los archivos originales, si son los mismos que subiste, suman **~4,2 MB**. En el carrusel se muestran a ~200 px de ancho, pero pesan como imágenes de 1400 px. Achicadas al tamaño real bajan a **~0,4 MB, 10 veces menos**. En el navegador de Instagram, con datos móviles, esa diferencia demora la carga y el pixel. Ver `WIKI/pagina-de-ventas.md` (lazy load) y `WIKI/imagenes-y-mockups.md` (comprimir).
+
+Esto la debilita o hay que descartarlo:
+
+- La pérdida se concentra en los videos (ver §2), y eso no lo explica el peso de la página.
+- **El trackeador puede contar visitas que no vienen de los anuncios:** las tuyas mientras editás la landing, el robot de revisión de Meta, tráfico orgánico y recargas.
+- **En el HTML no está el pixel.** Hay un comentario donde va el código. Si lo inyecta Impultienda desde su configuración, hay que comprobar que se dispare en la landing y no solo en el checkout.
+
+**En la práctica, da igual quién tenga razón:** quien se va en menos de 2 segundos no vio la landing, la cuente Meta o no. La pregunta útil es cuántos se quedan más de 3 segundos.
+
+**Cómo verificarlo (15 minutos):**
+
+1. En el trackeador, filtrá solo las visitas con `utm_source` de Meta o `fbclid` en los días 1 y 2. Si bajan de 87 a ~60, el exceso era tráfico que no viene de los anuncios.
+2. En el trackeador, mirá cuántas visitas duran menos de 3 segundos. Si son ~25–30% (la diferencia entre los dos conteos), la hipótesis se confirma.
+3. En Meta, desglosá por **ubicación** y por **dispositivo**: carga y CTR de Reels, Stories, Feed y Audience Network.
+4. Abrí el anuncio desde Instagram en el celular, con datos móviles, y medí cuánto tarda en verse el hero. Pasá la URL por PageSpeed Insights en modo móvil.
+5. Administrador de eventos: PageView contra LPV, y la extensión Meta Pixel Helper en la landing.
+
+## 4. La landing (versión con carrusel) y lo que puede bajar el inicio de pago
+
+- **El mensaje no coincide:** el anuncio vende «joyería bordada con el método de bordado hindú, tu primera pieza esta semana». El hero de la landing dice «artesanías con mostacillas… animalitos, flores» y no nombra el método ni el plazo. La persona que hizo clic por una promesa no la encuentra arriba.
+- **El primer botón está muy abajo:** después del hero, el carrusel, los dolores, los logros, la galería, las 3 tarjetas y los 5 bonos. En el celular son unas 10 pantallas, y la barra fija también aparece recién después de los bonos. Es una decisión tuya, y protege de los inicios de pago falsos (`WIKI/diagnostico-de-checkout.md`, causa 1). Pero con tráfico frío puede estar costando inicios de pago. Es para un test A/B más adelante, no para cambiar ya.
+- **Errores visibles que restan confianza:**
+  - «CMostacillas».
+  - `<p class="lead">.</p>`: un punto suelto.
+  - «Convierte un pasatiempo entrada extra»: frase rota y en tuteo.
+  - La FAQ dice «10 tipos» y «coronas».
+  - El resumen dice «+7 tipos» y la lista de la oferta dice «6 tipos».
+  - «Empiezas con menos de lo que cuesta un almuerzo»: no está comprobado, y está en tuteo.
+- **HTML roto:** en la sección de dolores falta el `</div>` que cierra `grid2`, así que el texto de cierre queda dentro de la grilla.
+- **Promesa de ingresos:** volvió «Un oficio… que también podés vender» y «entrada extra». Con el riesgo del nicho dinero, conviene sostener la versión suave.
+
+## 5. Qué hacer ahora y qué no
+
+**No tocar:** ni presupuesto ni anuncios por el día 2. `WIKI/metricas-y-kpis.md`: «Analizar siempre en máximo… Días sin ventas: son normales». `WIKI/metodo-v3.md`: no se juzga un conjunto antes de gastar 2–3 veces el CPA objetivo. Con 29 USD y 5 ventas, el acumulado está bien.
+
+**Hacer:**
+
+1. Verificar las ventas reales del día 2 en Impultienda, aprobadas y pendientes.
+2. Hacer los 5 chequeos de la §3.
+3. **Achicar las imágenes:** hero a 800 px y carrusel a 420 px, con `eager` solo en las 2 primeras del carrusel. Es un cambio sin riesgo y con efecto en la carga.
+4. Corregir los errores de la §4 y volver a poner en el hero «método de bordado hindú» y «tu primera pieza esta semana».
+5. Si el desglose muestra que una ubicación trae clics que no cargan (por ejemplo, Audience Network), sacarla.
