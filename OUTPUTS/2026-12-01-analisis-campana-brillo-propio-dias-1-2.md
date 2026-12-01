@@ -164,3 +164,10 @@ El usuario aclara que la campaña corrió un día antes (día 0) con los mismos 
 Por anuncio, 3 días: Imagen 3 (H06) 3,85 USD · 2 ventas · CPA 1,93. Video 2 (H01) 22,05 · 3 ventas · CPA 7,35. Imagen 1 (H04) 6,60 · 0 ventas · 2 inicios de pago: cerca del corte. Imagen 4 (H07) 2,97 · 0 ventas · 2 inicios de pago. Video 1 (H02) 2,47 · 0 ventas.
 
 **Decisión:** dejar fija la landing B por 3–4 días más, sin cambiar de landing a mitad de test. Comparar landings solo con test A/B simultáneo (mismo día, 50/50). Apagar la Imagen 1 si llega a ~9 USD sin venta.
+
+### Dólar tarjeta 2.100 (01/12)
+
+- **CPA break-even = 15.360 ÷ 2.100 = 7,31 USD** · CPA medio (ticket ÷ 2) = 8.450 ÷ 2.100 = 4,02 USD.
+- **3 días:** gasto 38,2 USD = 80.220 ARS contra 76.800 netos → **−3.420 ARS, ROAS neto 0,96**. Es break-even, no pérdida.
+- **Por anuncio (ARS netos − gasto):** Imagen 3 +22.635 (ROAS 3,8) · Video 2 −225 (1,0) · Imagen 1 −13.860 · Imagen 4 −6.237 · Video 1 −5.187.
+- **Cortes:** Imagen 1 a 7,3 USD sin venta (está en 6,60). Imagen 4 y Video 1 a ~4 USD (CPA medio). La Imagen 3 necesita presupuesto propio: es el único anuncio que hoy deja ganancia.
