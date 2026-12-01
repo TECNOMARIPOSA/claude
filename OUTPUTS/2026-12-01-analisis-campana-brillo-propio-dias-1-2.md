@@ -106,3 +106,35 @@ Esto la debilita o hay que descartarlo:
 3. **Achicar las imágenes:** hero a 800 px y carrusel a 420 px, con `eager` solo en las 2 primeras del carrusel. Es un cambio sin riesgo y con efecto en la carga.
 4. Corregir los errores de la §4 y volver a poner en el hero «método de bordado hindú» y «tu primera pieza esta semana».
 5. Si el desglose muestra que una ubicación trae clics que no cargan (por ejemplo, Audience Network), sacarla.
+
+---
+
+## Actualización (01/12, con datos confirmados por el usuario)
+
+**Datos nuevos:** Imagen 1 = «Joyería bordada +60» (`DIR-N4_MOS_H04_v1`), Imagen 3 = «Tu primera pieza esta semana» (`VEL-N2_MOS_H06_v1`), Imagen 4 = «Paso a paso» (`SIM-N3_MOS_H07_v1`). Clics del día 1 corregidos: Video 1 = 3, Video 2 = 24. Landing y precio (16.900 ARS) sin cambios entre los dos días. Los 3 inicios de pago del día 2 son visitas al checkout sin datos cargados. Las 5 ventas del día 1 están aprobadas y acreditadas: **neto 76.800 ARS (15.360 por venta, 91% del precio)**. CBO 12 USD/día, Argentina, 18–65. Tracker: UTMify. Video 1 recibido: 51 s, voz en off = guion `DIR-N4_VOZ_H02_v1` sobre tomas de broches de caracola y estrella.
+
+**Números de referencia** (dólar supuesto a 1.450 ARS, confirmar): CPA break-even ≈ **10,6 USD** · CPA medio (ticket ÷ 2) ≈ **5,8 USD** · corte sano ~2 tickets ≈ 23 USD.
+
+| Anuncio | Gasto 2 días | Clics | LPV Meta | Clic → LPV | Inicios de pago | Ventas | CPA | ROAS aprox. |
+|---|---|---|---|---|---|---|---|---|
+| Imagen 3 · H06 «esta semana» | 3,66 | 23 | 18 | 78% | 4 | 2 | **1,83** | ~5,8 |
+| Video 2 | 20,59 | 86 | 59 | 69% | 5 | 3 | 6,86 | ~1,5 |
+| Imagen 1 · H04 «+60» | 1,80 | 12 | 10 | 83% | 0 | 0 | — | — |
+| Video 1 · voz H02 | 2,21 | 17 | 6 | **35%** | 0 | 0 | — | — |
+| Imagen 4 · H07 «paso a paso» | 0,48 | 5 | 3 | 60% | 1 | 0 | — | — |
+| **Campaña** | **29** | **142** | **95** | 67% | **11** | **5** | **5,80** | **~1,8** |
+
+**Lectura:**
+1. **Los clics llegan.** UTMify registra 91–96% de los clics como visita. La diferencia con Meta es el pixel que no llega a cargar o que se bloquea. La excepción es el Video 1 (35%): clics de baja calidad, probablemente por ubicación.
+2. **La caída del día 2 es del Video 2.** Concentró 73% del gasto. Pasó de 4 inicios de pago en 17 LPV (24%) a 1 en 42 (2,4%), mientras su CPC bajaba de 0,30 a 0,21. La landing y el precio no cambiaron, así que lo más probable es que Meta, con más presupuesto, salió a buscar clics más baratos y menos calificados. Se suma la varianza: a una tasa de 10%, la chance de ≤1 inicio de pago en 42 visitas es de ~8%.
+3. **La landing no explica la caída**, porque es la misma que convirtió 18–24% el día 1. Igual el total (8,4% de visita a inicio de pago, sobre UTMify) queda bajo el 10% de referencia. Es el siguiente punto a mejorar cuando haya más datos.
+4. **Los inicios de pago sin datos cargados** son gente que vio el checkout y se fue. Según `WIKI/diagnostico-de-checkout.md`, la causa más común es el valor percibido frente al precio, o curiosos.
+5. **El CBO le quita presupuesto a la Imagen 3**, que es la mejor (CPA 1,83 y 22% de visita a inicio de pago).
+
+**Veredictos (historial ad-builder):** Imagen 3 y Video 2 🟢 vende. Imagen 1, Imagen 4 y Video 1 ⏳ en testeo: ninguno llegó al CPA medio. No se apaga nada.
+
+**Próximos pasos:**
+1. Separar la Imagen 3 en su propio conjunto ABO (~4–5 USD/día) o pasar el test a ABO, un conjunto por anuncio (`WIKI/testeo-de-creativos.md`), para que Meta no la ahogue por el video.
+2. Pedir el desglose por edad, ubicación y hora (Meta) y por anuncio en UTMify (visitas e inicios de pago por UTM).
+3. Video 1: el gancho es solo de voz, sin texto en pantalla. Sumar subtítulos y una frase grande en los primeros 2 segundos. Confirmar el origen de las tomas: si son de otra creadora, hay riesgo de denuncia.
+4. Dejar correr el día 3 sin tocar la landing ni el precio, para no mezclar variables.

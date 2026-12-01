@@ -2,7 +2,7 @@
 
 ## 2026-12-01
 **Procesado:** métricas de los días 1 y 2 de la campaña de Brillo Propio, textos e imágenes de los anuncios y landing con carrusel (enviados por el usuario)
-**Cambios:** guardado OUTPUTS/2026-12-01-analisis-campana-brillo-propio-dias-1-2.md; primera lectura real anotada en el historial de ad-builder (ARG · Brillo Propio)
+**Cambios:** guardado OUTPUTS/2026-12-01-analisis-campana-brillo-propio-dias-1-2.md; primera lectura real anotada en el historial de ad-builder (ARG · Brillo Propio). Actualización: mapeo de imágenes a IDs, clics del día 1 corregidos, neto por venta, Video 1 revisado; veredictos cargados en el historial y sección nueva en el análisis
 
 ## 2026-11-29
 **Procesado:** landing de referencia artesanasenchaquira.lovable.app (leída vía subagente) y landing Brillo Propio v6 pegada por el usuario

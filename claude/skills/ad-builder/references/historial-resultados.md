@@ -160,7 +160,7 @@ Conclusión provisoria: el anuncio sí trae tráfico que llega al pago (6 inicio
 ## ARG · Brillo Propio
 
 - **Dashboard:** — · **Idioma / mercado:** español rioplatense, Argentina
-- **Ticket front:** 14.900 ARS · AOV real: — · CPA medio: 7.450 ARS (ticket ÷ 2) · CPA break-even: — (faltan las comisiones)
+- **Ticket front:** 16.900 ARS (neto 15.360, 91%) · AOV real: 16.900 · CPA medio: 8.450 ARS ≈ 5,8 USD · CPA break-even ≈ 10,6 USD (dólar supuesto 1.450, confirmar)
 - **Compliance:** nicho dinero/manualidades: sin promesa de ingresos ni cifras; solo citas reales; sin «miles de personas»; correr aislado de la cuenta que sostiene la facturación
 
 | Fecha | ID | Ángulo | NC | Formato | Hook (resumen) | Spend | Ventas | CPA | ROAS | CTR | Hook rate | Veredicto |
@@ -169,15 +169,16 @@ Conclusión provisoria: el anuncio sí trae tráfico que llega al pago (6 inicio
 | 25/11 | texto B | SIM | N2 | texto | «Si nunca bordaste, este es un buen lugar para empezar» | — | — | — | — | — | — | sin correr |
 | 25/11 | texto C | REG | N2 | texto | «Este fin de año, regalá algo hecho por vos» | — | — | — | — | — | — | sin correr |
 | 26/11 | TRA-N2_VOZ_H01_v1 | TRA | N2 | VOZ | «De un dibujo en una hoja a una pieza que podés llevar puesta» | — | — | — | — | — | — | sin correr |
-| 26/11 | DIR-N4_VOZ_H02_v1 | DIR | N4 | VOZ | «Aprendé joyería bordada desde cero… tu primera pieza esta semana» | — | — | — | — | — | — | sin correr |
+| 26/11 | DIR-N4_VOZ_H02_v1 | DIR | N4 | VOZ | «Aprendé joyería bordada desde cero… tu primera pieza esta semana» (= Video 1, 51 s, broches caracola/estrella) | 2,21 | 0 | — | — | ~6% | — | ⏳ en testeo (clic → LPV 35%) |
 | 26/11 | SIM-N3_VOZ_H03_v1 | SIM | N3 | VOZ | «Si te gustaría aprender algo nuevo con las manos, desde casa» | — | — | — | — | — | — | sin correr |
-| 26/11 | DIR-N4_MOS_H04_v1 | DIR | N4 | MOS | «+60 diseños para imprimir · paso a paso» (collage de 5 piezas) | — | — | — | — | — | — | sin correr |
+| 26/11 | DIR-N4_MOS_H04_v1 | DIR | N4 | MOS | «+60 diseños para imprimir · paso a paso» (collage de 5 piezas) = Imagen 1 | 1,80 | 0 | — | — | ~4,3% | — | ⏳ en testeo |
 | 26/11 | DIR-N4_MOS_H05_v1 | DIR | N4 | MOS | «10 tipos de joyería y accesorios · + 5 bonos incluidos» | — | — | — | — | — | — | sin correr |
-| 26/11 | VEL-N2_MOS_H06_v1 | VEL | N2 | MOS | «Tu primera pieza esta semana · desde cero» (1:1, collage de proceso) | — | — | — | — | — | — | sin correr |
-| 27/11 | SIM-N3_MOS_H07_v1 | SIM | N3 | MOS | «Paso a paso · aros, dijes y llaveros · desde cero» (abejita, corazón, flor, cerezas) | — | — | — | — | — | — | sin correr |
+| 26/11 | VEL-N2_MOS_H06_v1 | VEL | N2 | MOS | «Tu primera pieza esta semana · desde cero» (1:1, collage de proceso) = Imagen 3 | 3,66 | 2 | 1,83 | ~5,8 | ~6,5% | — | 🟢 vende |
+| 27/11 | SIM-N3_MOS_H07_v1 | SIM | N3 | MOS | «Paso a paso · aros, dijes y llaveros · desde cero» (abejita, corazón, flor, cerezas) = Imagen 4 | 0,48 | 0 | — | — | — | — | ⏳ en testeo |
+| 01/12 | Video 2 (ID pendiente) | — | — | VID | pendiente de ver | 20,59 | 3 | 6,86 | ~1,5 | ~4,6% | — | 🟢 vende (73% del gasto el día 2) |
 
 **Aprendido:**
-- 01/12: primera lectura real (días 1–2, 29 USD, 1 conjunto con 6 anuncios; gastaron Imagen 1, 3 y 4 y Video 1 y 2). Campaña: 142 clics, 95 LPV (carga 67% según Meta, 92% según el trackeador), 11 inicios de pago, 5 ventas (todas el día 1), CPA 5,80 USD. El día 2, la visita → inicio de pago cayó de 23,5% a 4,9%. Por anuncio: Imagen 3 con 3,66 USD, 4 inicios de pago y 2 ventas; Video 2 con 72% del gasto, 5 inicios de pago y 3 ventas; Video 1 con carga del 35%. **Falta mapear Imagen 1–4 y Video 1–2 a sus IDs** (H04/H06/H07…) para pasar los números a la tabla. Sin veredictos: la muestra es chica. Análisis en `OUTPUTS/2026-12-01-analisis-campana-brillo-propio-dias-1-2.md`.
+- 01/12: primera lectura real (días 1–2, 29 USD, 1 conjunto con 6 anuncios; gastaron Imagen 1, 3 y 4 y Video 1 y 2). Campaña: 142 clics, 95 LPV (carga 67% según Meta, 92% según el trackeador), 11 inicios de pago, 5 ventas (todas el día 1), CPA 5,80 USD. El día 2, la visita → inicio de pago cayó de 23,5% a 4,9%. Por anuncio: Imagen 3 con 3,66 USD, 4 inicios de pago y 2 ventas; Video 2 con 72% del gasto, 5 inicios de pago y 3 ventas; Video 1 con carga del 35%. Mapeo confirmado: Imagen 1 = H04, Imagen 3 = H06, Imagen 4 = H07, Video 1 = voz H02. Ventas del día 1 aprobadas, neto 15.360 ARS por venta. La caída del día 2 se concentra en el Video 2 (CPC más barato y menos inicios de pago). La Imagen 3 es la mejor y el CBO le da poco presupuesto. Pendiente: el Video 2 y la Imagen 2 (¿H05?). Análisis en `OUTPUTS/2026-12-01-analisis-campana-brillo-propio-dias-1-2.md`.
 - 27/11: cuarto mosaico (H07, 1:1) con piezas chicas y simpáticas pedidas por el usuario (aros de abejita, dije de corazón, llavero de flor, aros de cerezas y una cereza en proceso). Mensaje nuevo: paso a paso y desde cero con aros, dijes y llaveros; sin cifras ni precio. Ángulo SIM; si funciona, probar el mismo esqueleto con otros motivos.
 - 26/11: tres mosaicos estáticos (H04–H06) adaptados de la imagen de un producto similar que el usuario vende en LATAM («8 en 1 · artesanías en chaquira · 200+ proyectos»): collage de 5 piezas + tarjeta central con la cifra grande + tira de portadas. Mismo esqueleto, tres mensajes (cantidad de diseños, cantidad de tipos y bonos, plazo). Sin precio. Textos verificados uno por uno. H04 y H05 comparten ángulo DIR: si uno gana, cuenta como hook; H06 es otro ángulo (VEL). Los tres en 1:1 por pedido del usuario: todas las imágenes de este producto van en 1:1.
 - 26/11: tres audios de voz en off (H01–H03, ~53–61 s) modelados desde los tres videos de CasaFeliz (64, 101 y 75 s). Mismo cuerpo, distinta entrada. Se descartó todo lo que el producto no tiene (certificado, soporte, Excel, proveedores, 10 tutoriales, descuento) y toda prueba con cifras. Archivos en `CREATIVOS/entregas/2026-11-26/ARG-brillo-propio/`.
