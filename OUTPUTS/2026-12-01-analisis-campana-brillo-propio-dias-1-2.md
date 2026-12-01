@@ -145,3 +145,22 @@ Esto la debilita o hay que descartarlo:
 - **Lo que les falta a los dos:** texto en pantalla y subtítulos, el dibujo en la hoja que nombra la voz, y aros o collares (las tomas son broches). En una toma se ve el cursor del mouse: es una grabación de pantalla.
 - **Imagen 2 = `DIR-N4_MOS_H05_v1`:** sin gasto. Dice «10 tipos» y la oferta actual tiene 9. Corregir antes de darle presupuesto propio.
 - **Dólar:** el usuario paga Meta con dólar tarjeta. CPA break-even = 15.360 ARS ÷ dólar tarjeta. Valor exacto pendiente.
+
+### Día 0 con otra landing (01/12)
+
+El usuario aclara que la campaña corrió un día antes (día 0) con los mismos anuncios hacia **otra landing (A)**: la v7 modelo Colombia, con el hero «joyería bordada · método de bordado hindú». Los días 1 y 2 corrieron con la **landing B** (hero «artesanías con mostacillas», sección «Así se ve por dentro», ARS 16.900). Objetivo de la campaña: Compra. El usuario puso «ventas: 50» en el día 0; por la suma de los anuncios son 0.
+
+| Día | Landing | Gasto | LPV Meta | Inicios de pago | Visita → pago | Ventas |
+|---|---|---|---|---|---|---|
+| 0 | A | 9,20 | 36 | 3 | 8,3% | 0 |
+| 1 | B | 11 | 34 | 8 | 23,5% | 5 |
+| 2 | B | 18 | 61 | 3 | 4,9% | 0 |
+| **3 días** | | **38,2** | **131** | **14** | **10,7%** | **5 (3,8%)** |
+
+- **No se puede decir qué landing es mejor.** La B tuvo el mejor día y el peor. Con 30–60 visitas por día, 3 a 5 compradoras de más o de menos mueven todo. Corrijo la lectura anterior: la diferencia entre el anuncio («joyería bordada») y el hero de la B («artesanías») no explica la caída, porque la A coincidía con el anuncio y tampoco vendió.
+- **El promedio de 3 días está en la referencia:** 10,7 de cada 100 visitas inician el pago (referencia 10) y 3,8% compra (referencia ≥2,5%). CPA 7,64 USD. Con dólar tarjeta entre 1.600 y 2.000, el break-even queda entre 9,6 y 7,7 USD: la campaña está cerca del punto de equilibrio, no en pérdida clara.
+- **Volatilidad esperable:** pixel nuevo con 5 compras, en fase de aprendizaje (Meta pide ~50 eventos por semana para estabilizar; contexto general). Meta además registra cada venta en el día del clic o de la impresión, no en el día de la compra, así que parte de las ventas del día 1 pueden venir de visitas del día 0.
+
+Por anuncio, 3 días: Imagen 3 (H06) 3,85 USD · 2 ventas · CPA 1,93. Video 2 (H01) 22,05 · 3 ventas · CPA 7,35. Imagen 1 (H04) 6,60 · 0 ventas · 2 inicios de pago: cerca del corte. Imagen 4 (H07) 2,97 · 0 ventas · 2 inicios de pago. Video 1 (H02) 2,47 · 0 ventas.
+
+**Decisión:** dejar fija la landing B por 3–4 días más, sin cambiar de landing a mitad de test. Comparar landings solo con test A/B simultáneo (mismo día, 50/50). Apagar la Imagen 1 si llega a ~9 USD sin venta.
