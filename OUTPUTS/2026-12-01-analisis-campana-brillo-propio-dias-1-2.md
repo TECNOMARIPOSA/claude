@@ -181,3 +181,4 @@ Landing C: hero con carrusel de 6 fotos de carga inmediata, ~3,1 MB. Datos de UT
 **Lectura:** UTMify y Meta coinciden. No es un error de medición del pixel de Meta: la mitad de los clics se va antes de que se ejecute cualquier script de la página. Con las landings A y B, UTMify registraba el 91–96% de los clics. La caída coincide con el cambio a la landing C, y es más fuerte en el video, que tiene además el problema de las ubicaciones con toques accidentales.
 
 **Acciones:** subir el carrusel de 500 px (~390 KB) y medir de nuevo; desglose por ubicación del Video 2; sacar Audience Network. **Criterio:** si con el carrusel liviano la Imagen 3 vuelve a ~85–90% de clics → visitas en UTMify, la causa era el peso del hero.
+- **Audience Network confirmado:** el Video 2 gastó 4,69 USD hoy, 1,92 (41%) en Audience Network. Decisión: excluir Audience Network en el conjunto, o en Controles de cuenta → Ubicaciones excluidas si la campaña usa ubicaciones Advantage+.
