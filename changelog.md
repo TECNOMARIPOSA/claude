@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 (landing C2: carrusel por dentro, botón verde, pago seguro)
+**Procesado:** ninguno de RAW/ (edición de la landing en vivo pegada por el usuario)
+**Cambios:** OUTPUTS/2026-12-01-landing-brillo-propio-c2.txt — «Así se ve por dentro» pasa a carrusel con imagen central completa (object-fit: contain), laterales chicas, flechas, puntos, deslizar y paso automático cada 4 s; botones «Quiero empezar» del resumen y de la oferta en verde; textos bajo el botón del resumen centrados; sello «Pago seguro garantizado» con Visa, Mastercard y Mercado Pago debajo del resumen y de la tarjeta de oferta; corregido URL_FOTO_6 en la copia del carrusel del hero y el cierre de la grilla de dolores. Probado con Playwright a 390 y 1280 px, sin errores ni scroll horizontal.
+
 ## 2026-12-01 (carrusel del hero liviano)
 **Procesado:** ninguno de RAW/ (optimización de imágenes)
 **Cambios:** OUTPUTS/landing-imagenes/carrusel-500/: las 6 fotos del carrusel del hero a 500×500 px WEBP (de ~3,1 MB a ~390 KB en total) y carrusel-hero-500.html.txt con las dos tandas iguales, carga inmediata y textos alternativos corregidos.

@@ -82,6 +82,7 @@ El dominio es coherente y se puede resumir en una frase: **vender productos digi
 ## Outputs
 
 - [Análisis campaña Brillo Propio, días 1–2](../OUTPUTS/2026-12-01-analisis-campana-brillo-propio-dias-1-2.md) — embudo, carga Meta vs trackeador, anuncios y landing
+- [Landing Brillo Propio C2 (en vivo, con carrusel por dentro y pago seguro)](../OUTPUTS/2026-12-01-landing-brillo-propio-c2.txt) — versión que corre desde el 01/12
 - [Landing Brillo Propio v7 (modelo Colombia)](../OUTPUTS/2026-11-28-landing-brillo-propio-joyeria-v7-modelo-colombia.txt) — ángulo y estructura de la landing colombiana aplicados
 - [2026-11-28 · Landing «Brillo Propio» · v6 (cartera también en el bono de cabello)](../OUTPUTS/2026-11-28-landing-brillo-propio-joyeria-v6.txt) — Bono 2 «Accesorios para el cabello, carteras y apliques para ropa» (mismo valor); la guía principal conserva carteras o clutches; 9 tipos en total; mockup del Bono 2 con cartera.
 - [2026-11-28 · Landing «Brillo Propio» · v5 (sin coronas en el bono de cabello)](../OUTPUTS/2026-11-28-landing-brillo-propio-joyeria-v5.txt) — el Bono 2 queda en vinchas, hebillas y apliques; el total pasa a 9 tipos; mockup del Bono 2 regenerado sin tiara.
