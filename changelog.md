@@ -2,7 +2,7 @@
 
 ## 2026-12-01 (imagen para el carrusel)
 **Procesado:** ninguno de RAW/ (producción de imagen)
-**Cambios:** OUTPUTS/landing-imagenes/brillo-propio-carrusel-aros-gota-tornasol.webp (1:1, 1400 px): aros de gota tornasol con anillo de mostacillas y borde de picos violetas, en la mano, recreados desde la foto del usuario (Higgsfield, calidad alta 2K, 2 créditos).
+**Cambios:** OUTPUTS/landing-imagenes/brillo-propio-carrusel-aros-gota-turquesa-fondo-blanco.webp (variación: cristal turquesa, perlas marfil y picos verde azulado y dorado, sobre fondo blanco, sin mano; 2 créditos) y OUTPUTS/landing-imagenes/brillo-propio-carrusel-aros-gota-tornasol.webp (1:1, 1400 px): aros de gota tornasol con anillo de mostacillas y borde de picos violetas, en la mano, recreados desde la foto del usuario (Higgsfield, calidad alta 2K, 2 créditos).
 
 ## 2026-12-01 (variaciones de la Imagen 3)
 **Procesado:** ninguno de RAW/ (producción de creativos)
