@@ -171,3 +171,13 @@ Por anuncio, 3 días: Imagen 3 (H06) 3,85 USD · 2 ventas · CPA 1,93. Video 2 (
 - **3 días:** gasto 38,2 USD = 80.220 ARS contra 76.800 netos → **−3.420 ARS, ROAS neto 0,96**. Es break-even, no pérdida.
 - **Por anuncio (ARS netos − gasto):** Imagen 3 +22.635 (ROAS 3,8) · Video 2 −225 (1,0) · Imagen 1 −13.860 · Imagen 4 −6.237 · Video 1 −5.187.
 - **Cortes:** Imagen 1 a 7,3 USD sin venta (está en 6,60). Imagen 4 y Video 1 a ~4 USD (CPA medio). La Imagen 3 necesita presupuesto propio: es el único anuncio que hoy deja ganancia.
+
+### Clics que no llegan, con landing C (01/12)
+
+Landing C: hero con carrusel de 6 fotos de carga inmediata, ~3,1 MB. Datos de UTMify del día:
+- Video 2: 56 clics → 26 visitas (46%). Meta: 51 → 22 (43%).
+- Imagen 3: 27 clics → 17 visitas (63%). Meta: 22 → 14 (64%).
+
+**Lectura:** UTMify y Meta coinciden. No es un error de medición del pixel de Meta: la mitad de los clics se va antes de que se ejecute cualquier script de la página. Con las landings A y B, UTMify registraba el 91–96% de los clics. La caída coincide con el cambio a la landing C, y es más fuerte en el video, que tiene además el problema de las ubicaciones con toques accidentales.
+
+**Acciones:** subir el carrusel de 500 px (~390 KB) y medir de nuevo; desglose por ubicación del Video 2; sacar Audience Network. **Criterio:** si con el carrusel liviano la Imagen 3 vuelve a ~85–90% de clics → visitas en UTMify, la causa era el peso del hero.
