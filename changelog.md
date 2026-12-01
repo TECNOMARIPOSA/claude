@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 (carrusel del hero liviano)
+**Procesado:** ninguno de RAW/ (optimización de imágenes)
+**Cambios:** OUTPUTS/landing-imagenes/carrusel-500/: las 6 fotos del carrusel del hero a 500×500 px WEBP (de ~3,1 MB a ~390 KB en total) y carrusel-hero-500.html.txt con las dos tandas iguales, carga inmediata y textos alternativos corregidos.
+
 ## 2026-12-01 (loro en otros colores y H06d)
 **Procesado:** ninguno de RAW/ (producción de imágenes)
 **Cambios:** OUTPUTS/landing-imagenes/brillo-propio-carrusel-broche-loro-coral-azul.webp (loro coral, lila y azul; calidad alta 1K, 1,25 créditos). CREATIVOS/entregas/2026-12-01/ARG-brillo-propio/261201_brillo-propio_VEL-N2_MOS_H06d_v1_11.png (variación del anuncio 3 con la gota lila, la media luna con perlas y el loro; calidad alta 2K, 2 créditos). Fila nueva en el historial de ad-builder.
