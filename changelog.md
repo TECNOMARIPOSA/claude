@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 (loro en otros colores y H06d)
+**Procesado:** ninguno de RAW/ (producción de imágenes)
+**Cambios:** OUTPUTS/landing-imagenes/brillo-propio-carrusel-broche-loro-coral-azul.webp (loro coral, lila y azul; calidad alta 1K, 1,25 créditos). CREATIVOS/entregas/2026-12-01/ARG-brillo-propio/261201_brillo-propio_VEL-N2_MOS_H06d_v1_11.png (variación del anuncio 3 con la gota lila, la media luna con perlas y el loro; calidad alta 2K, 2 créditos). Fila nueva en el historial de ad-builder.
+
 ## 2026-12-01 (imagen para el carrusel)
 **Procesado:** ninguno de RAW/ (producción de imagen)
 **Cambios:** OUTPUTS/landing-imagenes/brillo-propio-carrusel-broche-loro.webp (broche de loro, mano desde la derecha; calidad alta 1K, 1,25 créditos) y OUTPUTS/landing-imagenes/brillo-propio-carrusel-aros-media-luna-perlas.webp (aros media luna con rivoli champagne, perlas y strass, en la mano; calidad baja 1K, 0,75 créditos, 1024 px) y OUTPUTS/landing-imagenes/brillo-propio-carrusel-aros-gota-turquesa-fondo-blanco.webp (variación: cristal turquesa, perlas marfil y picos verde azulado y dorado, sobre fondo blanco, sin mano; 2 créditos) y OUTPUTS/landing-imagenes/brillo-propio-carrusel-aros-gota-tornasol.webp (1:1, 1400 px): aros de gota tornasol con anillo de mostacillas y borde de picos violetas, en la mano, recreados desde la foto del usuario (Higgsfield, calidad alta 2K, 2 créditos).
