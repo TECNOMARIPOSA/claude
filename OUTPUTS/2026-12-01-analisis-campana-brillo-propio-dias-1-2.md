@@ -138,3 +138,10 @@ Esto la debilita o hay que descartarlo:
 2. Pedir el desglose por edad, ubicación y hora (Meta) y por anuncio en UTMify (visitas e inicios de pago por UTM).
 3. Video 1: el gancho es solo de voz, sin texto en pantalla. Sumar subtítulos y una frase grande en los primeros 2 segundos. Confirmar el origen de las tomas: si son de otra creadora, hay riesgo de denuncia.
 4. Dejar correr el día 3 sin tocar la landing ni el precio, para no mezclar variables.
+
+### Video 2 e Imagen 2 (01/12)
+
+- **Video 2 = `TRA-N2_VOZ_H01_v1`:** 55 s, voz «De un dibujo en una hoja a una pieza que podés llevar puesta…». **Usa las mismas tomas que el Video 1** (broche de caracola en proceso, estrella con perlas, broche de piano). La única variable entre los dos videos es la voz, así que la diferencia (3 ventas contra 0, y 69% contra 35% de clic → LPV) apunta al gancho TRA. La muestra es chica.
+- **Lo que les falta a los dos:** texto en pantalla y subtítulos, el dibujo en la hoja que nombra la voz, y aros o collares (las tomas son broches). En una toma se ve el cursor del mouse: es una grabación de pantalla.
+- **Imagen 2 = `DIR-N4_MOS_H05_v1`:** sin gasto. Dice «10 tipos» y la oferta actual tiene 9. Corregir antes de darle presupuesto propio.
+- **Dólar:** el usuario paga Meta con dólar tarjeta. CPA break-even = 15.360 ARS ÷ dólar tarjeta. Valor exacto pendiente.
