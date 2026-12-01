@@ -171,7 +171,7 @@ Conclusión provisoria: el anuncio sí trae tráfico que llega al pago (6 inicio
 | 26/11 | TRA-N2_VOZ_H01_v1 | TRA | N2 | VOZ | «De un dibujo en una hoja a una pieza que podés llevar puesta» (= Video 2, 55 s, mismas tomas que el Video 1) | 20,59 | 3 | 6,86 | ~1,5 | ~4,6% | — | 🟢 vende (73% del gasto el día 2) |
 | 26/11 | DIR-N4_VOZ_H02_v1 | DIR | N4 | VOZ | «Aprendé joyería bordada desde cero… tu primera pieza esta semana» (= Video 1, 51 s, broches caracola/estrella) | 2,21 | 0 | — | — | ~6% | — | ⏳ en testeo (clic → LPV 35%) |
 | 26/11 | SIM-N3_VOZ_H03_v1 | SIM | N3 | VOZ | «Si te gustaría aprender algo nuevo con las manos, desde casa» | — | — | — | — | — | — | sin correr |
-| 26/11 | DIR-N4_MOS_H04_v1 | DIR | N4 | MOS | «+60 diseños para imprimir · paso a paso» (collage de 5 piezas) = Imagen 1 | 1,80 | 0 | — | — | ~3,5% | — | ⏳ al límite (6,60 USD en 3 días, 2 inicios de pago, 0 ventas) |
+| 26/11 | DIR-N4_MOS_H04_v1 | DIR | N4 | MOS | «+60 diseños para imprimir · paso a paso» (collage de 5 piezas) = Imagen 1 | 6,60 | 0 | — | — | ~3,5% | — | ⏳ al límite (6,60 USD en 3 días, 2 inicios de pago, 0 ventas) |
 | 26/11 | DIR-N4_MOS_H05_v1 | DIR | N4 | MOS | «10 tipos de joyería y accesorios · + 5 bonos incluidos» = Imagen 2 (dice 10, la oferta tiene 9) | 0 | — | — | — | — | — | sin gasto en 2 días |
 | 26/11 | VEL-N2_MOS_H06_v1 | VEL | N2 | MOS | «Tu primera pieza esta semana · desde cero» (1:1, collage de proceso) = Imagen 3 | 3,66 | 2 | 1,83 | ~5,8 | ~6,5% | — | 🟢 vende |
 | 27/11 | SIM-N3_MOS_H07_v1 | SIM | N3 | MOS | «Paso a paso · aros, dijes y llaveros · desde cero» (abejita, corazón, flor, cerezas) = Imagen 4 | 0,48 | 0 | — | — | — | — | ⏳ en testeo |
