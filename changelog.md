@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 (imagen para el carrusel)
+**Procesado:** ninguno de RAW/ (producción de imagen)
+**Cambios:** OUTPUTS/landing-imagenes/brillo-propio-carrusel-aros-gota-tornasol.webp (1:1, 1400 px): aros de gota tornasol con anillo de mostacillas y borde de picos violetas, en la mano, recreados desde la foto del usuario (Higgsfield, calidad alta 2K, 2 créditos).
+
 ## 2026-12-01 (variaciones de la Imagen 3)
 **Procesado:** ninguno de RAW/ (producción de creativos)
 **Cambios:** 3 variaciones del ganador VEL-N2_MOS_H06_v1 en CREATIVOS/entregas/2026-12-01/ARG-brillo-propio/ (H06a corazones, H06b hojas, H06c luna y estrella; Higgsfield, calidad alta 2K, 6 créditos) y filas nuevas en el historial de ad-builder.
