@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-04
+**Procesado:** ninguno de RAW/ (producción de creativos)
+**Cambios:** CREATIVOS/entregas/2026-12-04/ARG-brillo-propio/ — DIR-N4_MOS_H08_v1 y H09_v1 (texto «+ DE 150 · PROYECTOS · PASO A PASO» sobre las fotos de H06d y H06; Higgsfield, calidad alta 2K, 4 créditos; textos verificados) y NOMBRES-ANUNCIOS-261204-proyectos-150.txt. Filas nuevas en el historial de ad-builder.
+
 ## 2026-12-01 (imagen de la oferta completa v3)
 **Procesado:** ninguno de RAW/ (producción de imagen)
 **Cambios:** OUTPUTS/landing-imagenes/brillo-propio-oferta-completa-v3.webp (1:1, 1600 px) — misma imagen que la v2 con «Método de bordado hindú para crear accesorios y artesanías» en la cinta y en la tapa del libro, y «+ de 7 tipos de joyería y accesorios, paso a paso» en la lista (Higgsfield, calidad alta 2K, 2 créditos; textos verificados).
