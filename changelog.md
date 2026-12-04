@@ -2,7 +2,7 @@
 
 ## 2026-12-04
 **Procesado:** ninguno de RAW/ (producción de creativos)
-**Cambios:** CREATIVOS/entregas/2026-12-04/ARG-brillo-propio/ — DIR-N4_MOS_H08_v1 y H09_v1 (texto «+ DE 150 · PROYECTOS · PASO A PASO» sobre las fotos de H06d y H06; Higgsfield, calidad alta 2K, 4 créditos; textos verificados) y NOMBRES-ANUNCIOS-261204-proyectos-150.txt. Filas nuevas en el historial de ad-builder.
+**Cambios:** CREATIVOS/entregas/2026-12-04/ARG-brillo-propio/ — DIR-N4_MOS_H08_v1 y H09_v1 (texto «+ DE 150 · PROYECTOS · PASO A PASO» sobre las fotos de H06d y H06; Higgsfield, calidad alta 2K, 4 créditos; textos verificados) y NOMBRES-ANUNCIOS-261204-proyectos-150.txt. Filas nuevas en el historial de ad-builder. Segunda versión: H08_v2 y H09_v2 con la franja «ARTESANÍAS EN MOSTACILLAS» (2 imágenes más, 4 créditos).
 
 ## 2026-12-01 (imagen de la oferta completa v3)
 **Procesado:** ninguno de RAW/ (producción de imagen)
