@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05 (landing 8 guías)
+**Procesado:** ninguno de RAW/ (generación de landing)
+**Cambios:** OUTPUTS/2026-12-05-landing-brillo-propio-8-guias-v1.txt — landing nueva sobre la base de la C2: hero de ingreso extra, camino en 4 pasos, 8 guías, guía premium, 6 bonos, resumen de 15 productos (total y ahorro calculados por script), garantía de 30 días. Probada con Playwright a 390 y 1280 px, sin errores ni scroll horizontal; altura móvil ~19.000 px.
+
 ## 2026-12-05 (bonos)
 **Procesado:** ninguno de RAW/ (bonos del competidor pasados por el usuario)
 **Cambios:** oferta Argentina pasa a 6 bonos (se suman calculadora de precio y mensajes para ofrecer; comienzo rápido pasa a plan de 7 días); valor total $138.500.

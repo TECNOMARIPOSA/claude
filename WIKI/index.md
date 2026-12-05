@@ -81,6 +81,7 @@ El dominio es coherente y se puede resumir en una frase: **vender productos digi
 
 ## Outputs
 
+- [Landing Brillo Propio v1 · 8 guías + premium + 6 bonos, ingreso extra, $19.900](../OUTPUTS/2026-12-05-landing-brillo-propio-8-guias-v1.txt) — HTML para Impultienda; precio $19.900, garantía propuesta de 30 días
 - [Análisis Brillo Propio · 86 USD · caída de 5 ventas a 1 por día](../OUTPUTS/2026-12-05-analisis-brillo-propio-86-usd-caida-ventas.md) — equilibrio, hipótesis ordenadas y datos que faltan
 - [Oferta Argentina v2 · 8 guías en 1 paquete, ángulo ingreso extra](../OUTPUTS/2026-12-05-oferta-arg-8-guias-ingreso-extra.md) — 8 guías, guía premium y 4 bonos, precio, garantía y comparación con el competidor; v2: 8 guías + guía premium + 4 bonos; cuadro y economía v3, a confirmar
 - [Análisis campaña Brillo Propio, días 1–2](../OUTPUTS/2026-12-01-analisis-campana-brillo-propio-dias-1-2.md) — embudo, carga Meta vs trackeador, anuncios y landing
