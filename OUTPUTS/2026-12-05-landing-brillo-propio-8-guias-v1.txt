@@ -334,11 +334,6 @@ html{scroll-behavior:smooth;}
     </div>
   </div>
 </section>
-    <ul>
-      <li>Empezás desde cero, sin experiencia</li>
-      <li>Pocos materiales y lista de compras incluida</li>
-      <li>Plan para ofrecer tu primera pieza esta semana</li>
-    </ul>
     <p class="hero-cta"><a class="btn btn-block btn-green cta" href="#resumen">QUIERO EMPEZAR AHORA<small>Pago único de <span class="js-price">{{price}}</span> · Acceso inmediato</small></a></p>
     <p class="trust">🔒 Pago seguro · 📩 Entrega por correo · ✅ Garantía de 30 días</p>
   </div>
@@ -378,14 +373,14 @@ html{scroll-behavior:smooth;}
     <h2>8 guías completas por el precio de una</h2>
     <p class="lead">Cada guía se puede leer sola, pero juntas te llevan de tu primera puntada a tu primera pieza ofrecida.</p>
     <div class="guides">
-<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 1 · brillo-propio-8g-guia1-empeza-aca.webp"><img alt="Portada de la guía 1" loading="lazy"></figure><span class="badge">Guía 1</span><h3>Empezá acá</h3><p class="gsub">Guía completa para empezar desde cero con materiales y puntadas</p><p class="gmeta">PDF digital · paso a paso · acceso inmediato</p><p class="gdesc">Aprendé qué comprar y cada puntada base, aunque nunca hayas tomado una aguja</p><ul class="gbul"><li>Qué materiales comprar y para qué sirve cada uno</li><li>Las puntadas base explicadas paso a paso</li><li>Pensada para empezar hoy mismo, en casa</li></ul><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div><a class="btn btn-green cta gcta" href="#resumen">Quiero el paquete completo</a></article>
-<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 2 · brillo-propio-8g-guia2-aros-collares-pulseras.webp"><img alt="Portada de la guía 2" loading="lazy"></figure><span class="badge">Guía 2</span><h3>Aros, collares y pulseras</h3><p class="gsub">Guía completa de joyería bordada con mostacillas</p><p class="gmeta">PDF digital · paso a paso · acceso inmediato</p><p class="gdesc">Las piezas que más se usan y más se ofrecen, explicadas desde cero</p><ul class="gbul"><li>Aros, collares y pulseras paso a paso</li><li>Piezas para usar, regalar y ofrecer</li><li>Acabados prolijos que parecen de tienda</li></ul><div class="bval"><s>$12.900</s><span class="incl-tag">Incluida</span></div><a class="btn btn-green cta gcta" href="#resumen">Quiero el paquete completo</a></article>
-<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 3 · brillo-propio-8g-guia3-animalitos-miniaturas.webp"><img alt="Portada de la guía 3" loading="lazy"></figure><span class="badge">Guía 3</span><h3>Animalitos y miniaturas</h3><p class="gsub">Guía completa de pines, dijes y llaveros bordados</p><p class="gmeta">PDF digital · paso a paso · acceso inmediato</p><p class="gdesc">Piezas chicas, simpáticas y rápidas de hacer, ideales para regalar</p><ul class="gbul"><li>Animalitos y miniaturas para pines y dijes</li><li>Llaveros y detalles para la cartera</li><li>Rápidos de hacer y fáciles de ofrecer</li></ul><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div><a class="btn btn-green cta gcta" href="#resumen">Quiero el paquete completo</a></article>
-<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 4 · brillo-propio-8g-guia4-frutas-flores.webp"><img alt="Portada de la guía 4" loading="lazy"></figure><span class="badge">Guía 4</span><h3>Frutas y diseños florales</h3><p class="gsub">Guía completa de frutas y flores para bordar</p><p class="gmeta">PDF digital · paso a paso · acceso inmediato</p><p class="gdesc">Cerezas, frutillas, rosas y margaritas con colores que llaman la atención</p><ul class="gbul"><li>Frutas y flores paso a paso</li><li>Ideales para broches, aros y regalos</li><li>Sumá variedad a tu catálogo</li></ul><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div><a class="btn btn-green cta gcta" href="#resumen">Quiero el paquete completo</a></article>
-<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 5 · brillo-propio-8g-guia5-carteras-apliques.webp"><img alt="Portada de la guía 5" loading="lazy"></figure><span class="badge">Guía 5</span><h3>Carteras y apliques para ropa</h3><p class="gsub">Guía completa de carteras, clutches y apliques</p><p class="gmeta">PDF digital · paso a paso · acceso inmediato</p><p class="gdesc">Llevá el bordado a la ropa y a las carteras, con el mismo método</p><ul class="gbul"><li>Carteras y clutches bordados</li><li>Apliques para ropa y jeans</li><li>Acabado de boutique, hecho en casa</li></ul><div class="bval"><s>$8.900</s><span class="incl-tag">Incluida</span></div><a class="btn btn-green cta gcta" href="#resumen">Quiero el paquete completo</a></article>
-<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 6 · brillo-propio-8g-guia6-cabello.webp"><img alt="Portada de la guía 6" loading="lazy"></figure><span class="badge">Guía 6</span><h3>Accesorios para el cabello</h3><p class="gsub">Guía completa de vinchas y hebillas bordadas</p><p class="gmeta">PDF digital · paso a paso · acceso inmediato</p><p class="gdesc">Accesorios para el cabello que se ven mucho y se venden bien</p><ul class="gbul"><li>Vinchas y hebillas paso a paso</li><li>Diseños con perlas, cristales y mariposas</li><li>Ideales para regalar y para ofrecer</li></ul><div class="bval"><s>$8.900</s><span class="incl-tag">Incluida</span></div><a class="btn btn-green cta gcta" href="#resumen">Quiero el paquete completo</a></article>
-<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 7 · brillo-propio-8g-guia7-primer-ingreso.webp"><img alt="Portada de la guía 7" loading="lazy"></figure><span class="badge">Guía 7</span><h3>Tu primer ingreso</h3><p class="gsub">Guía completa para ponerle precio y vender tus piezas desde casa</p><p class="gmeta">PDF digital · paso a paso · acceso inmediato</p><p class="gdesc">Convertí tu pasatiempo en un ingreso extra, paso a paso</p><ul class="gbul"><li>Cómo poner un precio justo sin regalar tu trabajo</li><li>Fotos con el celular y cómo ofrecer en Mercado Libre y redes</li><li>Tus primeros pasos para conseguir clientas</li></ul><div class="bval"><s>$12.900</s><span class="incl-tag">Incluida</span></div><a class="btn btn-green cta gcta" href="#resumen">Quiero el paquete completo</a></article>
-<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 8 · brillo-propio-8g-guia8-temporada.webp"><img alt="Portada de la guía 8" loading="lazy"></figure><span class="badge">Guía 8</span><h3>Creaciones de temporada</h3><p class="gsub">Guía completa de creaciones para las fechas fuertes del año</p><p class="gmeta">PDF digital · paso a paso · acceso inmediato</p><p class="gdesc">Adornos y regalos para Navidad, Día de la Madre, Día del Amigo y San Valentín</p><ul class="gbul"><li>Qué bordar para cada fecha fuerte</li><li>Regalos hechos a mano que se recuerdan</li><li>Las piezas que más se piden en cada temporada</li></ul><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div><a class="btn btn-green cta gcta" href="#resumen">Quiero el paquete completo</a></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 1 · brillo-propio-8g-guia1-empeza-aca.webp"><img alt="Portada de la guía 1" loading="lazy"></figure><span class="badge">Guía 1</span><h3>Empezá acá <span style="font-weight:500;font-size:16px;color:var(--soft);">· Materiales y puntadas</span></h3><p>Qué comprar, para qué sirve cada cosa y las puntadas base, paso a paso. Tu punto de partida.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 2 · brillo-propio-8g-guia2-aros-collares-pulseras.webp"><img alt="Portada de la guía 2" loading="lazy"></figure><span class="badge">Guía 2</span><h3>Aros, collares y pulseras <span style="font-weight:500;font-size:16px;color:var(--soft);">· bordados con mostacillas</span></h3><p>Las piezas que más se usan y más se ofrecen, explicadas desde cero.</p><div class="bval"><s>$12.900</s><span class="incl-tag">Incluida</span></div></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 3 · brillo-propio-8g-guia3-animalitos-miniaturas.webp"><img alt="Portada de la guía 3" loading="lazy"></figure><span class="badge">Guía 3</span><h3>Animalitos y miniaturas <span style="font-weight:500;font-size:16px;color:var(--soft);">· pines, dijes y llaveros</span></h3><p>Piezas chicas, simpáticas y rápidas de hacer, ideales para regalar y para ofrecer.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 4 · brillo-propio-8g-guia4-frutas-flores.webp"><img alt="Portada de la guía 4" loading="lazy"></figure><span class="badge">Guía 4</span><h3>Frutas y diseños florales <span style="font-weight:500;font-size:16px;color:var(--soft);">· para bordar</span></h3><p>Cerezas, frutillas, flores y más, para sumar variedad a tu catálogo.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 5 · brillo-propio-8g-guia5-carteras-apliques.webp"><img alt="Portada de la guía 5" loading="lazy"></figure><span class="badge">Guía 5</span><h3>Carteras y apliques para ropa <span style="font-weight:500;font-size:16px;color:var(--soft);">· clutches, carteras y apliques</span></h3><p>Llevá el bordado a la ropa y a las carteras, con el mismo método.</p><div class="bval"><s>$8.900</s><span class="incl-tag">Incluida</span></div></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 6 · brillo-propio-8g-guia6-cabello.webp"><img alt="Portada de la guía 6" loading="lazy"></figure><span class="badge">Guía 6</span><h3>Accesorios para el cabello <span style="font-weight:500;font-size:16px;color:var(--soft);">· vinchas y hebillas</span></h3><p>Piezas que se ven mucho y se venden bien, paso a paso.</p><div class="bval"><s>$8.900</s><span class="incl-tag">Incluida</span></div></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 7 · brillo-propio-8g-guia7-primer-ingreso.webp"><img alt="Portada de la guía 7" loading="lazy"></figure><span class="badge">Guía 7</span><h3>Tu primer ingreso <span style="font-weight:500;font-size:16px;color:var(--soft);">· precio justo, fotos y venta</span></h3><p>Cómo ponerle precio a cada pieza, sacarle fotos con el celular y ofrecerla en Mercado Libre y redes sociales.</p><div class="bval"><s>$12.900</s><span class="incl-tag">Incluida</span></div></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 8 · brillo-propio-8g-guia8-temporada.webp"><img alt="Portada de la guía 8" loading="lazy"></figure><span class="badge">Guía 8</span><h3>Creaciones de temporada <span style="font-weight:500;font-size:16px;color:var(--soft);">· Navidad, Día de la Madre y más</span></h3><p>Qué bordar para cada fecha fuerte del año: Navidad, Día de la Madre, Día del Amigo y San Valentín.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div></article>
     </div>
 
     <div class="prem">
@@ -393,13 +388,7 @@ html{scroll-behavior:smooth;}
       <span class="badge bonus">Guía premium</span>
       <h3>Joyería de lujo con mostacillas y pedrería</h3>
       <p>Las piezas más vistosas de todo el paquete: accesorios de aspecto de lujo que se destacan y que podés ofrecer a un valor más alto.</p>
-      <ul>
-        <li>Collares y sets que parecen de joyería fina</li>
-        <li>Aros largos con pedrería</li>
-        <li>Brazaletes y broches de lujo</li>
-      </ul>
       <div class="bval"><s>$14.900</s><span class="incl-tag">Incluida</span></div>
-      <a class="btn cta gcta" href="#resumen">Quiero el paquete completo</a>
     </div>
 
     <p class="center" style="margin-top:26px;"><a class="btn btn-green cta" href="#resumen">Quiero las 8 guías + la premium<small>Pago único de <span class="js-price">{{price}}</span></small></a></p>
@@ -413,12 +402,12 @@ html{scroll-behavior:smooth;}
     <h2>6 bonos, uno para cada duda que frena a las que empiezan</h2>
     <p class="lead">Para que no te frene el miedo a equivocarte, la duda de cuánto cobrar ni la pena de ofrecer.</p>
     <div class="bon-grid">
-<article class="part"><figure class="ph r-16x9" data-label="IMAGEN BONO 1 · brillo-propio-8g-bono1-comienzo-rapido.webp"><img alt="Bono 1: Comienzo rápido: tus primeras 5 piezas para vender esta semana" loading="lazy"></figure><div class="body"><span class="badge bonus">Bono 1</span><p class="quote">«No sé por cuál empezar.»</p><h3>Comienzo rápido: tus primeras 5 piezas para vender esta semana</h3><p>Plan de 7 días: 5 diseños fáciles, lista de compras, el precio de cada pieza y el mensaje para ofrecerla.</p><div class="bval"><s>$7.900</s><span class="incl-tag">Incluido</span></div></div></article>
-<article class="part"><figure class="ph r-16x9" data-label="IMAGEN BONO 2 · brillo-propio-8g-bono2-errores.webp"><img alt="Bono 2: Errores comunes y cómo arreglarlos" loading="lazy"></figure><div class="body"><span class="badge bonus">Bono 2</span><p class="quote">«Seguro me va a salir mal.»</p><h3>Errores comunes y cómo arreglarlos</h3><p>Qué hacer cuando la pedrería se corre, el hilo se enreda o la pieza queda chueca, sin empezar de cero.</p><div class="bval"><s>$5.900</s><span class="incl-tag">Incluido</span></div></div></article>
-<article class="part"><figure class="ph r-16x9" data-label="IMAGEN BONO 3 · brillo-propio-8g-bono3-calculadora.webp"><img alt="Bono 3: Calculadora de precio" loading="lazy"></figure><div class="body"><span class="badge bonus">Bono 3</span><p class="quote">«No sé cuánto cobrar.»</p><h3>Calculadora de precio</h3><p>Una planilla para sumar materiales, tiempo y empaque, con un ejemplo ya hecho.</p><div class="bval"><s>$4.900</s><span class="incl-tag">Incluido</span></div></div></article>
-<article class="part"><figure class="ph r-16x9" data-label="IMAGEN BONO 4 · brillo-propio-8g-bono4-mensajes.webp"><img alt="Bono 4: Mensajes para ofrecer sin vergüenza" loading="lazy"></figure><div class="body"><span class="badge bonus">Bono 4</span><p class="quote">«Me da pena ofrecer.»</p><h3>Mensajes para ofrecer sin vergüenza</h3><p>Textos para WhatsApp e Instagram que solo tenés que copiar y ajustar.</p><div class="bval"><s>$5.900</s><span class="incl-tag">Incluido</span></div></div></article>
-<article class="part"><figure class="ph r-16x9" data-label="IMAGEN BONO 5 · brillo-propio-8g-bono5-disenos-patrones.webp"><img alt="Bono 5: Creá tus propios diseños y patrones" loading="lazy"></figure><div class="body"><span class="badge bonus">Bono 5</span><p class="quote">«Me quedo sin ideas.»</p><h3>Creá tus propios diseños y patrones</h3><p>Aprendé a dibujar una idea y a armar su mapa de cuentas. Incluye cuadrículas en blanco para imprimir.</p><div class="bval"><s>$8.900</s><span class="incl-tag">Incluido</span></div></div></article>
-<article class="part"><figure class="ph r-16x9" data-label="IMAGEN BONO 6 · brillo-propio-8g-bono6-transformar.webp"><img alt="Bono 6: Transformá cualquier diseño en otro accesorio" loading="lazy"></figure><div class="body"><span class="badge bonus">Bono 6</span><p class="quote">«Necesito más variedad para ofrecer.»</p><h3>Transformá cualquier diseño en otro accesorio</h3><p>Con un solo diseño armás aros, pin, llavero o hebilla: más productos sin empezar de cero.</p><div class="bval"><s>$6.900</s><span class="incl-tag">Incluido</span></div></div></article>
+<article class="part"><figure class="ph r-16x9" data-label="IMAGEN BONO 1 · brillo-propio-8g-bono1-comienzo-rapido.webp"><img alt="Bono 1: Comienzo rápido: tus primeras 5 piezas para vender esta semana" loading="lazy"></figure><div class="body"><span class="badge bonus">Bono 1</span><h3>Comienzo rápido: tus primeras 5 piezas para vender esta semana</h3><p>Plan de 7 días: 5 diseños fáciles, lista de compras, el precio de cada pieza y el mensaje para ofrecerla.</p></div></article>
+<article class="part"><figure class="ph r-16x9" data-label="IMAGEN BONO 2 · brillo-propio-8g-bono2-errores.webp"><img alt="Bono 2: Errores comunes y cómo arreglarlos" loading="lazy"></figure><div class="body"><span class="badge bonus">Bono 2</span><h3>Errores comunes y cómo arreglarlos</h3><p>Qué hacer cuando la pedrería se corre, el hilo se enreda o la pieza queda chueca, sin empezar de cero.</p></div></article>
+<article class="part"><figure class="ph r-16x9" data-label="IMAGEN BONO 3 · brillo-propio-8g-bono3-calculadora.webp"><img alt="Bono 3: Calculadora de precio" loading="lazy"></figure><div class="body"><span class="badge bonus">Bono 3</span><h3>Calculadora de precio</h3><p>Una planilla para sumar materiales, tiempo y empaque, con un ejemplo ya hecho.</p></div></article>
+<article class="part"><figure class="ph r-16x9" data-label="IMAGEN BONO 4 · brillo-propio-8g-bono4-mensajes.webp"><img alt="Bono 4: Mensajes para ofrecer sin vergüenza" loading="lazy"></figure><div class="body"><span class="badge bonus">Bono 4</span><h3>Mensajes para ofrecer sin vergüenza</h3><p>Textos para WhatsApp e Instagram que solo tenés que copiar y ajustar.</p></div></article>
+<article class="part"><figure class="ph r-16x9" data-label="IMAGEN BONO 5 · brillo-propio-8g-bono5-disenos-patrones.webp"><img alt="Bono 5: Creá tus propios diseños y patrones" loading="lazy"></figure><div class="body"><span class="badge bonus">Bono 5</span><h3>Creá tus propios diseños y patrones</h3><p>Aprendé a dibujar una idea y a armar su mapa de cuentas. Incluye cuadrículas en blanco para imprimir.</p></div></article>
+<article class="part"><figure class="ph r-16x9" data-label="IMAGEN BONO 6 · brillo-propio-8g-bono6-transformar.webp"><img alt="Bono 6: Transformá cualquier diseño en otro accesorio" loading="lazy"></figure><div class="body"><span class="badge bonus">Bono 6</span><h3>Transformá cualquier diseño en otro accesorio</h3><p>Con un solo diseño armás aros, pin, llavero o hebilla: más productos sin empezar de cero.</p></div></article>
     </div>
   </div>
 </section>
@@ -523,19 +512,6 @@ html{scroll-behavior:smooth;}
   </div>
 </section>
 
-<!-- ============ 11. CÓMO FUNCIONA ============ -->
-<section style="background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
-  <div class="wrap">
-    <span class="eyebrow">Cómo funciona</span>
-    <h2>Empezás en tres pasos simples</h2>
-    <div class="steps">
-      <div class="card"><h3>Hacés tu pedido</h3><p>Pagás una sola vez, con Mercado Pago o con tarjeta.</p></div>
-      <div class="card"><h3>Lo recibís por correo</h3><p>Todo llega a tu correo en minutos. Lo podés leer en el celular, en la compu o imprimirlo.</p></div>
-      <div class="card"><h3>Empezás por «Empezá acá»</h3><p>Seguí el orden, hacé tu primera pieza y usá el plan de 7 días para ofrecerla.</p></div>
-    </div>
-  </div>
-</section>
-
 <!-- ============ 12. OFERTA ============ -->
 <section id="oferta">
   <div class="wrap">
@@ -551,23 +527,6 @@ html{scroll-behavior:smooth;}
       <div class="price"><span class="js-price">{{price}}</span></div>
       <p class="save-line">Te ahorrás <span class="js-save">$118.600</span></p>
       <p class="once">Pago único · Acceso inmediato · Sin suscripción</p>
-      <ul class="checklist">
-<li><span>Guía 1 · Empezá acá (Materiales y puntadas)</span><s class="sv2">$9.900</s></li>
-<li><span>Guía 2 · Aros, collares y pulseras (bordados con mostacillas)</span><s class="sv2">$12.900</s></li>
-<li><span>Guía 3 · Animalitos y miniaturas (pines, dijes y llaveros)</span><s class="sv2">$9.900</s></li>
-<li><span>Guía 4 · Frutas y diseños florales (para bordar)</span><s class="sv2">$9.900</s></li>
-<li><span>Guía 5 · Carteras y apliques para ropa (clutches, carteras y apliques)</span><s class="sv2">$8.900</s></li>
-<li><span>Guía 6 · Accesorios para el cabello (vinchas y hebillas)</span><s class="sv2">$8.900</s></li>
-<li><span>Guía 7 · Tu primer ingreso (precio justo, fotos y venta)</span><s class="sv2">$12.900</s></li>
-<li><span>Guía 8 · Creaciones de temporada (Navidad, Día de la Madre y más)</span><s class="sv2">$9.900</s></li>
-<li><span>Guía premium · Joyería de lujo con mostacillas y pedrería</span><s class="sv2">$14.900</s></li>
-<li class="bono"><span>Bono 1 · Comienzo rápido: tus primeras 5 piezas para vender esta semana</span><s class="sv2">$7.900</s></li>
-<li class="bono"><span>Bono 2 · Errores comunes y cómo arreglarlos</span><s class="sv2">$5.900</s></li>
-<li class="bono"><span>Bono 3 · Calculadora de precio</span><s class="sv2">$4.900</s></li>
-<li class="bono"><span>Bono 4 · Mensajes para ofrecer sin vergüenza</span><s class="sv2">$5.900</s></li>
-<li class="bono"><span>Bono 5 · Creá tus propios diseños y patrones</span><s class="sv2">$8.900</s></li>
-<li class="bono"><span>Bono 6 · Transformá cualquier diseño en otro accesorio</span><s class="sv2">$6.900</s></li>
-      </ul>
       <a class="btn btn-block btn-green cta" href="/checkout">Quiero mi paquete completo<small>Pago único de <span class="js-price">{{price}}</span></small></a>
       <div class="pay"><strong>Medios de pago</strong>Mercado Pago · Tarjetas de crédito y débito</div>
       <div class="mini-guar">🛡️ Garantía de 30 días: si no es para vos, te devolvemos tu dinero.</div>

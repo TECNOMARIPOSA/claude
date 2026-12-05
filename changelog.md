@@ -1,5 +1,9 @@
 ## 2026-12-05
 **Procesado:** —
+**Cambios:** landing acortada según la landing modelo: tarjetas de guía otra vez cortas (título, línea, valor), bonos sin cita ni valor, sin viñetas en hero ni premium, sin la sección «Cómo funciona» ni la lista repetida dentro de la tarjeta de oferta. Borrador de portada de libro en tablet para la guía 1 (hecho con código, 0 créditos), a la espera de aprobación.
+
+## 2026-12-05
+**Procesado:** —
 **Cambios:** landing 8 guías reordenada según la landing modelo (hero → te suena → lo que vas a lograr → guías → bonos → así se ve por dentro → testimonios → resumen → primera puntada a primera venta → lo primero que podés ofrecer → resto); CTAs previos al resumen apuntan a #resumen; subtítulo del hero = versión de la oferta (8 guías + premium + 6 bonos); tarjetas de guía con etiqueta, título, subtítulo, formato, descripción, 3 viñetas, valor y botón; testimonios sin recorte; nuevo mockup en tablet de las 9 guías y mockup de los 6 bonos en el resumen (`mockup-todas-las-guias`, `mockup-bonos`). Páginas, cantidad de proyectos por guía y calificación no se inventaron.
 
 ## 2026-12-05
