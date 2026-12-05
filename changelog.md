@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05 (imágenes sin mockup y ajustes de la landing)
+**Procesado:** ninguno de RAW/ (producción de imágenes; 2 fotos de referencia del usuario)
+**Cambios:** OUTPUTS/landing-imagenes/brillo-propio-8g-guia1…guia8 y premium: nuevas versiones solo con las piezas, sin tablet ni texto (16:9, gpt_image_2_6 medio 1k, 9 créditos). Premium = aros colgantes de strass inspirados en la foto del usuario; guía 8 = árbol de navidad de mostacillas inspirado en la foto del usuario (diseños propios, sin la marca de agua de la foto original). Las versiones anteriores con mockup quedaron como *-mockup.webp. Landing 8-guias-v1: hero con la promesa anterior («Aprendé a crear accesorios y artesanías bordados con mostacillas…» y «+ de 100 proyectos»); tarjetas de testimonios en fila deslizable en celular y 3 columnas en escritorio, sin errores ni scroll horizontal a 390 y 1280 px.
+
 ## 2026-12-05 (imágenes de la landing 8 guías)
 **Procesado:** ninguno de RAW/ (producción de imágenes)
 **Cambios:** OUTPUTS/landing-imagenes/brillo-propio-8g-*.webp (16 archivos): portadas de las 8 guías, de la premium y de los 6 bonos (16:9, 1344×752) y oferta completa v4 (1:1, 1024×1024). Higgsfield gpt_image_2_6, calidad media, 1k, 1 crédito cada una (16 en total, saldo 852,25 a 836,25); estilo de referencia: portada del bono de errores. Bonos 2 y 5 rehechos con la numeración nueva; textos verificados uno por uno. La landing 8-guias-v1 tiene un espacio por imagen con el nombre del archivo en data-label; falta subirlas a Impultienda y pegar las URL en cada src.

@@ -132,8 +132,14 @@ h3{font-size:20px;}
 .timer div{background:var(--plum-deep);color:var(--gold-lt);border-radius:10px;padding:8px 10px;min-width:58px;font-family:'Fraunces',serif;font-size:24px;font-weight:700;}
 .timer span{display:block;font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;opacity:.8;}
 /* prueba social */
-.proofs{display:grid;gap:16px;max-width:900px;margin:0 auto;}
-@media(min-width:760px){.proofs{grid-template-columns:repeat(3,1fr);}}
+.proofs{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:6px 18px 14px;margin:0 -18px;scrollbar-width:none;}
+.proofs::-webkit-scrollbar{display:none;}
+.proof{flex:0 0 68%;max-width:250px;scroll-snap-align:center;}
+.proof:first-child{margin-left:auto;}.proof:last-child{margin-right:auto;}
+.proof .ph{border:5px solid #fff;border-radius:18px;box-shadow:0 10px 25px rgba(65,40,47,.14);background:#fff;}
+.proof .ph.filled{border:5px solid #fff;}
+.swipe{display:block;text-align:center;font-size:13px;color:var(--soft);margin:-4px 0 0;}
+@media(min-width:760px){.proofs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:840px;margin:0 auto;overflow:visible;padding:6px 0;}.proof{max-width:none;}.proof:first-child{margin-left:0;}.proof:last-child{margin-right:0;}.swipe{display:none;}}
 .proof .cap{font-size:13px;color:var(--soft);text-align:center;margin-top:8px;}
 /* resumen */
 .summary{max-width:620px;margin:0 auto;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:22px;}
@@ -265,8 +271,8 @@ footer a{color:#e6cfb8;margin:0 8px;}
 <header class="hero">
   <div class="wrap hero-stack">
     <span class="tag">8 guías + guía premium + 6 bonos</span>
-    <h1>Armá un <em>ingreso extra con mostacillas</em> desde tu casa, aunque nunca hayas bordado una sola pieza</h1>
-    <p class="sub">8 guías paso a paso, una guía premium de joyería de lujo y 6 bonos para que bordes, le pongas precio y ofrezcas tus primeras piezas. Todo por el precio de una.</p>
+    <h1>Aprendé a crear <em>accesorios y artesanías bordados con mostacillas</em> desde tu casa, aunque nunca hayas hecho una sola pieza</h1>
+    <p class="sub">Con + de 100 proyectos: aros, collares, pulseras, pines y llaveros, posavasos, adornos, animalitos, flores, todo paso a paso, para usar, regalar o para transformarlo en un ingreso extra.</p>
     <section class="brl-results-sec" style="padding:8px 0 30px;">
   <div class="wrap">
     <div class="brl-results" aria-label="Ejemplos de piezas de joyería bordada">
@@ -442,6 +448,7 @@ footer a{color:#e6cfb8;margin:0 8px;}
       <div class="proof"><figure class="ph r-9x16" data-label="CAPTURA 2"><img src="https://cdn.impultienda.ar/store-resources/d0cc1544-0e57-454b-9ca6-7082279e27af/1796260281873_testimonio-2.webp" alt="Mensaje de una compradora" loading="lazy"></figure></div>
       <div class="proof"><figure class="ph r-9x16" data-label="CAPTURA 3"><img src="https://cdn.impultienda.ar/store-resources/d0cc1544-0e57-454b-9ca6-7082279e27af/1796260280570_testimonio-3.webp" alt="Mensaje de una compradora" loading="lazy"></figure></div>
     </div>
+    <span class="swipe">Deslizá para ver más →</span>
   </div>
 </section>
 
