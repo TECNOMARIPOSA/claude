@@ -1,8 +1,12 @@
 # Changelog
 
+## 2026-12-05 (v3 de la oferta y análisis de 86 USD)
+**Procesado:** ninguno de RAW/ (datos de campaña pasados por el usuario)
+**Cambios:** OUTPUTS/2026-12-05-oferta-arg-8-guias-ingreso-extra.md pasa a v3 (cuadro de oferta con valores, economía A/B con CPA de equilibrio); OUTPUTS/2026-12-05-analisis-brillo-propio-86-usd-caida-ventas.md (nuevo). Fila de lectura en el historial de ad-builder.
+
 ## 2026-12-05
 **Procesado:** ninguno de RAW/ (diseño de oferta)
-**Cambios:** OUTPUTS/2026-12-05-oferta-arg-8-guias-ingreso-extra.md — oferta de Argentina reestructurada como 8 guías al precio de 1 (modelo landing de México): 7 guías con material existente, 1 nueva (temporada), 3 bonos nuevos de ingreso, precio $14.900, garantía propuesta de 30 días. Enlazada en WIKI/index.md.
+**Cambios:** OUTPUTS/2026-12-05-oferta-arg-8-guias-ingreso-extra.md — oferta de Argentina reestructurada como 8 guías al precio de 1 (modelo landing de México). v2 con el reparto del usuario: 8 guías + guía premium de joyería ($24.900 tachado) + 4 bonos (diseños propios, errores, comienzo rápido, transformar diseños); valor $137.700 vs $19.900 si ese es el precio de la oferta. Enlazada en WIKI/index.md.
 
 ## 2026-12-05
 **Procesado:** ninguno de RAW/ (producción de creativos)

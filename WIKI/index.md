@@ -81,7 +81,8 @@ El dominio es coherente y se puede resumir en una frase: **vender productos digi
 
 ## Outputs
 
-- [Oferta Argentina v2 · 8 guías en 1 paquete, ángulo ingreso extra](../OUTPUTS/2026-12-05-oferta-arg-8-guias-ingreso-extra.md) — reparto del material actual en 8 guías + 3 bonos nuevos, precio, garantía y comparación con el competidor; borrador a confirmar
+- [Análisis Brillo Propio · 86 USD · caída de 5 ventas a 1 por día](../OUTPUTS/2026-12-05-analisis-brillo-propio-86-usd-caida-ventas.md) — equilibrio, hipótesis ordenadas y datos que faltan
+- [Oferta Argentina v2 · 8 guías en 1 paquete, ángulo ingreso extra](../OUTPUTS/2026-12-05-oferta-arg-8-guias-ingreso-extra.md) — 8 guías, guía premium y 4 bonos, precio, garantía y comparación con el competidor; v2: 8 guías + guía premium + 4 bonos; cuadro y economía v3, a confirmar
 - [Análisis campaña Brillo Propio, días 1–2](../OUTPUTS/2026-12-01-analisis-campana-brillo-propio-dias-1-2.md) — embudo, carga Meta vs trackeador, anuncios y landing
 - [Landing Brillo Propio C2 (en vivo, con carrusel por dentro y pago seguro)](../OUTPUTS/2026-12-01-landing-brillo-propio-c2.txt) — versión que corre desde el 01/12
 - [Landing Brillo Propio v7 (modelo Colombia)](../OUTPUTS/2026-11-28-landing-brillo-propio-joyeria-v7-modelo-colombia.txt) — ángulo y estructura de la landing colombiana aplicados
