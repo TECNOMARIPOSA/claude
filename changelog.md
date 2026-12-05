@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05
+**Procesado:** ninguno de RAW/ (producción de creativos)
+**Cambios:** CREATIVOS/entregas/2026-12-05/ARG-brillo-propio/ — REG-N2_IMG_H10_v1 (anuncio de regalo de Navidad, concepto nuevo; Higgsfield, calidad alta 2K, 2 créditos; texto verificado) y NOMBRES-ANUNCIOS-261205-regalo-navidad.txt con el texto sugerido. Fila nueva en el historial de ad-builder.
+
 ## 2026-12-04
 **Procesado:** ninguno de RAW/ (producción de creativos)
 **Cambios:** CREATIVOS/entregas/2026-12-04/ARG-brillo-propio/ — DIR-N4_MOS_H08_v1 y H09_v1 (texto «+ DE 150 · PROYECTOS · PASO A PASO» sobre las fotos de H06d y H06; Higgsfield, calidad alta 2K, 4 créditos; textos verificados) y NOMBRES-ANUNCIOS-261204-proyectos-150.txt. Filas nuevas en el historial de ad-builder. Segunda versión: H08_v2 y H09_v2 con la franja «ARTESANÍAS EN MOSTACILLAS» (2 imágenes más, 4 créditos). Tercera versión: H08_v3 y H09_v3 sin la mano apuntando y con «PASO A PASO» centrado, editadas a mano sin créditos.
