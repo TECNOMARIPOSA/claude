@@ -1,6 +1,10 @@
 # Changelog
 
 ## 2026-12-05
+**Procesado:** ninguno de RAW/ (diseño de oferta)
+**Cambios:** OUTPUTS/2026-12-05-oferta-arg-8-guias-ingreso-extra.md — oferta de Argentina reestructurada como 8 guías al precio de 1 (modelo landing de México): 7 guías con material existente, 1 nueva (temporada), 3 bonos nuevos de ingreso, precio $14.900, garantía propuesta de 30 días. Enlazada en WIKI/index.md.
+
+## 2026-12-05
 **Procesado:** ninguno de RAW/ (producción de creativos)
 **Cambios:** CREATIVOS/entregas/2026-12-05/ARG-brillo-propio/ — REG-N2_IMG_H10_v1 (anuncio de regalo de Navidad, concepto nuevo; Higgsfield, calidad alta 2K, 2 créditos; texto verificado) y NOMBRES-ANUNCIOS-261205-regalo-navidad.txt con el texto sugerido. Fila nueva en el historial de ad-builder.
 
