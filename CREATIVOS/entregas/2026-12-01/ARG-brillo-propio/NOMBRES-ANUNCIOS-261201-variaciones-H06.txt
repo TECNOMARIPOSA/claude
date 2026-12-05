@@ -1,0 +1,9 @@
+Variaciones del ganador VEL-N2_MOS_H06_v1 (Imagen 3, «Tu primera pieza esta semana · desde cero»)
+Mismo texto y misma estructura; cambian las piezas y la paleta. Todas 1:1, 2048 px.
+
+0112 VEL-N2_MOS_H06a_v1   corazones: aros de corazón, broche de corazón con su dibujo, aros de flor con perla (rosa y coral)
+0112 VEL-N2_MOS_H06b_v1   hojas: aros de hoja, libélula con su dibujo, aros redondos (verde esmeralda y turquesa)
+0112 VEL-N2_MOS_H06c_v1   luna y estrella: aros de luna, llavero de estrella con su dibujo, dije redondo (azul y dorado)
+
+Texto del anuncio: el mismo de la Imagen 3. Subir cada una como anuncio aparte, en el conjunto propio de la Imagen 3.
+0112 VEL-N2_MOS_H06d_v1   diseños nuevos: aros de gota lila bordándose y terminados, aros media luna con perlas, broche de loro (lila y dorado)

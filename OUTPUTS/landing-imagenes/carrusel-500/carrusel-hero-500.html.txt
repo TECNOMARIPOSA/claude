@@ -1,0 +1,22 @@
+<!-- CARRUSEL DEL HERO con fotos de 500 px.
+     1) Subí a Impultienda las 6 fotos de esta carpeta (1-...-500.webp a 6-...-500.webp).
+     2) Reemplazá URL_FOTO_1 … URL_FOTO_6 por sus URLs. Cada URL va DOS veces: en la primera tanda y en la copia.
+     3) Reemplazá con este bloque todo el <div class="brl-rail" data-brl-rail> … </div> actual. -->
+        <div class="brl-rail" data-brl-rail>
+          <div class="brl-grp">
+            <figure class="brl-res"><img src="URL_FOTO_1" alt="Aros y dije de corazón bordados con pedrería" width="500" height="500" loading="eager" decoding="async"></figure>
+            <figure class="brl-res"><img src="URL_FOTO_2" alt="Aros media luna bordados con perlas" width="500" height="500" loading="eager" decoding="async"></figure>
+            <figure class="brl-res"><img src="URL_FOTO_3" alt="Pulsera y libélula bordadas con mostacillas" width="500" height="500" loading="eager" decoding="async"></figure>
+            <figure class="brl-res"><img src="URL_FOTO_4" alt="Llavero de estrella y pin de pez bordados" width="500" height="500" loading="eager" decoding="async"></figure>
+            <figure class="brl-res"><img src="URL_FOTO_5" alt="Broche de loro bordado con mostacillas" width="500" height="500" loading="eager" decoding="async"></figure>
+            <figure class="brl-res"><img src="URL_FOTO_6" alt="Pines de libélula y mariposa bordados sobre una campera" width="500" height="500" loading="eager" decoding="async"></figure>
+          </div>
+          <div class="brl-grp" aria-hidden="true">
+            <figure class="brl-res"><img src="URL_FOTO_1" alt="" width="500" height="500" loading="eager" decoding="async"></figure>
+            <figure class="brl-res"><img src="URL_FOTO_2" alt="" width="500" height="500" loading="eager" decoding="async"></figure>
+            <figure class="brl-res"><img src="URL_FOTO_3" alt="" width="500" height="500" loading="eager" decoding="async"></figure>
+            <figure class="brl-res"><img src="URL_FOTO_4" alt="" width="500" height="500" loading="eager" decoding="async"></figure>
+            <figure class="brl-res"><img src="URL_FOTO_5" alt="" width="500" height="500" loading="eager" decoding="async"></figure>
+            <figure class="brl-res"><img src="URL_FOTO_6" alt="" width="500" height="500" loading="eager" decoding="async"></figure>
+          </div>
+        </div>
