@@ -1,5 +1,9 @@
 ## 2026-12-05
 **Procesado:** —
+**Cambios:** landing 8 guías: imágenes de guías y premium ahora cuadradas (1:1), al lado del texto en escritorio y debajo en celular; imágenes cuadradas nuevas para guías 1, 2, 3 y 7 (4 créditos) y recortes de las demás; los 16:9 quedan como `-16x9`. Nuevo mockup de las 9 guías (`brillo-propio-8g-mockup-todas-las-guias.webp`) para el resumen de la oferta.
+
+## 2026-12-05
+**Procesado:** —
 **Cambios:** imagen de la guía 2 (aros, collares y pulseras) rehecha solo con las piezas de las fotos del usuario (aros lila, aros perla/ámbar, pulsera, libélula); 1 crédito. La versión anterior queda como `-v1`.
 
 # Changelog

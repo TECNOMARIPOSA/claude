@@ -256,7 +256,23 @@ footer a{color:#e6cfb8;margin:0 8px;}
 .prem li::before{content:"✦";position:absolute;left:0;color:var(--gold);}
 .prem .bval{justify-content:center;color:#ecd9e3;}
 .prem .bval s{color:#ecd9e3;}
-.gcard .ph,.prem .ph{margin-bottom:12px;}
+.gcard .ph,.prem .ph{margin-bottom:0;}
+/* guías: texto arriba e imagen cuadrada abajo en celular; imagen cuadrada a la izquierda en pantallas grandes */
+.gcard{display:grid;gap:8px;}
+.gcard .ph{order:9;margin-top:6px;}
+.prem{display:flex;flex-direction:column;}
+.prem .ph{order:9;margin:14px auto 0;width:100%;max-width:340px;}
+@media(min-width:700px){
+  .guides{grid-template-columns:1fr;}
+  .gcard{grid-template-columns:210px 1fr;column-gap:22px;align-items:start;align-content:center;}
+  .gcard .ph{order:0;grid-column:1;grid-row:1/span 6;margin:0;align-self:center;}
+  .gcard>:not(.ph){grid-column:2;}
+  .prem{display:grid;grid-template-columns:260px 1fr;column-gap:26px;text-align:left;align-items:center;}
+  .prem .ph{order:0;grid-column:1;grid-row:1/span 7;margin:0;max-width:none;}
+  .prem>:not(.ph){grid-column:2;}
+  .prem p{margin-left:0;}
+  .prem .bval{justify-content:flex-start;}
+}
 .quote{font-family:'Fraunces',serif;font-style:italic;color:var(--plum-soft);font-size:16px;margin-bottom:6px;}
 .summary td.nm{color:var(--ink);font-weight:400;}
 .summary td.nm b{font-weight:600;}
@@ -393,18 +409,18 @@ footer a{color:#e6cfb8;margin:0 8px;}
     <h2>8 guías completas por el precio de una</h2>
     <p class="lead">Cada guía se puede leer sola, pero juntas te llevan de tu primera puntada a tu primera pieza ofrecida.</p>
     <div class="guides">
-<article class="gcard"><figure class="ph r-16x9" data-label="IMAGEN GUÍA 1 · brillo-propio-8g-guia1-empeza-aca.webp"><img alt="Portada de la guía 1" loading="lazy"></figure><span class="badge">Guía 1</span><h3>Empezá acá <span style="font-weight:500;font-size:16px;color:var(--soft);">· Materiales y puntadas</span></h3><p>Qué comprar, para qué sirve cada cosa y las puntadas base, paso a paso. Tu punto de partida.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div></article>
-<article class="gcard"><figure class="ph r-16x9" data-label="IMAGEN GUÍA 2 · brillo-propio-8g-guia2-aros-collares-pulseras.webp"><img alt="Portada de la guía 2" loading="lazy"></figure><span class="badge">Guía 2</span><h3>Aros, collares y pulseras <span style="font-weight:500;font-size:16px;color:var(--soft);">· bordados con mostacillas</span></h3><p>Las piezas que más se usan y más se ofrecen, explicadas desde cero.</p><div class="bval"><s>$12.900</s><span class="incl-tag">Incluida</span></div></article>
-<article class="gcard"><figure class="ph r-16x9" data-label="IMAGEN GUÍA 3 · brillo-propio-8g-guia3-animalitos-miniaturas.webp"><img alt="Portada de la guía 3" loading="lazy"></figure><span class="badge">Guía 3</span><h3>Animalitos y miniaturas <span style="font-weight:500;font-size:16px;color:var(--soft);">· pines, dijes y llaveros</span></h3><p>Piezas chicas, simpáticas y rápidas de hacer, ideales para regalar y para ofrecer.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div></article>
-<article class="gcard"><figure class="ph r-16x9" data-label="IMAGEN GUÍA 4 · brillo-propio-8g-guia4-frutas-flores.webp"><img alt="Portada de la guía 4" loading="lazy"></figure><span class="badge">Guía 4</span><h3>Frutas y diseños florales <span style="font-weight:500;font-size:16px;color:var(--soft);">· para bordar</span></h3><p>Cerezas, frutillas, flores y más, para sumar variedad a tu catálogo.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div></article>
-<article class="gcard"><figure class="ph r-16x9" data-label="IMAGEN GUÍA 5 · brillo-propio-8g-guia5-carteras-apliques.webp"><img alt="Portada de la guía 5" loading="lazy"></figure><span class="badge">Guía 5</span><h3>Carteras y apliques para ropa <span style="font-weight:500;font-size:16px;color:var(--soft);">· clutches, carteras y apliques</span></h3><p>Llevá el bordado a la ropa y a las carteras, con el mismo método.</p><div class="bval"><s>$8.900</s><span class="incl-tag">Incluida</span></div></article>
-<article class="gcard"><figure class="ph r-16x9" data-label="IMAGEN GUÍA 6 · brillo-propio-8g-guia6-cabello.webp"><img alt="Portada de la guía 6" loading="lazy"></figure><span class="badge">Guía 6</span><h3>Accesorios para el cabello <span style="font-weight:500;font-size:16px;color:var(--soft);">· vinchas y hebillas</span></h3><p>Piezas que se ven mucho y se venden bien, paso a paso.</p><div class="bval"><s>$8.900</s><span class="incl-tag">Incluida</span></div></article>
-<article class="gcard"><figure class="ph r-16x9" data-label="IMAGEN GUÍA 7 · brillo-propio-8g-guia7-primer-ingreso.webp"><img alt="Portada de la guía 7" loading="lazy"></figure><span class="badge">Guía 7</span><h3>Tu primer ingreso <span style="font-weight:500;font-size:16px;color:var(--soft);">· precio justo, fotos y venta</span></h3><p>Cómo ponerle precio a cada pieza, sacarle fotos con el celular y ofrecerla en Mercado Libre y redes sociales.</p><div class="bval"><s>$12.900</s><span class="incl-tag">Incluida</span></div></article>
-<article class="gcard"><figure class="ph r-16x9" data-label="IMAGEN GUÍA 8 · brillo-propio-8g-guia8-temporada.webp"><img alt="Portada de la guía 8" loading="lazy"></figure><span class="badge">Guía 8</span><h3>Creaciones de temporada <span style="font-weight:500;font-size:16px;color:var(--soft);">· Navidad, Día de la Madre y más</span></h3><p>Qué bordar para cada fecha fuerte del año: Navidad, Día de la Madre, Día del Amigo y San Valentín.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 1 · brillo-propio-8g-guia1-empeza-aca.webp"><img alt="Portada de la guía 1" loading="lazy"></figure><span class="badge">Guía 1</span><h3>Empezá acá <span style="font-weight:500;font-size:16px;color:var(--soft);">· Materiales y puntadas</span></h3><p>Qué comprar, para qué sirve cada cosa y las puntadas base, paso a paso. Tu punto de partida.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 2 · brillo-propio-8g-guia2-aros-collares-pulseras.webp"><img alt="Portada de la guía 2" loading="lazy"></figure><span class="badge">Guía 2</span><h3>Aros, collares y pulseras <span style="font-weight:500;font-size:16px;color:var(--soft);">· bordados con mostacillas</span></h3><p>Las piezas que más se usan y más se ofrecen, explicadas desde cero.</p><div class="bval"><s>$12.900</s><span class="incl-tag">Incluida</span></div></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 3 · brillo-propio-8g-guia3-animalitos-miniaturas.webp"><img alt="Portada de la guía 3" loading="lazy"></figure><span class="badge">Guía 3</span><h3>Animalitos y miniaturas <span style="font-weight:500;font-size:16px;color:var(--soft);">· pines, dijes y llaveros</span></h3><p>Piezas chicas, simpáticas y rápidas de hacer, ideales para regalar y para ofrecer.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 4 · brillo-propio-8g-guia4-frutas-flores.webp"><img alt="Portada de la guía 4" loading="lazy"></figure><span class="badge">Guía 4</span><h3>Frutas y diseños florales <span style="font-weight:500;font-size:16px;color:var(--soft);">· para bordar</span></h3><p>Cerezas, frutillas, flores y más, para sumar variedad a tu catálogo.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 5 · brillo-propio-8g-guia5-carteras-apliques.webp"><img alt="Portada de la guía 5" loading="lazy"></figure><span class="badge">Guía 5</span><h3>Carteras y apliques para ropa <span style="font-weight:500;font-size:16px;color:var(--soft);">· clutches, carteras y apliques</span></h3><p>Llevá el bordado a la ropa y a las carteras, con el mismo método.</p><div class="bval"><s>$8.900</s><span class="incl-tag">Incluida</span></div></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 6 · brillo-propio-8g-guia6-cabello.webp"><img alt="Portada de la guía 6" loading="lazy"></figure><span class="badge">Guía 6</span><h3>Accesorios para el cabello <span style="font-weight:500;font-size:16px;color:var(--soft);">· vinchas y hebillas</span></h3><p>Piezas que se ven mucho y se venden bien, paso a paso.</p><div class="bval"><s>$8.900</s><span class="incl-tag">Incluida</span></div></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 7 · brillo-propio-8g-guia7-primer-ingreso.webp"><img alt="Portada de la guía 7" loading="lazy"></figure><span class="badge">Guía 7</span><h3>Tu primer ingreso <span style="font-weight:500;font-size:16px;color:var(--soft);">· precio justo, fotos y venta</span></h3><p>Cómo ponerle precio a cada pieza, sacarle fotos con el celular y ofrecerla en Mercado Libre y redes sociales.</p><div class="bval"><s>$12.900</s><span class="incl-tag">Incluida</span></div></article>
+<article class="gcard"><figure class="ph r-1x1" data-label="IMAGEN GUÍA 8 · brillo-propio-8g-guia8-temporada.webp"><img alt="Portada de la guía 8" loading="lazy"></figure><span class="badge">Guía 8</span><h3>Creaciones de temporada <span style="font-weight:500;font-size:16px;color:var(--soft);">· Navidad, Día de la Madre y más</span></h3><p>Qué bordar para cada fecha fuerte del año: Navidad, Día de la Madre, Día del Amigo y San Valentín.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluida</span></div></article>
     </div>
 
     <div class="prem">
-      <figure class="ph r-16x9" data-label="IMAGEN GUÍA PREMIUM · brillo-propio-8g-premium-joyeria-lujo.webp"><img alt="Portada de la guía premium" loading="lazy"></figure>
+      <figure class="ph r-1x1" data-label="IMAGEN GUÍA PREMIUM · brillo-propio-8g-premium-joyeria-lujo.webp"><img alt="Portada de la guía premium" loading="lazy"></figure>
       <span class="badge bonus">Guía premium</span>
       <h3>Joyería de lujo con mostacillas y pedrería</h3>
       <p>Las piezas más vistosas de todo el paquete: accesorios de aspecto de lujo que se destacan y que podés ofrecer a un valor más alto.</p>
@@ -457,7 +473,7 @@ footer a{color:#e6cfb8;margin:0 8px;}
   <div class="wrap">
     <span class="eyebrow">Resumen de la oferta</span>
     <h2>Esto es todo lo que te llevás hoy</h2>
-    <figure class="ph r-1x1 offer-img" data-label="IMAGEN OFERTA COMPLETA · brillo-propio-8g-oferta-completa-v4.webp"><img alt="Oferta completa de Brillo Propio: 8 guías, guía premium y 6 bonos" loading="lazy"></figure>
+    <figure class="ph r-1x1 offer-img" data-label="IMAGEN MOCKUP DE TODAS LAS GUÍAS · brillo-propio-8g-mockup-todas-las-guias.webp"><img alt="Las 8 guías y la guía premium de Brillo Propio" loading="lazy"></figure>
     <div class="summary">
       <table>
 <tr><td class="nm"><b>Guía 1</b> · Empezá acá Materiales y puntadas</td><td><s class="sv">$9.900</s></td></tr>
