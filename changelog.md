@@ -1,5 +1,9 @@
 ## 2026-12-05
 **Procesado:** —
+**Cambios:** landing 8 guías reordenada según la landing modelo (hero → te suena → lo que vas a lograr → guías → bonos → así se ve por dentro → testimonios → resumen → primera puntada a primera venta → lo primero que podés ofrecer → resto); CTAs previos al resumen apuntan a #resumen; subtítulo del hero = versión de la oferta (8 guías + premium + 6 bonos); tarjetas de guía con etiqueta, título, subtítulo, formato, descripción, 3 viñetas, valor y botón; testimonios sin recorte; nuevo mockup en tablet de las 9 guías y mockup de los 6 bonos en el resumen (`mockup-todas-las-guias`, `mockup-bonos`). Páginas, cantidad de proyectos por guía y calificación no se inventaron.
+
+## 2026-12-05
+**Procesado:** —
 **Cambios:** landing 8 guías: imágenes de guías y premium ahora cuadradas (1:1), al lado del texto en escritorio y debajo en celular; imágenes cuadradas nuevas para guías 1, 2, 3 y 7 (4 créditos) y recortes de las demás; los 16:9 quedan como `-16x9`. Nuevo mockup de las 9 guías (`brillo-propio-8g-mockup-todas-las-guias.webp`) para el resumen de la oferta.
 
 ## 2026-12-05
