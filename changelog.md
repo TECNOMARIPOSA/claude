@@ -1,3 +1,7 @@
+## 2026-12-05
+**Procesado:** —
+**Cambios:** imagen de la guía 2 (aros, collares y pulseras) rehecha solo con las piezas de las fotos del usuario (aros lila, aros perla/ámbar, pulsera, libélula); 1 crédito. La versión anterior queda como `-v1`.
+
 # Changelog
 
 ## 2026-12-05 (imágenes sin mockup y ajustes de la landing)
