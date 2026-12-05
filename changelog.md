@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05 (bonos)
+**Procesado:** ninguno de RAW/ (bonos del competidor pasados por el usuario)
+**Cambios:** oferta Argentina pasa a 6 bonos (se suman calculadora de precio y mensajes para ofrecer; comienzo rápido pasa a plan de 7 días); valor total $138.500.
+
 ## 2026-12-05 (variante A confirmada)
 **Procesado:** ninguno de RAW/ (decisión del usuario)
 **Cambios:** OUTPUTS/2026-12-05-oferta-arg-8-guias-ingreso-extra.md: precio $19.900 por toda la oferta; tabla de mejoras necesarias de conversión y comparación con la colección premium del competidor.

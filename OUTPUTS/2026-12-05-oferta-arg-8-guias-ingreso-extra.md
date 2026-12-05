@@ -5,7 +5,7 @@ fuentes: [WIKI/pagina-de-ventas.md, WIKI/metricas-y-kpis.md, WIKI/aumento-de-aov
 estado: v3 · decidido por el usuario: variante A, todo en el frente a $19.900 (la guía premium va dentro de la oferta)
 ---
 
-# Oferta Argentina v3 · 8 guías + guía premium + 4 bonos · ángulo ingreso extra
+# Oferta Argentina v3 · 8 guías + guía premium + 6 bonos · ángulo ingreso extra
 
 ## Cuadro de la oferta
 
@@ -20,11 +20,13 @@ estado: v3 · decidido por el usuario: variante A, todo en el frente a $19.900 (
 | 7 | Guía · **Tu primer ingreso** | Precio justo, fotos, Mercado Libre y redes | Existe | $12.900 |
 | 8 | Guía · **Creaciones de temporada** | Navidad, Día de la Madre, Día del Amigo, San Valentín | **Nueva** | $9.900 |
 | P | Guía premium · **Joyería de lujo con mostacillas y pedrería** | Accesorios de aspecto de lujo, para cobrar más | **Nueva** | $14.900 |
-| B1 | Bono · **Creá tus propios diseños y patrones** | Contra «me quedo sin ideas» | Existe | $8.900 |
+| B1 | Bono · **Comienzo rápido: tus primeras 5 piezas para vender esta semana** | Plan de 7 días: 5 diseños fáciles, lista de compras, precio de cada una y mensaje para ofrecerla | **Nuevo** | $7.900 |
 | B2 | Bono · **Errores comunes y cómo arreglarlos** | Contra «me va a salir mal» | Existe | $5.900 |
-| B3 | Bono · **Comienzo rápido: vendé esta semana** | 5 diseños fáciles, plantilla de venta, lista de materiales | **Nuevo** | $7.900 |
-| B4 | Bono · **Transformá cualquier diseño en otro accesorio** | Contra «necesito variedad» | **Nuevo** | $6.900 |
-| | **Total por separado** | | | **$127.700** |
+| B3 | Bono · **Calculadora de precio** | Planilla: material + tiempo + empaque, con un ejemplo hecho. Contra «no sé cuánto cobrar» | **Nuevo** | $4.900 |
+| B4 | Bono · **Mensajes para ofrecer sin vergüenza** | Textos para WhatsApp e Instagram. Contra «me da pena ofrecer» | **Nuevo** | $5.900 |
+| B5 | Bono · **Creá tus propios diseños y patrones** | Incluye cuadrículas en blanco para imprimir. Contra «me quedo sin ideas» | Existe + cuadrículas | $8.900 |
+| B6 | Bono · **Transformá cualquier diseño en otro accesorio** | Contra «necesito variedad para ofrecer» | **Nuevo** | $6.900 |
+| | **Total por separado** | | | **$138.500** |
 
 Valores tachados: propuestos por mí. La premium vale $14.900 (no $24.900) para que ningún ítem valga más que el paquete entero.
 
@@ -58,3 +60,17 @@ La wiki da ~15 de cada 100 visitas que inician el pago en los anuncios ganadores
 
 ## Competidor: su «colección premium»
 En su frente tiene una «COLECCIÓN PREMIUM · Aretes con flecos y broches bordados: las piezas más vistosas del paquete, para cuando quieras lucirte». Es una colección dentro del paquete, no una guía aparte, y es de piezas chicas. Nuestra premium se diferencia si es una guía completa de piezas de aspecto de lujo y **que se pueden cobrar más**. Propuesta de contenido (a confirmar): collares tipo statement, sets de collar y aros, aros largos con pedrería, brazaletes y broches de lujo, y al menos un modelo con flecos para igualar su gancho.
+
+## Bonos del competidor (6, según su landing) y cómo se cruzan con los nuestros
+
+| Su bono | Objeción | Nuestro equivalente |
+|---|---|---|
+| 1 · Lista de compras sin plata tirada | «No sé qué comprar» | Guía 1 + lista dentro de B1 |
+| 2 · Se me enredó: errores y arreglos | «Se me enreda y se me suelta» | B2 |
+| 3 · Calculadora de precios | «No sé cuánto cobrar» | B3 (nuevo) |
+| 4 · Mensajes listos para vender | «Me da pena ofrecer» | B4 (nuevo) |
+| 5 · Plantillas en blanco | «Quiero mis propios diseños» | B5, con cuadrículas |
+| 6 · Tus primeras 5 piezas para vender | «No sé por cuál empezar» | B1, como plan de 7 días |
+| — | — | **B6 transformar diseños** y la **guía premium**: no los tiene |
+
+Nota: antes leí «8 bonos» en la captura de baja resolución; son 6. Valor total con $19.900: ahorro de $118.600. Ahorro, nombres y textos de los bonos deben ser propios, no copiados.
