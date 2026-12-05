@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05 (variante A confirmada)
+**Procesado:** ninguno de RAW/ (decisión del usuario)
+**Cambios:** OUTPUTS/2026-12-05-oferta-arg-8-guias-ingreso-extra.md: precio $19.900 por toda la oferta; tabla de mejoras necesarias de conversión y comparación con la colección premium del competidor.
+
 ## 2026-12-05 (v3 de la oferta y análisis de 86 USD)
 **Procesado:** ninguno de RAW/ (datos de campaña pasados por el usuario)
 **Cambios:** OUTPUTS/2026-12-05-oferta-arg-8-guias-ingreso-extra.md pasa a v3 (cuadro de oferta con valores, economía A/B con CPA de equilibrio); OUTPUTS/2026-12-05-analisis-brillo-propio-86-usd-caida-ventas.md (nuevo). Fila de lectura en el historial de ad-builder.
