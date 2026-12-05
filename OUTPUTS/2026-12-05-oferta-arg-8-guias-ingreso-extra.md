@@ -30,6 +30,20 @@ estado: v3 · decidido por el usuario: variante A, todo en el frente a $19.900 (
 
 Valores tachados: propuestos por mí. La premium vale $14.900 (no $24.900) para que ningún ítem valga más que el paquete entero.
 
+## Resumen de la oferta (para la landing)
+
+| Bloque | Qué lleva | Valor tachado |
+|---|---|---|
+| 8 guías | Empezá acá · aros, collares y pulseras · animalitos y miniaturas · frutas y florales · carteras y apliques · cabello · tu primer ingreso · temporada | $83.200 |
+| Guía premium | Joyería de lujo con mostacillas y pedrería | $14.900 |
+| 6 bonos | Comienzo rápido · errores · calculadora de precio · mensajes para ofrecer · diseños propios + cuadrículas · transformar diseños | $40.400 |
+| **Todo por separado** | 15 productos | **$138.500** |
+| **Hoy, pago único** | | **$19.900** |
+| **Te ahorrás** | | **$118.600** |
+| Garantía | 30 días (propuesta, pendiente de confirmar) | |
+
+**Por producir:** guía 8, guía premium, bonos 1, 3, 4 y 6, cuadrículas del bono 5. **A verificar:** guías 3 y 4.
+
 ## Economía con los números reales
 
 Datos: precio actual $18.900, neto ≈ 91 % (≈ $17.180), dólar tarjeta $2.100 (historial de ad-builder), 86 USD gastados, $165.000 netos.
@@ -43,7 +57,7 @@ Datos: precio actual $18.900, neto ≈ 91 % (≈ $17.180), dólar tarjeta $2.100
 
 ## Notas
 - La oferta frontal no cambia el precio de forma relevante en A (+$1.000): sirve solo si el paquete mayor sube la conversión.
-- En B el frente conserva el precio y el paquete grande (8 guías + 4 bonos); la premium se ofrece justo después del pago (WIKI/embudo-vsl-post-pago.md: OTO en Impultienda, con downsell).
+- En B el frente conserva el precio y el paquete grande (8 guías + 6 bonos); la premium se ofrece justo después del pago (WIKI/embudo-vsl-post-pago.md: OTO en Impultienda, con downsell).
 - Garantía propuesta: 30 días, para igualar al competidor.
 - Pendiente: número real de diseños/proyectos (hoy 60 / 100 / 150 en distintas piezas) y qué hay hecho de las guías 3 y 4.
 
