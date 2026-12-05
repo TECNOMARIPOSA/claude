@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05 (imágenes de la landing 8 guías)
+**Procesado:** ninguno de RAW/ (producción de imágenes)
+**Cambios:** OUTPUTS/landing-imagenes/brillo-propio-8g-*.webp (16 archivos): portadas de las 8 guías, de la premium y de los 6 bonos (16:9, 1344×752) y oferta completa v4 (1:1, 1024×1024). Higgsfield gpt_image_2_6, calidad media, 1k, 1 crédito cada una (16 en total, saldo 852,25 a 836,25); estilo de referencia: portada del bono de errores. Bonos 2 y 5 rehechos con la numeración nueva; textos verificados uno por uno. La landing 8-guias-v1 tiene un espacio por imagen con el nombre del archivo en data-label; falta subirlas a Impultienda y pegar las URL en cada src.
+
 ## 2026-12-05 (landing 8 guías)
 **Procesado:** ninguno de RAW/ (generación de landing)
 **Cambios:** OUTPUTS/2026-12-05-landing-brillo-propio-8-guias-v1.txt — landing nueva sobre la base de la C2: hero de ingreso extra, camino en 4 pasos, 8 guías, guía premium, 6 bonos, resumen de 15 productos (total y ahorro calculados por script), garantía de 30 días. Probada con Playwright a 390 y 1280 px, sin errores ni scroll horizontal; altura móvil ~19.000 px.
