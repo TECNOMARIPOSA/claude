@@ -1,5 +1,9 @@
 ## 2026-12-07
 **Procesado:** —
+**Cambios:** versión de la landing con las 17 imágenes incrustadas (base64, comprimidas, ~1,6 MB) para que se vean sin depender del repo: `OUTPUTS/2026-12-07-landing-brillo-propio-8-guias-imagenes-incrustadas.txt`. Los links raw de GitHub dan 404 mientras las imágenes no estén subidas.
+
+## 2026-12-07
+**Procesado:** —
 **Cambios:** guías 1, 3, 4, 6, 7, 8 y premium rehechas en estilo foto realista sobre lino, todo dentro del cuadrado (7 créditos, aprobados por el usuario). La premium lleva el par de aros de strass con flecos más los aros media luna de perlas aportados. Las versiones sobre satén quedan como `-v2-satin`. Mockup en tablet actualizado con las 9 imágenes nuevas.
 
 ## 2026-12-07
