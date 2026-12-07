@@ -339,20 +339,7 @@ html{scroll-behavior:smooth;}
   </div>
 </header>
 
-<!-- ============ 2. ¿TE SUENA FAMILIAR? ============ -->
-<section class="pains">
-  <div class="wrap">
-    <span class="eyebrow">¿Te suena familiar?</span>
-    <h2>Esta propuesta es para vos si alguna vez pensaste…</h2>
-    <div class="grid2 grid-pains">
-      <div class="card"><span class="ico">💭</span><h3>«Quisiera sumar un ingreso extra, pero no sé por dónde empezar»</h3><p>Querés algo que puedas hacer desde tu casa, a tu ritmo, sin una inversión enorme.</p></div>
-      <div class="card"><span class="ico">🧵</span><h3>«Se ve lindo, pero seguro es muy difícil»</h3><p>No hace falta un talento especial: se aprende puntada a puntada, con cada paso explicado.</p></div>
-      <div class="card"><span class="ico">👛</span><h3>«No sé cuánto cobrar ni cómo ofrecer»</h3><p>Por eso incluimos una guía de venta, una calculadora de precio y mensajes listos para copiar.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 3. LO QUE VAS A LOGRAR ============ -->
+<!-- ============ 2. LO QUE VAS A LOGRAR ============ -->
 <section style="background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
   <div class="wrap">
     <span class="eyebrow">Lo que vas a lograr</span>
@@ -366,7 +353,7 @@ html{scroll-behavior:smooth;}
   </div>
 </section>
 
-<!-- ============ 4. 8 GUÍAS POR EL PRECIO DE UNA ============ -->
+<!-- ============ 3. 8 GUÍAS POR EL PRECIO DE UNA ============ -->
 <section id="guias" class="includes">
   <div class="wrap">
     <span class="eyebrow">Qué vas a recibir</span>
@@ -395,7 +382,7 @@ html{scroll-behavior:smooth;}
   </div>
 </section>
 
-<!-- ============ 5. BONOS ============ -->
+<!-- ============ 4. BONOS ============ -->
 <section class="bonuses">
   <div class="wrap">
     <span class="eyebrow">Bonos incluidos</span>
@@ -412,7 +399,7 @@ html{scroll-behavior:smooth;}
   </div>
 </section>
 
-<!-- ============ 6. ASÍ SE VE POR DENTRO (carrusel con flechas) ============ -->
+<!-- ============ 5. ASÍ SE VE POR DENTRO (carrusel con flechas) ============ -->
 <!-- La imagen del centro se ve grande y completa; las de los costados quedan más chicas. Pasa sola cada 4 segundos; se puede usar con las flechas, los puntos, tocando una imagen lateral o deslizando con el dedo. Para sumar más imágenes, copiá una línea <figure class="cf-slide">. -->
 <section>
   <div class="wrap">
@@ -430,7 +417,7 @@ html{scroll-behavior:smooth;}
   </div>
 </section>
 
-<!-- ============ 7. PRUEBA SOCIAL ============ -->
+<!-- ============ 6. PRUEBA SOCIAL ============ -->
 <section id="prueba" style="background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
   <div class="wrap">
     <span class="eyebrow">Mensajes de quienes ya empezaron</span>
@@ -445,7 +432,7 @@ html{scroll-behavior:smooth;}
   </div>
 </section>
 
-<!-- ============ 8. RESUMEN DE LA OFERTA ============ -->
+<!-- ============ 7. RESUMEN DE LA OFERTA ============ -->
 <section id="resumen">
   <div class="wrap">
     <span class="eyebrow">Resumen de la oferta</span>
@@ -481,38 +468,7 @@ html{scroll-behavior:smooth;}
   </div>
 </section>
 
-<!-- ============ 9. DE LA PRIMERA PUNTADA A TU PRIMERA VENTA ============ -->
-<section>
-  <div class="wrap">
-    <span class="eyebrow">De la primera puntada a tu primera venta</span>
-    <h2>Cuatro pasos para convertir un hobby en ingreso extra</h2>
-    <div class="steps4">
-      <div class="card"><h3>Aprendés lo básico</h3><p>Materiales y puntadas, con lista de compras para no gastar de más.</p></div>
-      <div class="card"><h3>Hacés tu primera pieza</h3><p>Aros, pulseras, llaveros o lo que más te guste, paso a paso.</p></div>
-      <div class="card"><h3>Le ponés precio</h3><p>Sumás materiales, tiempo y empaque con la calculadora, y sacás fotos prolijas con el celular.</p></div>
-      <div class="card"><h3>La ofrecés</h3><p>Por WhatsApp, Instagram y Mercado Libre, con mensajes listos para copiar.</p></div>
-    </div>
-    <p class="center" style="margin-top:22px;"><a class="btn btn-green cta" href="/checkout">Quiero mi paquete completo<small>8 guías + premium + 6 bonos</small></a></p>
-  </div>
-</section>
-
-<!-- ============ 10. LO PRIMERO QUE PODÉS OFRECER ============ -->
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Lo primero que podés ofrecer</span>
-    <h2>Piezas fáciles de hacer y fáciles de ofrecer</h2>
-    <div class="offerlist">
-      <div class="card"><h3>💎 Aros y pulseras</h3><p>Lo que más se usa y lo más fácil de regalar.</p></div>
-      <div class="card"><h3>🐞 Llaveros y pines</h3><p>Piezas chicas, rápidas y con muchísimo encanto.</p></div>
-      <div class="card"><h3>🎀 Hebillas y vinchas</h3><p>Accesorios para el cabello que se ven y se venden.</p></div>
-      <div class="card"><h3>👜 Carteras y apliques</h3><p>Para ropa y carteras, con el mismo método.</p></div>
-      <div class="card"><h3>🍒 Frutas y flores</h3><p>Diseños con colores que llaman la atención.</p></div>
-      <div class="card"><h3>🎄 Regalos de temporada</h3><p>Navidad, Día de la Madre, Día del Amigo y más.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 12. OFERTA ============ -->
+<!-- ============ 8. OFERTA ============ -->
 <section id="oferta">
   <div class="wrap">
     <div class="offer-card">
@@ -542,7 +498,7 @@ html{scroll-behavior:smooth;}
   </div>
 </section>
 
-<!-- ============ 13. GARANTÍA ============ -->
+<!-- ============ 9. GARANTÍA ============ -->
 <section class="guar">
   <div class="wrap">
     <div class="guar-box">
@@ -553,7 +509,7 @@ html{scroll-behavior:smooth;}
   </div>
 </section>
 
-<!-- ============ 14. FAQ ============ -->
+<!-- ============ 10. FAQ ============ -->
 <section id="faq">
   <div class="wrap">
     <span class="eyebrow">Preguntas frecuentes</span>
@@ -575,7 +531,7 @@ html{scroll-behavior:smooth;}
   </div>
 </section>
 
-<!-- ============ 15. CIERRE ============ -->
+<!-- ============ 11. CIERRE ============ -->
 <section class="final">
   <div class="wrap">
     <span class="eyebrow" style="color:var(--gold-lt);">Tu primera pieza te espera</span>
@@ -717,7 +673,7 @@ html{scroll-behavior:smooth;}
 
   /* barra fija al hacer scroll */
   var st=document.getElementById('stk');
-  var bon=document.querySelector('.pains');
+  var bon=document.querySelector('#guias');
   function chk(){
     var fin=bon?bon.getBoundingClientRect().bottom+window.scrollY:99999;
     st.classList.toggle('show',window.scrollY+window.innerHeight>fin);

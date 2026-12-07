@@ -1,3 +1,7 @@
+## 2026-12-07
+**Procesado:** —
+**Cambios:** landing 8 guías acortada siguiendo la landing modelo: se quitaron «¿Te suena familiar?», «De la primera puntada a tu primera venta» y «Lo primero que podés ofrecer» (repetían lo de las guías); tarjetas de guía otra vez cortas (título, una línea, valor); bonos sin la cita de objeción; el botón fijo se activa al llegar a las guías.
+
 ## 2026-12-05
 **Procesado:** —
 **Cambios:** landing acortada según la landing modelo: tarjetas de guía otra vez cortas (título, línea, valor), bonos sin cita ni valor, sin viñetas en hero ni premium, sin la sección «Cómo funciona» ni la lista repetida dentro de la tarjeta de oferta. Borrador de portada de libro en tablet para la guía 1 (hecho con código, 0 créditos), a la espera de aprobación.
