@@ -1,5 +1,9 @@
 ## 2026-12-07
 **Procesado:** —
+**Cambios:** guías 1, 3, 4, 6, 7, 8 y premium rehechas en estilo foto realista sobre lino, todo dentro del cuadrado (7 créditos, aprobados por el usuario). La premium lleva el par de aros de strass con flecos más los aros media luna de perlas aportados. Las versiones sobre satén quedan como `-v2-satin`. Mockup en tablet actualizado con las 9 imágenes nuevas.
+
+## 2026-12-07
+**Procesado:** —
 **Cambios:** guía 2 rehecha en estilo foto realista sobre lino con las piezas aportadas (aros lila, aros perla/ámbar, pulsera, libélula, hilo y aguja); 1 crédito. La versión sobre satén queda como `-v2-satin`. Pendiente de aprobación: guías 1, 3, 4, 6, 7, 8 y premium.
 
 ## 2026-12-07
