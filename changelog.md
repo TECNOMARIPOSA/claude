@@ -1,5 +1,9 @@
 ## 2026-12-07
 **Procesado:** —
+**Cambios:** guía 5: la imagen suma una flor de aplique para ropa (sobre un retazo de jean) junto a la cartera, en estilo foto realista sobre lino; 1 crédito. La versión solo cartera queda como `-v2-solo-cartera`. Pendiente de aprobación del usuario: rehacer las otras guías en este estilo.
+
+## 2026-12-07
+**Procesado:** —
 **Cambios:** imagen de la guía 5 (carteras y apliques) regenerada con la cartera bordada de medusas aportada por el usuario más una manija turquesa a juego, sin texto ni clutch (1 crédito); la anterior queda como `-v1`; mockup tablet de las guías actualizado.
 
 ## 2026-12-07
