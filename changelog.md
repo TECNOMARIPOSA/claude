@@ -1,5 +1,9 @@
 ## 2026-12-07
 **Procesado:** —
+**Cambios:** imagen de la guía premium con fondo de satén rosa empolvado (1 crédito, aprobado por el usuario); la de fondo lino queda como `-v3-lino`. Mockup en tablet y landing con imágenes incrustadas actualizados.
+
+## 2026-12-07
+**Procesado:** —
 **Cambios:** versión de la landing con las 17 imágenes incrustadas (base64, comprimidas, ~1,6 MB) para que se vean sin depender del repo: `OUTPUTS/2026-12-07-landing-brillo-propio-8-guias-imagenes-incrustadas.txt`. Los links raw de GitHub dan 404 mientras las imágenes no estén subidas.
 
 ## 2026-12-07
