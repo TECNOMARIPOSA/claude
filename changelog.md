@@ -1,5 +1,9 @@
 ## 2026-12-07
 **Procesado:** —
+**Cambios:** guía 2 rehecha en estilo foto realista sobre lino con las piezas aportadas (aros lila, aros perla/ámbar, pulsera, libélula, hilo y aguja); 1 crédito. La versión sobre satén queda como `-v2-satin`. Pendiente de aprobación: guías 1, 3, 4, 6, 7, 8 y premium.
+
+## 2026-12-07
+**Procesado:** —
 **Cambios:** guía 5: la imagen suma una flor de aplique para ropa (sobre un retazo de jean) junto a la cartera, en estilo foto realista sobre lino; 1 crédito. La versión solo cartera queda como `-v2-solo-cartera`. Pendiente de aprobación del usuario: rehacer las otras guías en este estilo.
 
 ## 2026-12-07
