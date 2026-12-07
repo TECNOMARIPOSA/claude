@@ -1,5 +1,9 @@
 ## 2026-12-07
 **Procesado:** —
+**Cambios:** landing 8 guías: el primer botón del hero lleva a «Qué vas a recibir» (#guias); las 17 imágenes de guías, premium, bonos y mockups ahora cargan desde el repo (raw.githubusercontent.com, rama add-landing-replicator-skill; solo se ven cuando la rama esté subida).
+
+## 2026-12-07
+**Procesado:** —
 **Cambios:** landing 8 guías acortada siguiendo la landing modelo: se quitaron «¿Te suena familiar?», «De la primera puntada a tu primera venta» y «Lo primero que podés ofrecer» (repetían lo de las guías); tarjetas de guía otra vez cortas (título, una línea, valor); bonos sin la cita de objeción; el botón fijo se activa al llegar a las guías.
 
 ## 2026-12-05
