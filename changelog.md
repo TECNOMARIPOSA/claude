@@ -1,5 +1,9 @@
 ## 2026-12-07
 **Procesado:** —
+**Cambios:** imagen de la guía 5 (carteras y apliques) regenerada con la cartera bordada de medusas aportada por el usuario más una manija turquesa a juego, sin texto ni clutch (1 crédito); la anterior queda como `-v1`; mockup tablet de las guías actualizado.
+
+## 2026-12-07
+**Procesado:** —
 **Cambios:** landing 8 guías: el primer botón del hero lleva a «Qué vas a recibir» (#guias); las 17 imágenes de guías, premium, bonos y mockups ahora cargan desde el repo (raw.githubusercontent.com, rama add-landing-replicator-skill; solo se ven cuando la rama esté subida).
 
 ## 2026-12-07
