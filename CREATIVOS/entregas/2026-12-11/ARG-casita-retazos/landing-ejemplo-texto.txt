@@ -5,12 +5,12 @@ Estructura: WIKI/pagina-de-ventas.md · Precios y datos entre [corchetes] son de
 BORRADOR DE MODELADO · textos, precios y fotos son de ejemplo para evaluar la estructura
 
 ==================== BARRA SUPERIOR ====================
-Oferta de lanzamiento · termina en 25d 23:41:03
+Oferta de lanzamiento · termina en 25d 23:07:46
 
 ==================== 1 · PROMESA ====================
-Cosé este finde una muñeca y su casita de tela con los retazos que ya tenés
+¿Y si este finde le cosés a tu peque una muñeca y su casita de tela, con los retazos que ya tenés?
 
-Patrones listos para imprimir, con fotos y videos paso a paso. No comprás telas nuevas y no hace falta que hayas cosido una muñeca antes.
+Moldes listos para imprimir, con medidas claras y un paso a paso con fotos y videos. Sin comprar telas nuevas y sin adivinar cómo sigue.
 
 1
 muñeca de bolsillo
@@ -37,16 +37,23 @@ Guardás ideas de muñecas en Pinterest, pero los moldes que encontrás no traen
 Alguna vez cosiste una muñeca y quedó torcida, y no supiste en qué te equivocaste.
 🎁
 Querés regalarle algo hecho a mano a una nena o un nene, y no otro juguete de plástico.
+📵
+Querés que tu peque juegue con algo que no tenga pantalla ni batería.
 ⏳
 No tenés tiempo para cursos largos: querés un proyecto que puedas terminar en un fin de semana.
 
-No es falta de habilidad: es falta de un molde claro y de un paso a paso que no te deje adivinando.
+No es falta de habilidad: te faltaba un método. Un molde con medidas claras y un paso a paso que no te deje adivinando.
 
 ==================== 3 · BENEFICIOS ====================
 LO QUE VAS A LOGRAR
-Al terminar el finde vas a tener…
+Un juguete de tela que invita a jugar sin pantallas
 
-No es solo un patrón: es un regalo que alguien va a guardar durante años.
+Y un proyecto que disfrutás vos mientras lo cosés: al terminar el finde tenés un regalo para guardar durante años.
+
+🧸
+Juego sin pantallas
+
+Una casita para abrir, una muñeca para inventar historias y ambientes para armar escenas con las manos.
 
 🎀
 Un regalo que nadie más tiene
@@ -73,9 +80,27 @@ Seguridad en cada paso
 
 Fotos y videos de apoyo para que sepas qué viene después y llegues al final sin trabarte.
 
+¿Para qué la querés? Elegí tu camino
+🧸 Para jugar
+🎁 Para regalar
+🧵 Para vender
+Que suelte la pantalla y juegue con las manos
+Una muñeca para inventar historias en cada ambiente
+Una casita que se abre, se cierra y se lleva a todos lados
+Un juguete suave, para jugar siempre con la supervisión de un adulto [CONFIRMAR edad]
+Un regalo que se guarda toda la vida
+Para cumpleaños, Reyes o el Día de las Infancias
+Con los colores y las telas que elijas vos, nunca dos iguales
+Ideal para abuelas, madrinas y tías que cosen
+Armalas para otras personas
+Elegí telas y combinaciones para que cada una sea única
+Sumá tus etiquetas y tu packaging (viene en los regalos de abajo)
+Un molde claro: cada pieza te sale igual de bien la segunda vez
+[DEFINIR LICENCIA: si el kit es solo de uso personal, QUITAR esta pestaña y el regalo 3. No prometer ingresos ni cifras: Meta puede rechazar los anuncios.]
+
 ==================== 4 · PRODUCTO ====================
 EL KIT
-Qué vas a recibir
+No es un molde suelto: es un mundo entero para jugar
 
 Todo en PDF, para descargar apenas pagás e imprimir en casa en A4 o carta.
 
@@ -115,6 +140,8 @@ Cosés a tu ritmo
 
 Con tus retazos, de a una página por vez.
 
+Quiero mi kit — $17.990
+
 Es un producto 100% digital: no se envía nada físico y las telas y materiales no están incluidos.
 
 ==================== 5 · OFERTA (botón + resumen) ====================
@@ -123,7 +150,7 @@ Tu kit completo, en un solo pago
 Muñeca + casita de 7 ambientes
 Libro de aventuras de 7 escenas
 Fotos y videos paso a paso
-3 bonus incluidos
+4 regalos incluidos
 Descarga inmediata
 Precio normal $29.990
 $17.990
@@ -133,9 +160,9 @@ La oferta termina en
 DÍAS
 23
 HORAS
-41
+07
 MIN
-03
+46
 SEG
 Quiero mi kit — $17.990
 
@@ -154,13 +181,13 @@ Descargá el kit y mirá los patrones con calma. Si dentro de los primeros 30 d�
 
 ==================== 7 · BONUS ====================
 INCLUIDO HOY
-3 bonus para empezar con el pie derecho
+4 regalos para arrancar con el pie derecho
 
-Valor total de los bonus: $14.000 · hoy sin costo.
+Valor total de los regalos: $17.500 · hoy sin costo.
 
 MOCKUP
 Guía de retazos
-BONUS 1
+REGALO 1
 Guía para elegir y combinar tus retazos
 
 Qué telas funcionan mejor, cómo combinar estampados y cómo aprovechar cada recorte sin desperdiciar.
@@ -168,15 +195,23 @@ Qué telas funcionan mejor, cómo combinar estampados y cómo aprovechar cada re
 $5.000 Gratis hoy
 MOCKUP
 Ropita extra
-BONUS 2
+REGALO 2
 Moldes de ropita y accesorios extra
 
 Más prendas para vestir a tu muñeca y variar el look de cada regalo.
 
 $4.500 Gratis hoy
 MOCKUP
+Etiquetas y packaging
+REGALO 3
+Etiquetas imprimibles y packaging para regalar
+
+Etiquetas, tarjetitas y una idea de empaque para entregar tu muñeca y tu casita como un regalo de verdad.
+
+$3.500 Gratis hoy
+MOCKUP
 Mini proyecto
-BONUS 3
+REGALO 4
 Mini proyecto de temporada
 
 Una escena extra para sumar a la casita en fechas especiales: Reyes, cumpleaños o fiestas.
@@ -230,13 +265,13 @@ Sí, el pago se adapta a tu moneda al finalizar la compra. [CONFIRMAR multidivis
 Es un juguete para jugar con supervisión de un adulto. Si lleva piezas pequeñas, recomendamos la edad que corresponda en tu caso. [DEFINIR edad mínima y aviso de piezas pequeñas; revisar normativa de juguetes con un profesional]
 
 ==================== 10 · CTA FINAL ====================
-Tus retazos ya tienen un destino
+Este finde, tus retazos se vuelven el juguete favorito de tu peque
 
-Elegí el próximo fin de semana para coser algo que va a quedar en la familia.
+Una casita y una muñeca hechas por vos: sin pantallas, sin telas nuevas y con un paso a paso que te acompaña.
 
 Muñeca + casita de 7 ambientes + libro de aventuras
 Fotos y videos paso a paso
-3 bonus incluidos
+4 regalos incluidos
 Garantía de 30 días
 Antes $29.990
 $17.990

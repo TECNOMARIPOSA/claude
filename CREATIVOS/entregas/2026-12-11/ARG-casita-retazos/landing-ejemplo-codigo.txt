@@ -82,6 +82,18 @@
   .card .ico{font-size:1.9rem;display:block;margin-bottom:6px}
   .card p{margin:6px 0 0;color:#4f423b}
 
+  /* ---------- 3b. Elegí tu camino ---------- */
+  .paths{max-width:720px;margin:34px auto 0;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow)}
+  .paths-h{text-align:center;margin-bottom:14px}
+  .tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:16px}
+  .tab{font:inherit;font-weight:800;border:2px solid var(--line);background:var(--cream);color:var(--ink);padding:9px 16px;border-radius:999px;cursor:pointer}
+  .tab.on{background:var(--terra);border-color:var(--terra);color:#fff}
+  .panel{display:none}.panel.on{display:block}
+  .panel h3{margin-bottom:8px}
+  .panel ul{list-style:none}
+  .panel li{padding:8px 0 8px 26px;position:relative;border-bottom:1px dashed var(--line)}
+  .panel li:before{content:"✓";position:absolute;left:3px;color:var(--sage);font-weight:900}
+
   /* ---------- 4. Producto ---------- */
   .product{background:var(--sage-l)}
   .pgrid{display:grid;gap:20px;margin-top:24px}
@@ -161,7 +173,11 @@
   MODELO DE ESTRUCTURA (WIKI/pagina-de-ventas.md): 10 bloques, en este orden
    1 Promesa · 2 Dolores · 3 Beneficios · 4 Producto con mockups · 5 Botón + resumen de oferta
    6 Garantía · 7 Bonus · 8 Testimonios · 9 Preguntas frecuentes · 10 CTA final con resumen
-  CTAs: 3  →  bloque 1, bloque 5, bloque 10   |  Todos usan la clase .js-cta (dispara AddToCart)
+  CTAs: 4  →  bloque 1, bloque 4 (adicional), bloque 5, bloque 10   |  Todos usan la clase .js-cta (dispara AddToCart)
+  ÁNGULO DE VENTA tomado de la landing validada de AR (Emprende y Crea), adaptado a un producto que SÍ se cose:
+   · gancho «¿Y si este finde…?» + «tu peque»  · juguete que juega sin pantallas  · «Elegí tu camino» (jugar / regalar / vender)
+   · «no es falta de habilidad, te faltaba un método»  · «no es un molde suelto, es un mundo entero»  · regalos para arrancar
+   NO se tomó: «sin coser» (tu producto se cose), cifras de ingresos, ni sus textos literales.
   Reglas de la wiki aplicadas: ahorro en PESOS (no en %), precio tachado, transformación antes que características,
   texto del botón con el precio (para que nadie piense que es gratis), 3–6 dolores y 3–6 beneficios.
   Para publicar: (1) reemplazar todos los [PLACEHOLDER], (2) quitar class="draft-mode" del <body>,
@@ -177,8 +193,8 @@
 <header class="hero">
   <div class="wrap grid">
     <div>
-      <h1>Cosé este finde una <em>muñeca</em> y su <em>casita de tela</em> con los retazos que ya tenés</h1>
-      <p class="lead">Patrones listos para imprimir, con fotos y videos paso a paso. No comprás telas nuevas y no hace falta que hayas cosido una muñeca antes.</p>
+      <h1>¿Y si este finde le cosés a tu peque una <em>muñeca</em> y su <em>casita de tela</em>, con los retazos que ya tenés?</h1>
+      <p class="lead">Moldes listos para imprimir, con medidas claras y un paso a paso con fotos y videos. Sin comprar telas nuevas y sin adivinar cómo sigue.</p>
       <div class="nums" aria-label="Lo que vas a coser">
         <div><b>1</b><small>muñeca de bolsillo</small></div>
         <div><b>7</b><small>ambientes en la casita</small></div>
@@ -205,9 +221,10 @@
       <li><i>📌</i><span>Guardás ideas de muñecas en Pinterest, pero los moldes que encontrás no traen medidas claras.</span></li>
       <li><i>🪡</i><span>Alguna vez cosiste una muñeca y quedó torcida, y no supiste en qué te equivocaste.</span></li>
       <li><i>🎁</i><span>Querés regalarle algo hecho a mano a una nena o un nene, y no otro juguete de plástico.</span></li>
+      <li><i>📵</i><span>Querés que tu peque juegue con algo que no tenga pantalla ni batería.</span></li>
       <li><i>⏳</i><span>No tenés tiempo para cursos largos: querés un proyecto que puedas terminar en un fin de semana.</span></li>
     </ul>
-    <p class="closer">No es falta de habilidad: es falta de un molde claro y de un paso a paso que no te deje adivinando.</p>
+    <p class="closer">No es falta de habilidad: te faltaba un método. Un molde con medidas claras y un paso a paso que no te deje adivinando.</p>
   </div>
 </section>
 
@@ -215,14 +232,50 @@
 <section class="reveal">
   <div class="wrap">
     <span class="eyebrow">Lo que vas a lograr</span>
-    <h2>Al terminar el finde vas a tener…</h2>
-    <p class="sub">No es solo un patrón: es un regalo que alguien va a guardar durante años.</p>
+    <h2>Un juguete de tela que invita a jugar sin pantallas</h2>
+    <p class="sub">Y un proyecto que disfrutás vos mientras lo cosés: al terminar el finde tenés un regalo para guardar durante años.</p>
     <div class="cards three">
+      <div class="card"><span class="ico">🧸</span><h3>Juego sin pantallas</h3><p>Una casita para abrir, una muñeca para inventar historias y ambientes para armar escenas con las manos.</p></div>
       <div class="card"><span class="ico">🎀</span><h3>Un regalo que nadie más tiene</h3><p>Una muñeca y una casita únicas, hechas por vos, con las telas que elegiste.</p></div>
       <div class="card"><span class="ico">♻️</span><h3>Retazos con destino</h3><p>Aquello que dormía en el cajón se convierte en cortinas, alfombras y almohadones en miniatura.</p></div>
       <div class="card"><span class="ico">🧘</span><h3>Un rato de calma</h3><p>Coser de a una página por vez, sin pantallas y sin apuro. Un proyecto para disfrutar el proceso.</p></div>
       <div class="card"><span class="ico">🧳</span><h3>Una casita que se lleva a todos lados</h3><p>Se pliega, se guarda y se abre para jugar donde estén: la plaza, el auto, la casa de la abuela.</p></div>
       <div class="card"><span class="ico">🎥</span><h3>Seguridad en cada paso</h3><p>Fotos y videos de apoyo para que sepas qué viene después y llegues al final sin trabarte.</p></div>
+    </div>
+
+    <!-- ⬆ SUB-BLOQUE NUEVO — ángulo «Elegí tu camino» (tomado de la landing validada de AR; aprobado por el usuario) -->
+    <div class="paths">
+      <h3 class="paths-h">¿Para qué la querés? Elegí tu camino</h3>
+      <div class="tabs" role="tablist" aria-label="Para qué la querés">
+        <button class="tab on" role="tab" id="t1" aria-selected="true" aria-controls="p1">🧸 Para jugar</button>
+        <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="p2">🎁 Para regalar</button>
+        <button class="tab" role="tab" id="t3" aria-selected="false" aria-controls="p3">🧵 Para vender</button>
+      </div>
+      <div class="panel on" id="p1" role="tabpanel" aria-labelledby="t1">
+        <h3>Que suelte la pantalla y juegue con las manos</h3>
+        <ul>
+          <li>Una muñeca para inventar historias en cada ambiente</li>
+          <li>Una casita que se abre, se cierra y se lleva a todos lados</li>
+          <li>Un juguete suave, para jugar siempre con la supervisión de un adulto [CONFIRMAR edad]</li>
+        </ul>
+      </div>
+      <div class="panel" id="p2" role="tabpanel" aria-labelledby="t2">
+        <h3>Un regalo que se guarda toda la vida</h3>
+        <ul>
+          <li>Para cumpleaños, Reyes o el Día de las Infancias</li>
+          <li>Con los colores y las telas que elijas vos, nunca dos iguales</li>
+          <li>Ideal para abuelas, madrinas y tías que cosen</li>
+        </ul>
+      </div>
+      <div class="panel" id="p3" role="tabpanel" aria-labelledby="t3">
+        <h3>Armalas para otras personas</h3>
+        <ul>
+          <li>Elegí telas y combinaciones para que cada una sea única</li>
+          <li>Sumá tus etiquetas y tu packaging (viene en los regalos de abajo)</li>
+          <li>Un molde claro: cada pieza te sale igual de bien la segunda vez</li>
+        </ul>
+        <div class="ph-note">[DEFINIR LICENCIA: si el kit es solo de uso personal, QUITAR esta pestaña y el regalo 3. No prometer ingresos ni cifras: Meta puede rechazar los anuncios.]</div>
+      </div>
     </div>
   </div>
 </section>
@@ -231,7 +284,7 @@
 <section class="product reveal">
   <div class="wrap">
     <span class="eyebrow">El kit</span>
-    <h2>Qué vas a recibir</h2>
+    <h2>No es un molde suelto: es un mundo entero para jugar</h2>
     <p class="sub">Todo en PDF, para descargar apenas pagás e imprimir en casa en A4 o carta.</p>
     <div class="pgrid">
       <div>
@@ -253,6 +306,8 @@
       <div class="step"><span class="n">2</span><h3>Imprimís y cortás</h3><p>Moldes a tamaño real, listos para usar.</p></div>
       <div class="step"><span class="n">3</span><h3>Cosés a tu ritmo</h3><p>Con tus retazos, de a una página por vez.</p></div>
     </div>
+    <!-- ⬆ CTA ADICIONAL — aprobado (la landing validada de AR también tiene un botón después de «cómo funciona») -->
+    <a class="btn js-cta" href="#checkout" data-checkout>Quiero mi kit — <span data-bind="precio">$17.990</span></a>
     <p class="micro">Es un producto 100% digital: no se envía nada físico y las telas y materiales no están incluidos.</p>
   </div>
 </section>
@@ -267,7 +322,7 @@
         <li>Muñeca + casita de 7 ambientes</li>
         <li>Libro de aventuras de 7 escenas</li>
         <li>Fotos y videos paso a paso</li>
-        <li>3 bonus incluidos</li>
+        <li>4 regalos incluidos</li>
         <li>Descarga inmediata</li>
       </ul>
       <div class="was">Precio normal <span data-bind="tachado">$29.990</span></div>
@@ -306,25 +361,31 @@
 <section class="bonus reveal">
   <div class="wrap">
     <span class="eyebrow">Incluido hoy</span>
-    <h2>3 bonus para empezar con el pie derecho</h2>
-    <p class="sub">Valor total de los bonus: <b data-bind="bonusTotal">$14.000</b> · hoy sin costo.</p>
+    <h2>4 regalos para arrancar con el pie derecho</h2>
+    <p class="sub">Valor total de los regalos: <b data-bind="bonusTotal">$17.500</b> · hoy sin costo.</p>
 
     <!-- [PLACEHOLDER: crear estos bonus con TUS materiales; los valores son de ejemplo] -->
     <div class="b">
       <div class="ph" role="img" aria-label="Mockup bonus 1">MOCKUP<br>Guía de retazos</div>
-      <div><span class="tag">BONUS 1</span><h3>Guía para elegir y combinar tus retazos</h3>
+      <div><span class="tag">REGALO 1</span><h3>Guía para elegir y combinar tus retazos</h3>
         <p>Qué telas funcionan mejor, cómo combinar estampados y cómo aprovechar cada recorte sin desperdiciar.</p>
         <div class="val"><s>$5.000</s> <strong>Gratis hoy</strong></div></div>
     </div>
     <div class="b">
       <div class="ph" role="img" aria-label="Mockup bonus 2">MOCKUP<br>Ropita extra</div>
-      <div><span class="tag">BONUS 2</span><h3>Moldes de ropita y accesorios extra</h3>
+      <div><span class="tag">REGALO 2</span><h3>Moldes de ropita y accesorios extra</h3>
         <p>Más prendas para vestir a tu muñeca y variar el look de cada regalo.</p>
         <div class="val"><s>$4.500</s> <strong>Gratis hoy</strong></div></div>
     </div>
     <div class="b">
-      <div class="ph" role="img" aria-label="Mockup bonus 3">MOCKUP<br>Mini proyecto</div>
-      <div><span class="tag">BONUS 3</span><h3>Mini proyecto de temporada</h3>
+      <div class="ph" role="img" aria-label="Mockup regalo 3">MOCKUP<br>Etiquetas y packaging</div>
+      <div><span class="tag">REGALO 3</span><h3>Etiquetas imprimibles y packaging para regalar</h3>
+        <p>Etiquetas, tarjetitas y una idea de empaque para entregar tu muñeca y tu casita como un regalo de verdad.</p>
+        <div class="val"><s>$3.500</s> <strong>Gratis hoy</strong></div></div>
+    </div>
+    <div class="b">
+      <div class="ph" role="img" aria-label="Mockup regalo 4">MOCKUP<br>Mini proyecto</div>
+      <div><span class="tag">REGALO 4</span><h3>Mini proyecto de temporada</h3>
         <p>Una escena extra para sumar a la casita en fechas especiales: Reyes, cumpleaños o fiestas.</p>
         <div class="val"><s>$4.500</s> <strong>Gratis hoy</strong></div></div>
     </div>
@@ -367,12 +428,12 @@
 <!-- ========== 10 · CTA FINAL con resumen de oferta ========== -->
 <section class="final reveal">
   <div class="wrap">
-    <h2>Tus retazos ya tienen un destino</h2>
-    <p class="sub">Elegí el próximo fin de semana para coser algo que va a quedar en la familia.</p>
+    <h2>Este finde, tus retazos se vuelven el juguete favorito de tu peque</h2>
+    <p class="sub">Una casita y una muñeca hechas por vos: sin pantallas, sin telas nuevas y con un paso a paso que te acompaña.</p>
     <ul class="sum">
       <li>Muñeca + casita de 7 ambientes + libro de aventuras</li>
       <li>Fotos y videos paso a paso</li>
-      <li>3 bonus incluidos</li>
+      <li>4 regalos incluidos</li>
       <li>Garantía de <span data-bind="garantia">30</span> días</li>
     </ul>
     <div style="margin-top:18px"><span class="was" style="font-weight:700">Antes <span data-bind="tachado">$29.990</span></span></div>
@@ -395,7 +456,7 @@
 const CONFIG = {
   precio: 17990,            // [PLACEHOLDER] precio de ejemplo en pesos
   precioTachado: 29990,     // [PLACEHOLDER] precio anterior (ejemplo)
-  bonusTotal: 14000,        // [PLACEHOLDER] suma de los valores de los bonus (ejemplo)
+  bonusTotal: 17500,        // [PLACEHOLDER] suma de los valores de los bonus (ejemplo)
   garantiaDias: 30,         // [DEFINIR]
   ofertaHasta: "2027-01-05T23:59:59-03:00", // Usar SOLO si la oferta de verdad termina ese día. Vencida, el contador se oculta.
   checkoutUrl: "#checkout"  // [PLACEHOLDER: link del checkout en Impultienda]
@@ -436,6 +497,14 @@ document.getElementById("y").textContent = new Date().getFullYear();
 /* Pixel: AddToCart al clic en cualquier CTA */
 document.querySelectorAll(".js-cta").forEach(b => b.addEventListener("click", () => {
   if (window.fbq) fbq("track", "AddToCart", { value: CONFIG.precio, currency: "ARS" });
+}));
+
+/* Pestañas «Elegí tu camino» */
+document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => {
+  document.querySelectorAll(".tab").forEach(x => { x.classList.remove("on"); x.setAttribute("aria-selected","false"); });
+  document.querySelectorAll(".panel").forEach(x => x.classList.remove("on"));
+  t.classList.add("on"); t.setAttribute("aria-selected","true");
+  document.getElementById(t.getAttribute("aria-controls")).classList.add("on");
 }));
 
 /* Aparición por secciones al hacer scroll */
