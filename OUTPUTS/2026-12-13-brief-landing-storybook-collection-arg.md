@@ -33,3 +33,14 @@ Mujer de 50 a 75 años (abuela/tía), principiante o con años sin coser, que bu
 Precio en ARS y tachado; tu marca y nombre; reseñas y fotos propias; email de contacto; política de devoluciones; subir las imágenes a tu tienda (el hotlink depende del CDN ajeno); confirmar si tenés derechos para usar las fotos y los patrones.
 
 Entregable: [[OUTPUTS/2026-12-13-landing-storybook-collection-arg.txt]]
+
+## Ampliación de la investigación (6 búsquedas más, total 9)
+Cobertura baja: casi no hay reseñas reales ni datos de Argentina en la web abierta. Todo es direccional.
+- **Competencia en español:** los patrones de quiet book y casita de fieltro se venden en Etsy y Hotmart, en su mayoría en inglés. No encontré moldes PDF de muñeca de tela en Mercado Libre Argentina con precio en pesos, solo muñecas hechas (peponas desde ~$35.000). Hueco aparente: bundle de 4 libros en español argentino.
+- **Qué valoran los compradores:** instrucciones claras e ilustradas, que sea apto para principiantes y que haya video. Se quejan cuando el diseño es demasiado difícil sin aviso.
+- **Tiempo de costura:** fuentes de blogs hablan de 1 a 2 horas por día durante una semana para un libro chico, o un fin de semana o más. Para 4 libros conviene decir «uno por semana» y no prometer «este fin de semana» para todos.
+- **Alternativa sin máquina:** hay quienes usan pegamento o costura a mano. Objeción posible: «no tengo máquina». Solo se puede afirmar si el patrón lo permite (verificar).
+- **Precios de referencia:** patrones sueltos de dollhouse y quiet book entre USD 5 y 20 en Etsy; algunos sellers usan descuento por bundle (hasta 40 %).
+- **Ads:** nada específico del nicho. Guía genérica: vender el bundle como historia de valor, testear una variable por vez y aprovechar la temporada de regalos.
+
+Recomendación nueva: aclarar en la landing cuánto tarda cada libro y si se puede coser a mano (datos que el original no da; pedirlos a quien diseñó el patrón).

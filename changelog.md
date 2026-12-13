@@ -1,5 +1,9 @@
 ## 2026-12-13
 **Procesado:** —
+**Cambios:** ampliada la investigación del brief de la landing Colección de Cuentos de Tela (6 búsquedas más) en `OUTPUTS/2026-12-13-brief-landing-storybook-collection-arg.md`.
+
+## 2026-12-13
+**Procesado:** —
 **Cambios:** landing modelada de sweetsmilingsoul.com (skill landing-replicator) en español rioplatense para Impultienda y su brief guardados en `OUTPUTS/2026-12-13-landing-storybook-collection-arg.txt` y `OUTPUTS/2026-12-13-brief-landing-storybook-collection-arg.md`; enlazados desde `WIKI/index.md`.
 
 ## 2026-12-07
