@@ -1,6 +1,10 @@
 # Changelog
 
 ## 2026-12-13
+**Procesado:** ninguno de RAW/
+**Cambios:** OUTPUTS/2026-12-13-landing-mi-casita-de-tela-muneca-y-casa-de-tela.txt — landing HTML para Impultienda (Argentina) con la estructura de Brillo Propio v7: 14.900 ARS, bonos 8.900/9.900/5.900/7.900/9.900, garantía 7 días; probada a 390 px sin errores. Enlazada en WIKI/index.md.
+
+## 2026-12-13 (modelado)
 **Procesado:** ninguno de RAW/ (modelado de oferta a pedido; página de producto y catálogo público de sweetsmilingsoul.com)
 **Cambios:** guardado OUTPUTS/2026-12-13-modelado-oferta-muneca-y-casa-de-munecas-de-tela.md y enlazado en WIKI/index.md. Pendiente: confirmar anuncios activos de la competencia en la Ad Library.
 
