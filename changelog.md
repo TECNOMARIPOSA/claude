@@ -1,3 +1,7 @@
+## 2026-12-13
+**Procesado:** —
+**Cambios:** landing modelada de sweetsmilingsoul.com (skill landing-replicator) en español rioplatense para Impultienda y su brief guardados en `OUTPUTS/2026-12-13-landing-storybook-collection-arg.txt` y `OUTPUTS/2026-12-13-brief-landing-storybook-collection-arg.md`; enlazados desde `WIKI/index.md`.
+
 ## 2026-12-07
 **Procesado:** —
 **Cambios:** imagen de la guía premium con fondo de satén rosa empolvado (1 crédito, aprobado por el usuario); la de fondo lino queda como `-v3-lino`. Mockup en tablet y landing con imágenes incrustadas actualizados.

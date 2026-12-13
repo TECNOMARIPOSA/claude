@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Colección Completa de Cuentos de Tela: 4 patrones con muñeca</title>
+<meta name="description" content="Los 4 libros de tela con la misma muñeca en un solo pack digital. Para principiantes, con videos y foto de cada paso. Descarga inmediata.">
+<!-- META PIXEL: pegá acá el código base del Pixel (PageView) -->
+<!-- PRECIOS: {{price}} lo reemplaza Impultienda. Original: 54,99 AUD con precio tachado 119,96 AUD (54 % de ahorro). [PLACEHOLDER: definí el precio en ARS] -->
+<!-- MULTI-CURRENCY: implementar con la configuración de monedas de Impultienda si vendés fuera de Argentina -->
+<!-- CHECKOUT: todos los .cta apuntan a /checkout. Cambiá el href si usás otro link. -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Halant:wght@400;600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--rosa:#E09F9F;--verde:#108474;--oliva:#46523e;--crema:#fbf6f2}
+*{box-sizing:border-box}body{margin:0;font-family:'Source Serif 4',serif;color:#2b2b2b;background:#fff;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Halant,serif;font-weight:600;line-height:1.2;color:var(--oliva)}
+img{max-width:100%;display:block;border-radius:10px}
+.bar{background:var(--oliva);color:#fff;text-align:center;padding:9px 14px;font-size:14px}
+section{padding:44px 18px}.w{max-width:980px;margin:0 auto}.alt{background:var(--crema)}
+h2{font-size:28px;text-align:center;margin:0 0 14px}.sub{text-align:center;max-width:640px;margin:0 auto 26px}
+.cta{display:block;text-align:center;background:var(--verde);color:#fff;text-decoration:none;font-weight:600;padding:15px 22px;border-radius:8px;margin:18px auto 0;max-width:420px;font-size:18px}
+.cta.sec{background:#fff;color:var(--verde);border:2px solid var(--verde)}
+.main{display:grid;gap:26px}.price{font-size:34px;font-family:Halant;color:var(--verde)}.price s{font-size:20px;color:#999;margin-left:8px}
+.badge{display:inline-block;background:var(--rosa);color:#fff;padding:3px 10px;border-radius:20px;font-size:14px}
+ul.ck{list-style:none;padding:0}ul.ck li{padding-left:26px;position:relative;margin:7px 0}ul.ck li:before{content:"✓";position:absolute;left:0;color:var(--verde);font-weight:700}
+.quote{border-left:4px solid var(--rosa);padding:6px 14px;margin:18px 0;font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.ph{background:#eee;border:2px dashed #bbb;border-radius:10px;min-height:150px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;color:#777;padding:8px}
+.rv{background:#fff;border-radius:10px;padding:16px;margin:12px 0;box-shadow:0 1px 6px #0001}
+.book{display:grid;gap:14px;margin:30px 0;align-items:center}.bimgs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tag{color:var(--rosa);font-weight:600;font-size:14px;text-transform:uppercase}
+details{background:#fff;border-radius:8px;margin:9px 0;padding:12px 16px;box-shadow:0 1px 5px #0001}summary{cursor:pointer;font-weight:600}
+footer{text-align:center;font-size:13px;color:#777;padding:26px}
+@media(min-width:760px){.main{grid-template-columns:1fr 1fr}.book{grid-template-columns:1.2fr 1fr}.book.inv .bimgs{order:2}.grid{grid-template-columns:repeat(3,1fr)}}
+</style></head><body>
+
+<!-- TOP BAR · sin CTA -->
+<div class="bar">Nuevo: la Colección Completa, los 4 cuentos de tela en un solo pack · Incluye el nuevo Libro de Navidad</div>
+
+<!-- SEC 1 — PRODUCTO · CTA: «Agregar al carrito» + «Ir directo al pago» -->
+<section><div class="w main"><div><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/Ultimate_Storybook_Collection_-_four_mockups.png" alt="Colección Completa de Cuentos de Tela"><div class="grid" style="margin-top:10px"><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20261123_003637722_1.jpg" alt="Los 4 libros con las muñecas"><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260110_053909149.MP_004f729c-6336-431d-a51d-70885bb64af7.jpg" alt="Casita de muñecas"></div></div>
+<div><span class="badge">Los 4 cuentos · descarga inmediata</span>
+<h1>La Colección Completa: 4 libros de tela con una misma muñeca</h1>
+<div class="price">{{price}} <s><!-- [PLACEHOLDER: precio tachado] --></s></div>
+<p><strong>Menos de la mitad de lo que cuestan los 4 por separado</strong> <!-- [PLACEHOLDER: verificar con tus precios; original: 13,74 AUD por libro] --></p>
+<ul class="ck"><li>Cosé uno este fin de semana y guardá los otros para el resto del año</li><li>Versión nena y nene, con moldes de vestido, remera y short</li><li>Videos tutoriales, más pasos escritos y fotos de cada etapa</li></ul>
+<div class="quote">“[TESTIMONIO: persona mayor que cosió por primera vez con tu patrón]” — [NOMBRE], compradora verificada</div>
+<p>¿Dudas antes de comprar? Escribime a <!-- [PLACEHOLDER: tu email] -->[tu-email] y te respondo yo personalmente. — [TU NOMBRE]</p>
+<a class="cta" href="/checkout">Agregar al carrito</a><a class="cta sec" href="/checkout">Ir directo al pago</a>
+<p style="text-align:center;font-size:14px">Pago seguro · Descarga inmediata · Videos tutoriales</p>
+<h3>Qué incluye</h3><ul class="ck"><li>Patrón PDF de la muñeca de 14 a 15 cm con su ropa. La cosés una sola vez y visita todos los libros</li><li>Los 4 patrones: Casita de Muñecas, Aventuras, Juegos y Navidad, con todas las escenas y accesorios</li><li>Instrucciones escritas con fotos de cada parte, más videos</li><li>Cómo coser una bolsita para guardar muñecas y accesorios</li><li>Bonus (solo en el patrón de Navidad): plantilla de Carta a Papá Noel y corona infantil</li></ul>
+<h3>Por qué te va a gustar</h3><ul class="ck"><li>Pensado para principiantes</li><li>Proyectos lentos y relajantes</li><li>Aprovecha retazos de tela y fieltro</li><li>Fácil de personalizar</li><li>Regalo hecho a mano que se guarda para siempre</li></ul>
+<p style="font-size:14px">🖨️ Imprimí en casa en A4 o Carta. Los moldes de la muñeca se imprimen una sola vez para los 4 libros. Para uso personal: no se pueden revender ni compartir los patrones.</p></div></div></section>
+
+<!-- SEC 2 — Carrusel de clientas · CTA -->
+<section class="alt"><div class="w"><h2>Hechos por personas como vos</h2><p class="sub">Algunos de los libros que ya cosieron y compartieron.</p>
+<div class="grid"><!-- [PLACEHOLDER x6: fotos de TUS clientas; las del original son de otra marca] -->
+<div class="ph">Foto de clienta</div><div class="ph">Foto de clienta</div><div class="ph">Foto de clienta</div><div class="ph">Foto de clienta</div><div class="ph">Foto de clienta</div><div class="ph">Foto de clienta</div></div><a class="cta" href="/checkout">Quiero los 4 cuentos</a></div></section>
+
+<!-- SEC 3 — Reseñas · sin CTA -->
+<section><div class="w"><h2>Que hablen quienes ya los hicieron</h2>
+<!-- [PLACEHOLDER: reemplazar por reseñas reales de tus clientas. No usar las del original] -->
+<div class="rv">★★★★★<p>“Nunca había cosido nada y salió. Las instrucciones con foto de cada paso y los videos me salvaron.”</p><strong>[NOMBRE], [CIUDAD]</strong></div><div class="rv">★★★★★<p>“Lo hice para mi nieta y no lo podía creer: usé retazos que tenía guardados.”</p><strong>[NOMBRE], [CIUDAD]</strong></div><div class="rv">★★★★★<p>“Empecé con el primero con miedo y ya estoy en el cuarto. Cada libro me dio más confianza.”</p><strong>[NOMBRE], [CIUDAD]</strong></div></div></section>
+
+<!-- SEC 4 — Qué hay adentro · 4 libros, CTA en cada uno -->
+<section class="alt"><div class="w"><h2>Esto es lo que hay adentro</h2><p class="sub">Cuatro libros fáciles de coser, cada uno con su mundo en miniatura. La misma muñeca (con versión nena y nene) juega en todos.</p>
+<div class="book "><div class="bimgs"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260110_053909149.MP_004f729c-6336-431d-a51d-70885bb64af7.jpg" alt="La Casita de Muñecas"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/dollhouse_opened_up_inside_b5883bd9-c3f5-4190-b38c-0f6f6da7ef1e.jpg" alt="La Casita de Muñecas"></div>
+<div class="btxt"><span class="tag">Libro 1</span><h3>La Casita de Muñecas</h3><p>Una casita de tela plegable con 6 ambientes para decorar: dormitorio, baño, living, comedor, cuarto de hobbies y placard. Muchos muebles chiquitos para coser con tus retazos.</p><a class="cta" href="/checkout">Quiero los 4 cuentos</a></div></div>
+<div class="book inv"><div class="bimgs"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260110_055405458_a4762aea-75ac-4e7b-aa9c-dcfece88d63f.jpg" alt="El Libro de Aventuras"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/adventure_book_opened_up_inside_817a2baa-b688-4efa-944d-e0c484342a0d.jpg" alt="El Libro de Aventuras"></div>
+<div class="btxt"><span class="tag">Libro 2</span><h3>El Libro de Aventuras</h3><p>Un libro de tela plegable con 7 escenas al aire libre: carpa, colinas soleadas, playa, casa del árbol, picnic, hamaca y columpio.</p><a class="cta" href="/checkout">Quiero los 4 cuentos</a></div></div>
+<div class="book "><div class="bimgs"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260429_005751580_c1e91257-5dc0-43b6-9c63-bd7763d0c0b9.jpg" alt="El Libro de Juegos"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260429_010534432_0f2e7506-4abf-42b2-b5d5-e1f50283c9f2.jpg" alt="El Libro de Juegos"></div>
+<div class="btxt"><span class="tag">Libro 3</span><h3>El Libro de Juegos</h3><p>Un libro plegable con 8 escenas: bicicleta, caja de disfraces, té de muñecas, rincón acogedor, tobogán, pileta, atelier de pintura y sala de música, con accesorios como corona, capa y alas de hada.</p><a class="cta" href="/checkout">Quiero los 4 cuentos</a></div></div>
+<div class="book inv"><div class="bimgs"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20261103_022241915_baf7a3b2-0803-4242-96a1-5f0bdd49d456.jpg" alt="El Libro de Navidad"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20261103_021411226.MP_de0d1a58-aee2-4071-bce1-2b566f542cb8.jpg" alt="El Libro de Navidad"></div>
+<div class="btxt"><span class="tag">Libro 4 · Nuevo para Navidad</span><h3>El Libro de Navidad</h3><p>Un libro de Navidad con 7 escenas: la casa con carta a Papá Noel, el árbol, los regalos, Papá Noel y su trineo, los renos, un dormitorio y la chimenea con medias. Incluye corona infantil a juego.</p><a class="cta" href="/checkout">Quiero los 4 cuentos</a></div></div>
+</div></section>
+
+<!-- SEC 5 — Una muñeca, cuatro mundos · CTA -->
+<section><div class="w"><h2>Una muñeca, cuatro mundos</h2><p class="sub">Todos los patrones incluyen la muñeca de 14 a 15 cm, con versión nena y nene y su ropa (vestido, remera y short). La cosés una vez y visita todos los libros.</p>
+<p class="sub">Cada patrón es un PDF de descarga inmediata, con pasos escritos, fotos y videos, pensado para usar telas y fieltro que ya tengas en casa.</p><a class="cta" href="/checkout">Quiero los 4 cuentos</a></div></section>
+
+<!-- SEC 6 — Hechos en todo el mundo · CTA -->
+<section class="alt"><div class="w"><h2>Cosidos y queridos en más de 30 países</h2><p class="sub">Pasos claros, una foto de cada etapa y videos gratis para que nunca te quedes trabada. <!-- [PLACEHOLDER: verificá que el dato «30 países» sea tuyo] --></p>
+<div class="grid"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20261103_021517520_9217f7a2-f91b-46e8-ae15-fcaa232cbcb8.jpg" alt="Libro de Navidad"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260110_055405458_a4762aea-75ac-4e7b-aa9c-dcfece88d63f.jpg" alt="Libro de Aventuras"><img loading="lazy" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260429_005751580_c1e91257-5dc0-43b6-9c63-bd7763d0c0b9.jpg" alt="Libro de Juegos"></div><a class="cta" href="/checkout">Quiero los 4 cuentos</a></div></section>
+
+<!-- SEC 7 — Sobre la creadora · CTA -->
+<section><div class="w"><h2>Quién está detrás</h2>
+<!-- [PLACEHOLDER: tu historia en primera persona. El original es de Lauren (Melbourne); no reutilizar su identidad] -->
+<p>Hola, soy [TU NOMBRE]. Diseño mis patrones para que cualquiera pueda coserlos, aunque haga años que no toque una máquina. Cada patrón trae pasos escritos, fotos de cada etapa y un video para coser a tu ritmo.</p>
+<p>No necesitás comprar nada especial: mis proyectos usan retazos, fieltro y lo que ya tengas. Y si te trabás o tenés una duda antes de comprar, escribime a [tu-email]. Leo cada mensaje yo misma.</p><a class="cta" href="/checkout">Quiero los 4 cuentos</a></div></section>
+
+<!-- SEC 8 — FAQ · sin CTA -->
+<section class="alt"><div class="w"><h2>Preguntas antes de comprar</h2>
+<details><summary>¿Qué incluye la Colección Completa?</summary><p>Los 4 patrones: la Casita de Muñecas, el Libro de Aventuras, el Libro de Juegos y el Libro de Navidad. Cada uno trae la muñeca (versión nena y nene) con su ropa, instrucciones escritas con fotos de cada paso y videos tutoriales.</p></details><details><summary>¿Es un producto físico o digital?</summary><p>Es 100 % digital (PDF). No se envía nada por correo: apenas completás la compra recibís el acceso por email. Si no lo ves, revisá la carpeta de spam.</p></details><details><summary>¿Incluye telas o materiales?</summary><p>No. Son solo los patrones. Sirven telas de algodón, lino, fieltro o lona liviana, y los retazos o la ropa reciclada van perfecto.</p></details><details><summary>Soy principiante, ¿puedo hacerlo?</summary><p>Sí. Están pensados para principiantes: pasos escritos, una foto de cada etapa y videos para coser acompañada.</p></details><details><summary>¿Necesito impresora?</summary><p>Solo para imprimir los moldes. Muchas personas siguen las instrucciones desde el celular o la tablet. También podés imprimirlos en una librería o copistería. Vienen en A4 y Carta.</p></details><details><summary>¿Puedo comprar los libros por separado?</summary><p><!-- [PLACEHOLDER: ¿vendés cada libro por separado en tu tienda? Si no, reemplazá por: «La colección es la forma de llevarte los 4 juntos».] -->Sí, pero la Colección Completa es la opción más conveniente para llevarte los 4.</p></details><details><summary>¿Hay devolución?</summary><p><!-- [PLACEHOLDER: el original NO ofrece reembolso por ser digital. Definí tu política antes de publicar.] -->[Completar con tu política de devoluciones.]</p></details></div></section>
+
+<!-- SEC 9 — Cierre · CTA -->
+<section><div class="w" style="text-align:center"><h2>Los 4 cuentos en una sola colección</h2><p class="sub">Descarga inmediata. Cosé uno ahora y guardá los demás para después.</p>
+<img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/Ultimate_Storybook_Collection_-_four_mockups.png" alt="Colección completa" style="margin:0 auto 10px;max-width:420px"><a class="cta" href="/checkout">Quiero los 4 cuentos</a><p><!-- [PLACEHOLDER: tu contacto] -->¿Dudas? Escribile a [TU NOMBRE]</p></div></section>
+<footer>© [TU MARCA] · Privacidad · Términos · Devoluciones</footer>
+</body></html>
