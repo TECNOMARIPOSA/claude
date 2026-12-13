@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-13
+**Procesado:** ninguno de RAW/ (modelado de oferta a pedido; página de producto y catálogo público de sweetsmilingsoul.com)
+**Cambios:** guardado OUTPUTS/2026-12-13-modelado-oferta-muneca-y-casa-de-munecas-de-tela.md y enlazado en WIKI/index.md. Pendiente: confirmar anuncios activos de la competencia en la Ad Library.
+
 ## 2026-12-05
 **Procesado:** ninguno de RAW/ (producción de creativos)
 **Cambios:** CREATIVOS/entregas/2026-12-05/ARG-brillo-propio/ — REG-N2_IMG_H10_v1 (anuncio de regalo de Navidad, concepto nuevo; Higgsfield, calidad alta 2K, 2 créditos; texto verificado) y NOMBRES-ANUNCIOS-261205-regalo-navidad.txt con el texto sugerido. Fila nueva en el historial de ad-builder.

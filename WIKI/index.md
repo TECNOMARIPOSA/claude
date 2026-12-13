@@ -81,6 +81,7 @@ El dominio es coherente y se puede resumir en una frase: **vender productos digi
 
 ## Outputs
 
+- [2026-12-13 · Modelado de oferta «Mi Casita de Tela» (muñeca y casa de muñecas de tela)](../OUTPUTS/2026-12-13-modelado-oferta-muneca-y-casa-de-munecas-de-tela.md) — ADN de la oferta de sweetsmilingsoul.com, stack 1 core + 5 bonos, ángulos, plan de validación y riesgos (anuncios sin verificar, producción del patrón).
 - [Análisis campaña Brillo Propio, días 1–2](../OUTPUTS/2026-12-01-analisis-campana-brillo-propio-dias-1-2.md) — embudo, carga Meta vs trackeador, anuncios y landing
 - [Landing Brillo Propio C2 (en vivo, con carrusel por dentro y pago seguro)](../OUTPUTS/2026-12-01-landing-brillo-propio-c2.txt) — versión que corre desde el 01/12
 - [Landing Brillo Propio v7 (modelo Colombia)](../OUTPUTS/2026-11-28-landing-brillo-propio-joyeria-v7-modelo-colombia.txt) — ángulo y estructura de la landing colombiana aplicados
