@@ -98,3 +98,28 @@ Antes de gastar:
 5. Subir 6 creativos y validar con 100 USD.
 
 > Esto no está en tu wiki: la conversión de AUD a USD y mi lectura de por qué esta oferta vende son contexto general e hipótesis. El resto sale de las páginas citadas arriba y de la página del producto.
+
+---
+
+## Versión 2 · Se modela la «Ultimate Storybook Collection»
+
+Corrección del pedido: la oferta a modelar es la **colección de 4 libros** (`sweetsmilingsoul.com/products/ultimate-storybook-collection`, 54,99 AUD, precio tachado 119,96). Lo de arriba (ADN, ángulos, plan de validación, riesgos) sigue valiendo; **el stack cambia**:
+
+- **Producto principal:** la muñeca niña y niño + la casa-libro de 6 ambientes («Mi Casita de Tela»). La muñeca es la misma para todos los libros, así que va en el core.
+- **Los otros 3 libros pasan a bonos** (cada uno es un producto que ella vende por 23,99–29,99 AUD): Aventuras (7 escenas), Juegos (8 escenas) y Navidad (7 escenas, con carta a Papá Noel y corona).
+- **Bono 4:** bolsita para guardar la muñeca y accesorios (viene en su colección).
+- **Bono 5:** guía para principiantes sin máquina (propio, no está en su colección).
+
+| Componente | Valor (ARS) |
+|---|---|
+| Core · Mi Casita de Tela | 29.900 (precio original) |
+| Bono 1 · Libro de aventuras | 9.900 |
+| Bono 2 · Libro de juegos | 9.900 |
+| Bono 3 · Libro de Navidad | 9.900 |
+| Bono 4 · Bolsita para guardar | 4.900 |
+| Bono 5 · Principiantes sin máquina | 5.900 |
+| **Por separado** | **70.400** (se vende hoy a 14.900, ahorro 55.500) |
+
+**Cambio de riesgo importante:** ahora hay que diseñar y probar **4 patrones**, no uno. Es mucho más trabajo de producción antes de poder entregar. Si hace falta, el MVP puede salir con el core + 1 bono (Navidad por fecha) y sumar el resto después; en ese caso la landing y el resumen se ajustan. Con Navidad a 12 días, el bono de Navidad no se llega a producir para el 25: lo realista es Reyes (6/1) o Navidad del año que viene.
+
+Landing actualizada: `OUTPUTS/2026-12-13-landing-mi-casita-de-tela-muneca-y-casa-de-tela.txt`.

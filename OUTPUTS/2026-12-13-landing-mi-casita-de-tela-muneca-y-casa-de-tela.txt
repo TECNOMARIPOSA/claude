@@ -6,7 +6,7 @@
 <title>Mi Casita de Tela — Muñeca y casa de muñecas de tela con retazos (patrón PDF)</title>
 <meta name="description" content="Cosé una muñeca de tela y su casa-libro plegable con los retazos que ya tenés, aunque nunca hayas cosido. Patrón en PDF para imprimir, paso a paso, con 5 bonos. Acceso inmediato por correo. Garantía de 7 días.">
 <!-- META PIXEL: pegá acá tu código base del Pixel (PageView) -->
-<!-- PRECIOS: {{price}} y {{original_price}} los reemplaza la plataforma. Configurá el producto en Impultienda con precio 14.900 y precio original 29.900 ARS (sin símbolo de moneda junto al token). Los valores de los bonos están escritos a mano (8.900, 9.900, 5.900, 7.900 y 9.900); «Todo por separado» y «Te ahorrás» se calculan solos. -->
+<!-- PRECIOS: {{price}} y {{original_price}} los reemplaza la plataforma. Configurá el producto en Impultienda con precio 14.900 y precio original 29.900 ARS (sin símbolo de moneda junto al token). Los valores de los bonos están escritos a mano (9.900, 9.900, 9.900, 4.900 y 5.900); «Todo por separado» y «Te ahorrás» se calculan solos. -->
 <!-- CHECKOUT: todos los botones (.cta) apuntan a /checkout, igual que las landings anteriores de este proyecto. Cambiá el href si usás otro link. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -297,29 +297,29 @@ footer a{color:#e6cfb8;margin:0 8px;}
 <section class="bonuses">
   <div class="wrap">
     <span class="eyebrow">Todo incluido en tu paquete</span>
-    <h2>Un patrón completo y 5 bonos, por el precio de uno</h2>
-    <p class="lead">Para que la primera muñeca te salga hoy, no te frene el miedo a empezar y, cuando termines, sepas qué hacer después.</p>
+    <h2>Un patrón principal y 5 bonos, por el precio de uno</h2>
+    <p class="lead">La misma muñeca vive en todos los libros: la cosés una vez y puede visitar la casa, salir de aventura, jugar y festejar la Navidad.</p>
     <!-- IMPORTANTE: producir los 5 bonos antes de lanzar. Si se producen menos, ajustar esta sección, la oferta y el resumen. -->
     <div class="bon-grid">
       <article class="part">
-        <figure class="ph r-16x9" data-label="IMAGEN BONO 1 · muñeca express (16:9)"><img src="" alt="Bono 1: Tu primera muñeca en una tarde" loading="lazy"></figure>
-        <div class="body"><span class="badge bonus">Bono 1</span><h3>Tu primera muñeca en una tarde</h3><p>Una versión express: la muñeca sola, con un vestido simple y una sola hoja de patrón. Para que veas tu primer resultado el mismo día.</p><div class="bval"><s>$8.900</s><span class="incl-tag">Incluido</span></div></div>
+        <figure class="ph r-16x9" data-label="IMAGEN BONO 1 · libro de aventuras (16:9)"><img src="" alt="Bono 1: El libro de aventuras: 7 escenas al aire libre" loading="lazy"></figure>
+        <div class="body"><span class="badge bonus">Bono 1</span><h3>El libro de aventuras: 7 escenas al aire libre</h3><p>Campamento, colinas, picnic, hamaca, playa, columpio y casa del árbol, con mapa, bolso y más. Tu muñeca sale a pasear.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluido</span></div></div>
       </article>
       <article class="part">
-        <figure class="ph r-16x9" data-label="IMAGEN BONO 2 · plantillas de ropa y accesorios (16:9)"><img src="" alt="Bono 2: Outfits y accesorios listos para imprimir" loading="lazy"></figure>
-        <div class="body"><span class="badge bonus">Bono 2</span><h3>Outfits y accesorios listos para imprimir</h3><p>Plantillas de ropa, mochilas, sombreros, mascotas y muebles, más una guía de qué retazo combina con qué. Imprimís, cortás y listo.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluido</span></div></div>
+        <figure class="ph r-16x9" data-label="IMAGEN BONO 2 · libro de juegos (16:9)"><img src="" alt="Bono 2: El libro de juegos: 8 escenas para jugar" loading="lazy"></figure>
+        <div class="body"><span class="badge bonus">Bono 2</span><h3>El libro de juegos: 8 escenas para jugar</h3><p>Baúl de disfraces, té de muñecas, sala de música, tobogán, pileta, atelier de pintura, rincón de lectura y bicicleta, con capa, corona, alas y más.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluido</span></div></div>
       </article>
       <article class="part">
-        <figure class="ph r-16x9" data-label="IMAGEN BONO 3 · puntadas y errores de principiante (16:9)"><img src="" alt="Bono 3: Si nunca cosiste: tu primer día" loading="lazy"></figure>
-        <div class="body"><span class="badge bonus">Bono 3</span><h3>Si nunca cosiste: tu primer día</h3><p>Las puntadas a mano que necesitás, dibujadas paso a paso, y los errores más comunes de quien empieza, con cómo arreglarlos.</p><div class="bval"><s>$5.900</s><span class="incl-tag">Incluido</span></div></div>
+        <figure class="ph r-16x9" data-label="IMAGEN BONO 3 · libro de Navidad (16:9)"><img src="" alt="Bono 3: El libro de Navidad: 7 escenas festivas" loading="lazy"></figure>
+        <div class="body"><span class="badge bonus">Bono 3</span><h3>El libro de Navidad: 7 escenas festivas</h3><p>Casa con carta a Papá Noel, árbol, regalos, trineo, renos, dormitorio y chimenea. Incluye plantilla de carta y corona navideña.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluido</span></div></div>
       </article>
       <article class="part">
-        <figure class="ph r-16x9" data-label="IMAGEN BONO 4 · sin máquina ni tela nueva (16:9)"><img src="" alt="Bono 4: Sin máquina, sin tela nueva, sin tiempo" loading="lazy"></figure>
-        <div class="body"><span class="badge bonus">Bono 4</span><h3>Sin máquina, sin tela nueva, sin tiempo</h3><p>Todo se cose a mano. Qué prendas viejas sirven, cómo cortar sin desperdiciar y cómo dividir el proyecto en ratos de 20 minutos.</p><div class="bval"><s>$7.900</s><span class="incl-tag">Incluido</span></div></div>
+        <figure class="ph r-16x9" data-label="IMAGEN BONO 4 · bolsita para guardar (16:9)"><img src="" alt="Bono 4: La bolsita para guardar tu muñeca y sus cosas" loading="lazy"></figure>
+        <div class="body"><span class="badge bonus">Bono 4</span><h3>La bolsita para guardar tu muñeca y sus cosas</h3><p>Cómo coser una bolsita para guardar la muñeca y todos los accesorios, y llevarla de paseo o regalarla armada.</p><div class="bval"><s>$4.900</s><span class="incl-tag">Incluido</span></div></div>
       </article>
       <article class="part">
-        <figure class="ph r-16x9" data-label="IMAGEN BONO 5 · libro de aventuras (16:9)"><img src="" alt="Bono 5: El libro de aventuras de tela" loading="lazy"></figure>
-        <div class="body"><span class="badge bonus">Bono 5</span><h3>El libro de aventuras de tela</h3><p>Escenarios de juego plegables (carpa, picnic, plaza) para que tu muñeca salga de la casa. El siguiente paso cuando termines la primera.</p><div class="bval"><s>$9.900</s><span class="incl-tag">Incluido</span></div></div>
+        <figure class="ph r-16x9" data-label="IMAGEN BONO 5 · guía para principiantes (16:9)"><img src="" alt="Bono 5: Si nunca cosiste: tu primer día, sin máquina" loading="lazy"></figure>
+        <div class="body"><span class="badge bonus">Bono 5</span><h3>Si nunca cosiste: tu primer día, sin máquina</h3><p>Las puntadas a mano que necesitás, dibujadas paso a paso, los errores más comunes de quien empieza y cómo usar retazos y prendas viejas.</p><div class="bval"><s>$5.900</s><span class="incl-tag">Incluido</span></div></div>
       </article>
     </div>
   </div>
@@ -344,11 +344,11 @@ footer a{color:#e6cfb8;margin:0 8px;}
         <li><span>Parte 1 · La muñeca niña y niño, con su ropa</span></li>
         <li><span>Parte 2 · La casa-libro plegable de 6 ambientes</span></li>
         <li><span>Parte 3 · Accesorios, plantillas y guía de materiales</span></li>
-        <li class="bono"><span>Bono 1 · Tu primera muñeca en una tarde</span><s>$8.900</s></li>
-        <li class="bono"><span>Bono 2 · Outfits y accesorios listos para imprimir</span><s>$9.900</s></li>
-        <li class="bono"><span>Bono 3 · Si nunca cosiste: tu primer día</span><s>$5.900</s></li>
-        <li class="bono"><span>Bono 4 · Sin máquina, sin tela nueva, sin tiempo</span><s>$7.900</s></li>
-        <li class="bono"><span>Bono 5 · El libro de aventuras de tela</span><s>$9.900</s></li>
+        <li class="bono"><span>Bono 1 · El libro de aventuras: 7 escenas al aire libre</span><s>$9.900</s></li>
+        <li class="bono"><span>Bono 2 · El libro de juegos: 8 escenas para jugar</span><s>$9.900</s></li>
+        <li class="bono"><span>Bono 3 · El libro de Navidad: 7 escenas festivas</span><s>$9.900</s></li>
+        <li class="bono"><span>Bono 4 · La bolsita para guardar tu muñeca y sus cosas</span><s>$4.900</s></li>
+        <li class="bono"><span>Bono 5 · Si nunca cosiste: tu primer día, sin máquina</span><s>$5.900</s></li>
         </ul>
       <a class="btn btn-block cta" href="/checkout">Quiero mi paquete ahora<small>Pago único de {{price}}</small></a>
       <div class="pay"><strong>Medios de pago</strong>Mercado Pago · Tarjetas de crédito y débito</div>
@@ -366,18 +366,18 @@ footer a{color:#e6cfb8;margin:0 8px;}
     <div class="summary">
       <table>
         <tr><td>Mi Casita de Tela · muñeca niña y niño, casa-libro y accesorios</td><td><s class="js-orig">{{original_price}}</s></td></tr>
-        <tr><td>Bono 1 · Tu primera muñeca en una tarde</td><td><s>$8.900</s></td></tr>
-        <tr><td>Bono 2 · Outfits y accesorios listos para imprimir</td><td><s>$9.900</s></td></tr>
-        <tr><td>Bono 3 · Si nunca cosiste: tu primer día</td><td><s>$5.900</s></td></tr>
-        <tr><td>Bono 4 · Sin máquina, sin tela nueva, sin tiempo</td><td><s>$7.900</s></td></tr>
-        <tr><td>Bono 5 · El libro de aventuras de tela</td><td><s>$9.900</s></td></tr>
-        <tr class="total"><td>Todo por separado</td><td><s id="sum-total">$72.400</s></td></tr>
+        <tr><td>Bono 1 · El libro de aventuras: 7 escenas al aire libre</td><td><s>$9.900</s></td></tr>
+        <tr><td>Bono 2 · El libro de juegos: 8 escenas para jugar</td><td><s>$9.900</s></td></tr>
+        <tr><td>Bono 3 · El libro de Navidad: 7 escenas festivas</td><td><s>$9.900</s></td></tr>
+        <tr><td>Bono 4 · La bolsita para guardar tu muñeca y sus cosas</td><td><s>$4.900</s></td></tr>
+        <tr><td>Bono 5 · Si nunca cosiste: tu primer día, sin máquina</td><td><s>$5.900</s></td></tr>
+        <tr class="total"><td>Todo por separado</td><td><s id="sum-total">$70.400</s></td></tr>
       </table>
       <div class="cmp">
-        <div class="before">Por separado<b id="sum-before">$72.400</b></div>
+        <div class="before">Por separado<b id="sum-before">$70.400</b></div>
         <div class="after">Hoy, pago único<b>{{price}}</b></div>
       </div>
-      <p class="save">Te ahorrás <span id="sum-save">$57.500</span></p>
+      <p class="save">Te ahorrás <span id="sum-save">$55.500</span></p>
       <p style="margin-top:18px;"><a class="btn btn-block cta" href="/checkout">Quiero mi paquete ahora<small>Pago único de {{price}} · Acceso inmediato por correo</small></a></p>
     </div>
   </div>
@@ -404,8 +404,8 @@ footer a{color:#e6cfb8;margin:0 8px;}
     <span class="eyebrow">Preguntas frecuentes</span>
     <h2>Las dudas más comunes, respondidas</h2>
     <div class="faq">
-      <details><summary>¿Necesito experiencia previa?</summary><p>No. El patrón está pensado para quien empieza: cada parte tiene pasos escritos y fotos, y el bono 3 te enseña las puntadas a mano desde cero.</p></details>
-      <details><summary>¿Necesito máquina de coser?</summary><p>No. Todo se puede coser a mano. El bono 4 te explica cómo hacerlo sin máquina.</p></details>
+      <details><summary>¿Necesito experiencia previa?</summary><p>No. El patrón está pensado para quien empieza: cada parte tiene pasos escritos y fotos, y el bono 5 te enseña las puntadas a mano desde cero.</p></details>
+      <details><summary>¿Necesito máquina de coser?</summary><p>No. Todo se puede coser a mano. El bono 5 te explica cómo hacerlo sin máquina.</p></details>
       <details><summary>¿Qué materiales necesito?</summary><p>Retazos de tela o de fieltro, hilo, aguja, tijera y relleno. La guía trae la lista, para que uses lo que ya tenés y no compres de más.</p></details>
       <details><summary>¿Cómo recibo el patrón?</summary><p>Es digital: te llega por correo electrónico en minutos, una vez acreditado el pago. No se envía nada físico.</p></details>
       <details><summary>¿Cómo lo imprimo?</summary><p>En casa, en hoja A4 o carta. No hace falta una impresora especial.</p></details>
@@ -421,7 +421,7 @@ footer a{color:#e6cfb8;margin:0 8px;}
   <div class="wrap">
     <span class="eyebrow" style="color:var(--gold-lt);">Tu primera muñeca te espera</span>
     <h2>Empezá hoy tu Casita de Tela</h2>
-    <p>Un patrón en PDF con la muñeca niña y niño, la casa-libro de 6 ambientes y 5 bonos, para que cosas tu primer mundo en miniatura con tus retazos.</p>
+    <p>Un patrón en PDF con la muñeca niña y niño y la casa-libro de 6 ambientes, más 3 libros de escenas extra y 2 guías, para que cosas tu mundo en miniatura con tus retazos.</p>
     <div class="price-was"><s class="js-orig">{{original_price}}</s></div>
     <div class="price">{{price}}</div>
     <p class="once" style="color:#f3dcd2;">Pago único · Acceso inmediato · Garantía de 7 días</p>

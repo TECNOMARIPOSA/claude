@@ -1,6 +1,10 @@
 # Changelog
 
 ## 2026-12-13
+**Procesado:** ninguno de RAW/ (corrección: se modela la Ultimate Storybook Collection de sweetsmilingsoul.com)
+**Cambios:** OUTPUTS/2026-12-13-modelado-oferta-... suma «Versión 2» con core muñeca + casa y los otros 3 libros como bonos; landing .txt actualizada (bonos 1–5, total por separado 70.400 ARS).
+
+## 2026-12-13
 **Procesado:** ninguno de RAW/
 **Cambios:** OUTPUTS/2026-12-13-landing-mi-casita-de-tela-muneca-y-casa-de-tela.txt — landing HTML para Impultienda (Argentina) con la estructura de Brillo Propio v7: 14.900 ARS, bonos 8.900/9.900/5.900/7.900/9.900, garantía 7 días; probada a 390 px sin errores. Enlazada en WIKI/index.md.
 
