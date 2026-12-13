@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-13 (landing v2)
+**Procesado:** ninguno de RAW/ (captura de libros-sensoriales-fieltro.impultienda.ar enviada por el usuario; la web real estaba tras verificación anti-bots)
+**Cambios:** OUTPUTS/2026-12-13-landing-mi-casita-de-tela-v2-finde-sin-pantallas.txt — ángulo «este finde / sin pantallas / de la impresora a tu primera muñeca / elegí tu camino» sobre la misma oferta; sección de testimonios fuera hasta tener reales; probada a 390 px sin errores. La v1 queda intacta.
+
 ## 2026-12-13
 **Procesado:** ninguno de RAW/ (corrección: se modela la Ultimate Storybook Collection de sweetsmilingsoul.com)
 **Cambios:** OUTPUTS/2026-12-13-modelado-oferta-... suma «Versión 2» con core muñeca + casa y los otros 3 libros como bonos; landing .txt actualizada (bonos 1–5, total por separado 70.400 ARS).
