@@ -47,3 +47,6 @@ Recomendación nueva: aclarar en la landing cuánto tarda cada libro y si se pue
 
 ## Bonos agregados (aprobados 13/12)
 Sección nueva sin CTA entre «Una muñeca, cuatro mundos» y «30 países» (ahora 10 secciones, 11 CTAs): 1 primer proyecto, 2 versión a mano, 3 retazos, 4 moldes para copistería, 5 muñecas personalizadas, 6 etiquetas y tarjetas (para entregar/vender), 7 cuento, 9 libro extra de playa. Pendiente: crearlos y definir la licencia sobre vender lo cosido.
+
+## Bonos reducidos a 5 (13/12)
+1 libro extra de playa (con cuento), 2 primer proyecto de costura, 3 versión a mano, 4 muñecas personalizadas, 5 etiquetas y tarjetas. Se fusionó el cuento en el libro de playa y se quitaron retazos y moldes para copistería.

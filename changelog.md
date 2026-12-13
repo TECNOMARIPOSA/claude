@@ -1,5 +1,9 @@
 ## 2026-12-13
 **Procesado:** —
+**Cambios:** landing de Cuentos de Tela: bonos reducidos de 8 a 5 en `OUTPUTS/2026-12-13-landing-storybook-collection-arg.txt`; brief actualizado.
+
+## 2026-12-13
+**Procesado:** —
 **Cambios:** landing de Cuentos de Tela: sección nueva de 8 bonos (1-7 y 9, libro de playa) en `OUTPUTS/2026-12-13-landing-storybook-collection-arg.txt`; brief actualizado.
 
 ## 2026-12-13
