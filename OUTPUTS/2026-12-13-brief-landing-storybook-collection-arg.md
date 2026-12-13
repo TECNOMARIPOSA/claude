@@ -50,3 +50,6 @@ Sección nueva sin CTA entre «Una muñeca, cuatro mundos» y «30 países» (ah
 
 ## Bonos reducidos a 5 (13/12)
 1 libro extra de playa (con cuento), 2 primer proyecto de costura, 3 versión a mano, 4 muñecas personalizadas, 5 etiquetas y tarjetas. Se fusionó el cuento en el libro de playa y se quitaron retazos y moldes para copistería.
+
+## Bonos: 6 (13/12)
+Se agrega el Bono 6 «Guía de materiales e impresión» (retazos y ropa vieja + moldes para la imprenta). Confirmado por el usuario: los patrones se pueden coser a mano o pegar, y se permite vender lo cosido (licencia ajustada en la landing).

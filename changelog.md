@@ -1,5 +1,9 @@
 ## 2026-12-13
 **Procesado:** —
+**Cambios:** landing de Cuentos de Tela: 6 bonos (nuevo bono 6, guía de materiales e impresión), versión a mano/pegado confirmada y venta de lo cosido permitida; brief actualizado.
+
+## 2026-12-13
+**Procesado:** —
 **Cambios:** landing de Cuentos de Tela: bonos reducidos de 8 a 5 en `OUTPUTS/2026-12-13-landing-storybook-collection-arg.txt`; brief actualizado.
 
 ## 2026-12-13
