@@ -1,5 +1,9 @@
 ## 2026-12-13
 **Procesado:** —
+**Cambios:** landing de Cuentos de Tela: sección nueva de 8 bonos (1-7 y 9, libro de playa) en `OUTPUTS/2026-12-13-landing-storybook-collection-arg.txt`; brief actualizado.
+
+## 2026-12-13
+**Procesado:** —
 **Cambios:** ampliada la investigación del brief de la landing Colección de Cuentos de Tela (6 búsquedas más) en `OUTPUTS/2026-12-13-brief-landing-storybook-collection-arg.md`.
 
 ## 2026-12-13

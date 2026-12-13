@@ -44,3 +44,6 @@ Cobertura baja: casi no hay reseñas reales ni datos de Argentina en la web abie
 - **Ads:** nada específico del nicho. Guía genérica: vender el bundle como historia de valor, testear una variable por vez y aprovechar la temporada de regalos.
 
 Recomendación nueva: aclarar en la landing cuánto tarda cada libro y si se puede coser a mano (datos que el original no da; pedirlos a quien diseñó el patrón).
+
+## Bonos agregados (aprobados 13/12)
+Sección nueva sin CTA entre «Una muñeca, cuatro mundos» y «30 países» (ahora 10 secciones, 11 CTAs): 1 primer proyecto, 2 versión a mano, 3 retazos, 4 moldes para copistería, 5 muñecas personalizadas, 6 etiquetas y tarjetas (para entregar/vender), 7 cuento, 9 libro extra de playa. Pendiente: crearlos y definir la licencia sobre vender lo cosido.
