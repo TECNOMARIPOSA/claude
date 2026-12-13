@@ -81,6 +81,7 @@ El dominio es coherente y se puede resumir en una frase: **vender productos digi
 
 ## Outputs
 
+- [2026-12-13 · Landing «Mi Casita de Tela» v3 (ángulos original + este finde + vender)](../OUTPUTS/2026-12-13-landing-mi-casita-de-tela-v3-vender-y-finde.txt) — principal + 5 bonos (3 libros, principiantes sin máquina, primeros pedidos), 14.900 ARS, colores cálidos; versión larga.
 - [2026-12-13 · Landing «Mi Casita de Tela» v2 (ángulo «este finde, sin pantallas»)](../OUTPUTS/2026-12-13-landing-mi-casita-de-tela-v2-finde-sin-pantallas.txt) — misma oferta (principal + 5 bonos, 14.900 ARS) con la estructura y el ángulo de la web de libros sensoriales de fieltro; paleta rosa y violeta.
 - [2026-12-13 · Landing «Mi Casita de Tela» (Argentina, Impultienda)](../OUTPUTS/2026-12-13-landing-mi-casita-de-tela-muneca-y-casa-de-tela.txt) — patrón PDF de muñeca y casa-libro de tela + 5 bonos, 14.900 ARS (tachado 29.900); espacios de imagen vacíos y sin testimonios.
 - [2026-12-13 · Modelado de oferta «Mi Casita de Tela» (muñeca y casa de muñecas de tela)](../OUTPUTS/2026-12-13-modelado-oferta-muneca-y-casa-de-munecas-de-tela.md) — ADN de la oferta de sweetsmilingsoul.com, stack 1 core + 5 bonos, ángulos, plan de validación y riesgos (anuncios sin verificar, producción del patrón).

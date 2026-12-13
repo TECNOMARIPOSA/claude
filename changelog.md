@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-13 (landing v3)
+**Procesado:** ninguno de RAW/
+**Cambios:** OUTPUTS/2026-12-13-landing-mi-casita-de-tela-v3-vender-y-finde.txt — mantiene el ángulo original, suma «este finde / sin pantallas» y «hacelo y vendelo» (de la captura de la web de libros sensoriales); bonos 4 «Si nunca cosiste» y 5 «Tus primeros pedidos»; paleta cálida; total por separado 75.400 ARS. Versión corta (v7) solo como vista previa, sin guardar.
+
 ## 2026-12-13 (landing v2)
 **Procesado:** ninguno de RAW/ (captura de libros-sensoriales-fieltro.impultienda.ar enviada por el usuario; la web real estaba tras verificación anti-bots)
 **Cambios:** OUTPUTS/2026-12-13-landing-mi-casita-de-tela-v2-finde-sin-pantallas.txt — ángulo «este finde / sin pantallas / de la impresora a tu primera muñeca / elegí tu camino» sobre la misma oferta; sección de testimonios fuera hasta tener reales; probada a 390 px sin errores. La v1 queda intacta.
