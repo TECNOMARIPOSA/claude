@@ -1,5 +1,9 @@
 ## 2026-12-14
 **Procesado:** —
+**Cambios:** landing de Cuentos de Tela rehecha sobre la base aportada por el usuario («Mi Casita de Tela»): oferta de 4 libros y 6 bonos, imágenes originales, colores más vibrantes, sección «¿Qué es lo que hay dentro?», sin garantía ni videos. `OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v4.txt`.
+
+## 2026-12-14
+**Procesado:** —
 **Cambios:** landing Mi Casita de Tela v4 guardada en `OUTPUTS/2026-12-14-landing-mi-casita-de-tela-v4-vibrante.txt`; enlazada desde `WIKI/index.md`.
 
 ## 2026-12-14
