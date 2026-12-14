@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colección de Cuentos de Tela — Este finde cosé tu primer libro de tela con una muñeca (4 patrones PDF)</title>
+<meta name="description" content="Este finde cosé el primer libro de tela de tu peque con tus retazos, a mano y sin experiencia. 4 patrones PDF paso a paso con la misma muñeca y 6 bonos. Acceso inmediato por correo.">
+<!-- META PIXEL: pegá acá tu código base del Pixel (PageView) -->
+<!-- PRECIOS: {{price}} y {{original_price}} los reemplaza la plataforma. [PLACEHOLDER: configurá el precio en ARS en Impultienda]. Los bonos van sin valores tachados. -->
+<!-- CHECKOUT: todos los botones (.cta) apuntan a /checkout, igual que las landings anteriores de este proyecto. Cambiá el href si usás otro link. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--champ:#fff3fa;--champ-lt:#fffafd;--wash:#fbe4f4;--plum:#c2185b;--plum-deep:#4a1470;--plum-soft:#e0368f;--gold:#ff8a3d;--gold-lt:#ffe6d1;--gold-deep:#c4500a;--rose:#ffe3ef;--green:#12915f;--green-bg:#d9f5e7;--ink:#241a2e;--soft:#675a73;--line:#f0d4e6;--white:#fff;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--champ-lt);-webkit-font-smoothing:antialiased;line-height:1.6;padding-bottom:80px;}
+img,video{max-width:100%;display:block;}
+a{color:inherit;}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px;}
+section{padding:54px 0;}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.15;color:var(--plum-deep);}
+h1{font-size:clamp(28px,6.4vw,46px);}
+h2{font-size:clamp(24px,5vw,34px);text-align:center;margin-bottom:12px;}
+h3{font-size:20px;}
+.eyebrow{display:block;text-align:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold-deep);margin-bottom:10px;}
+.lead{max-width:640px;margin:0 auto 30px;text-align:center;color:var(--soft);font-size:17px;}
+.todo{background:#fff3b8;color:#6b4e00;padding:0 4px;border-radius:3px;font-weight:600;}
+/* barra superior */
+.topbar{background:#4a1470;color:#ffe6d1;text-align:center;font-size:13px;padding:9px 12px;font-weight:500;}
+.urg{background:var(--gold-lt);color:var(--plum-deep);text-align:center;font-size:14px;padding:8px 12px;font-weight:600;display:none;}
+.urg.on{display:block;}
+/* botones */
+.btn{display:inline-block;text-align:center;text-decoration:none;background:linear-gradient(180deg,#ffab5e,#ff7a1f);color:#fff;font-weight:700;font-size:18px;padding:17px 30px;border-radius:999px;box-shadow:0 8px 20px rgba(255,122,31,.38);transition:transform .15s;}
+.btn:hover{transform:translateY(-2px);}
+.btn small{display:block;font-weight:500;font-size:13px;opacity:.85;}
+.btn-block{display:block;width:100%;}
+.center{text-align:center;}
+/* placeholders de imagen */
+.ph{position:relative;background:repeating-linear-gradient(45deg,#fbe4f4,#fbe4f4 10px,#fff0f8 10px,#fff0f8 20px);border:2px dashed #e6a8cf;border-radius:16px;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;}
+.ph::before{content:attr(data-label);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:14px;font-size:13px;font-weight:600;color:#a0447d;}
+.ph img,.ph video{position:relative;width:100%;height:100%;object-fit:cover;opacity:0;}
+.ph.filled{border:0;background:none;}
+.ph.filled::before{display:none;}
+.ph.filled img,.ph.filled video{opacity:1;}
+.r-1x1{aspect-ratio:1/1;}.r-4x5{aspect-ratio:4/5;}.r-16x9{aspect-ratio:16/9;}.r-3x4{aspect-ratio:3/4;}.r-9x16{aspect-ratio:9/16;}
+/* hero */
+.hero{background:radial-gradient(1200px 500px at 50% -10%,var(--wash),transparent);padding:34px 0 46px;}
+.hero-grid{display:grid;gap:28px;align-items:center;}
+.hero .tag{display:inline-block;background:var(--rose);color:var(--plum);font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:14px;}
+.hero h1 em{color:var(--plum-soft);font-style:italic;}
+.hero p.sub{font-size:18px;color:var(--soft);margin:16px 0 22px;}
+.hero ul{list-style:none;margin:0 0 24px;}
+.hero li{padding-left:28px;position:relative;margin-bottom:8px;font-weight:500;}
+.hero li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700;}
+.trust{margin-top:14px;font-size:13px;color:var(--soft);}
+.hero-media{display:grid;gap:12px;}
+.hero-stack{max-width:680px;margin:0 auto;text-align:center;}
+.hero-stack .hero-img{max-width:480px;margin:26px auto 22px;}
+.hero-stack ul{display:inline-block;text-align:left;margin:0 0 8px;}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.05fr .95fr;gap:44px;}}
+/* dolores */
+.pains{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.grid2{display:grid;gap:14px;}
+@media(min-width:700px){.grid2{grid-template-columns:1fr 1fr;}.grid3{grid-template-columns:repeat(3,1fr)!important;}.grid4{grid-template-columns:repeat(2,1fr)!important;}}
+.card{background:var(--champ-lt);border:1px solid var(--line);border-radius:18px;padding:22px;}
+.card .ico{font-size:24px;display:block;margin-bottom:8px;}
+.card p{color:var(--soft);font-size:15px;}
+.pains .closer{text-align:center;margin-top:26px;font-weight:600;color:var(--plum);font-size:18px;}
+/* logros */
+.goals{display:grid;gap:12px;max-width:760px;margin:0 auto 34px;list-style:none;}
+.goals li{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:15px 16px 15px 52px;position:relative;font-weight:500;}
+.goals li::before{content:"✦";position:absolute;left:18px;top:13px;color:var(--gold);font-size:20px;}
+.grid3{display:grid;gap:14px;}
+/* qué incluye */
+.includes{background:var(--wash);}
+.inc{display:grid;gap:22px;}
+.inc .part{background:var(--white);border-radius:22px;border:1px solid var(--line);overflow:hidden;box-shadow:0 10px 26px rgba(63,21,48,.07);}
+.inc .part .body{padding:20px;}
+.badge{display:inline-block;background:var(--plum);color:var(--gold-lt);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:10px;}
+.badge.bonus{background:var(--gold);color:var(--plum-deep);}
+.part h3{margin-bottom:8px;}
+.part p{color:var(--soft);font-size:15px;margin-bottom:10px;}
+.part ul{list-style:none;}
+.part li{padding-left:24px;position:relative;font-size:15px;margin-bottom:5px;}
+.part li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700;}
+.incl-tag{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:var(--green);background:var(--green-bg);padding:4px 12px;border-radius:999px;}
+@media(min-width:860px){.inc{grid-template-columns:repeat(3,1fr);}}
+/* galería */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px;}
+@media(min-width:760px){.gallery{grid-template-columns:repeat(3,1fr);}}
+/* pasos */
+.steps{counter-reset:s;display:grid;gap:14px;}
+.steps .card{position:relative;padding-left:70px;}
+.steps .card::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:38px;height:38px;border-radius:50%;background:var(--plum);color:var(--gold-lt);font-weight:700;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-size:18px;}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr);}}
+/* bonos */
+.bonuses{background:var(--rose);}
+.bon-grid{display:grid;gap:18px;}
+@media(min-width:760px){.bon-grid{grid-template-columns:1fr 1fr;}.bon-grid>.part:last-child:nth-child(odd){grid-column:1/-1;max-width:520px;justify-self:center;width:100%;}}
+/* oferta */
+.offer-card{max-width:560px;margin:0 auto;background:var(--white);border:2px solid var(--gold);border-radius:26px;padding:28px 22px;box-shadow:0 18px 40px rgba(141,103,24,.2);text-align:center;}
+.offer-card h2{margin-bottom:6px;}
+.price{font-family:'Fraunces',serif;font-weight:700;color:var(--plum);font-size:56px;line-height:1;margin:12px 0 4px;}
+.price small{font-size:20px;font-weight:600;}
+.once{color:var(--soft);font-size:14px;margin-bottom:18px;}
+.checklist{list-style:none;text-align:left;margin:0 0 22px;}
+.checklist li{padding:9px 0 9px 30px;position:relative;border-bottom:1px dashed var(--line);font-size:15px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;}
+.checklist li::before{content:"✓";position:absolute;left:4px;color:var(--green);font-weight:700;}
+.checklist li.bono::before{content:"★";color:var(--gold);}
+.checklist li s{color:var(--soft);white-space:nowrap;font-size:14px;}
+.pay{margin-top:16px;font-size:13px;color:var(--soft);}
+.pay strong{display:block;color:var(--ink);margin-bottom:4px;}
+.mini-guar{margin-top:16px;background:var(--green-bg);color:var(--green);border-radius:12px;padding:10px 12px;font-size:14px;font-weight:600;}
+.timer-wrap{display:none;margin:0 0 18px;}
+.timer-wrap.on{display:block;}
+.timer{display:flex;justify-content:center;gap:10px;margin-top:6px;}
+.timer div{background:var(--plum-deep);color:var(--gold-lt);border-radius:10px;padding:8px 10px;min-width:58px;font-family:'Fraunces',serif;font-size:24px;font-weight:700;}
+.timer span{display:block;font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;opacity:.8;}
+/* prueba social */
+.proofs{display:grid;gap:16px;max-width:900px;margin:0 auto;}
+@media(min-width:760px){.proofs{grid-template-columns:repeat(3,1fr);}}
+.proof .cap{font-size:13px;color:var(--soft);text-align:center;margin-top:8px;}
+/* resumen */
+.summary{max-width:620px;margin:0 auto;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:22px;}
+.summary table{width:100%;border-collapse:collapse;font-size:15px;}
+.summary td{padding:10px 0;border-bottom:1px solid var(--line);}
+.summary td:last-child{text-align:right;color:var(--green);font-weight:600;}
+.summary tr.total td{border-bottom:0;font-family:'Fraunces',serif;font-size:22px;font-weight:700;color:var(--plum);padding-top:16px;}
+.summary tr.total td:last-child{color:var(--plum);}
+/* garantía */
+.guar{background:var(--green-bg);}
+.guar-box{max-width:720px;margin:0 auto;background:var(--white);border-radius:22px;padding:26px 22px;display:grid;gap:14px;text-align:center;border:1px solid #cfe2d5;}
+.seal{width:84px;height:84px;margin:0 auto;border-radius:50%;background:var(--green);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:700;}
+.seal b{font-size:32px;line-height:1;}.seal span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-family:'Inter',sans-serif;}
+/* faq */
+.faq{max-width:760px;margin:0 auto;}
+.faq details{background:var(--white);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;padding:0 18px;}
+.faq summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;font-weight:600;position:relative;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";position:absolute;right:0;top:12px;font-size:24px;color:var(--gold-deep);}
+.faq details[open] summary::after{content:"–";}
+.faq details p{padding:0 0 16px;color:var(--soft);font-size:15px;}
+/* cierre */
+.final{background:linear-gradient(180deg,#c2185b,#4a1470);color:#fff;text-align:center;}
+.final h2{color:#fff;}
+.final p{max-width:560px;margin:0 auto 24px;color:#ffe3f1;}
+.final .price{color:var(--gold-lt);}
+footer{background:#2a0f3d;color:#bfa9b4;font-size:12px;padding:30px 0;text-align:center;line-height:1.7;}
+footer a{color:#e6cfb8;margin:0 8px;}
+/* barra fija */
+.stk{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--white);border-top:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;transform:translateY(110%);transition:transform .25s;box-shadow:0 -6px 20px rgba(0,0,0,.08);}
+.stk.show{transform:translateY(0);}
+.stk .p{font-family:'Fraunces',serif;font-weight:700;color:var(--plum);font-size:22px;line-height:1.1;}
+.stk .p small{display:block;font-family:'Inter',sans-serif;font-weight:500;font-size:11px;color:var(--soft);}
+.stk .btn{padding:13px 22px;font-size:16px;}
+/* precios tachados y comparativa */
+.save-line{font-weight:700;color:var(--green);font-size:15px;margin-bottom:6px;}
+.price-was{font-size:22px;color:var(--soft);margin-top:12px;line-height:1;}
+.price-was s{text-decoration-thickness:2px;}
+.final .price-was{color:#ffe3f1;}
+.bval{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:15px;color:var(--soft);}
+.bval s{font-weight:600;text-decoration-thickness:2px;}
+.bval .incl-tag{margin-top:0;}
+.offer-img{max-width:min(520px,100%);margin:0 auto 26px;}
+.summary td s{color:var(--soft);font-weight:500;}
+.summary tr.total td s{font-weight:600;}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px;}
+.cmp>div{border-radius:14px;padding:14px 10px;text-align:center;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;min-width:0;overflow-wrap:anywhere;}
+.cmp b{display:block;font-family:'Fraunces',serif;font-size:26px;letter-spacing:0;text-transform:none;margin-top:4px;}
+.cmp .before{background:var(--wash);color:var(--soft);}
+.cmp .before b{text-decoration:line-through;text-decoration-thickness:2px;}
+.cmp .after{background:var(--green-bg);color:var(--green);}
+.cmp .after b{color:var(--plum);font-size:30px;}
+@media(max-width:560px){.cmp{grid-template-columns:1fr;}}
+.save{text-align:center;margin-top:14px;font-weight:700;color:var(--green);font-size:18px;}
+.refnote{font-size:12px;color:var(--soft);text-align:center;margin-top:10px;}
+.strip{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;max-width:560px;margin:0 auto 22px}.strip img{width:calc((100% - 24px)/4);aspect-ratio:1/1;object-fit:cover;border-radius:12px;box-shadow:0 4px 12px rgba(74,20,112,.18)}
+.hero-pack{max-width:min(520px,100%);margin:22px auto 12px;border-radius:20px;box-shadow:0 14px 34px rgba(74,20,112,.22)}
+.inside{background:linear-gradient(160deg,#4a1470,#8a1fa8);color:#fff}.inside h2,.inside .lead{color:#fff}.inside h2 em{color:#ffc2e0!important}.inside .eyebrow{color:#ffc2e0}.inside .lead{opacity:.92}
+.bks{display:grid;gap:16px}@media(min-width:760px){.bks{grid-template-columns:1fr 1fr}}
+.bk{background:#fff;color:var(--ink);border-radius:20px;overflow:hidden;box-shadow:0 10px 26px rgba(0,0,0,.25)}.bk img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:0}.bk .body{padding:18px}.bk h3{margin:4px 0 6px}.bk p{color:var(--soft);font-size:15px}.bk .btn{margin-top:12px;display:block;font-size:16px;padding:13px 16px}
+.step-img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin-bottom:12px}
+.steps .card{padding-left:22px}.steps .card::before{display:none}
+</style>
+</head>
+<body>
+
+<div class="topbar">Patrones digitales · Entrega inmediata por correo · Para principiantes</div>
+<div class="urg" id="urg">Precio de lanzamiento disponible hasta <span id="urg-date"></span></div>
+
+<!-- ============ 1. HERO ============ -->
+<header class="hero">
+  <div class="wrap hero-stack">
+    <h1><em>Este finde</em> cosé tu primera casita libro de tela con los retazos que ya tenés, aunque nunca hayas cosido</h1>
+    <p class="sub">Un pack de patrones PDF para imprimir de 4 libros de tela con muñequito nena o nene incluido, explicados paso a paso con fotos. Una tarde tranquila, sin pantallas, y al final un mundo en miniatura hecho por vos para tenerlo, jugarlo, regalarlo… o <strong>venderlo</strong>.</p>
+    <img class="hero-pack" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/Ultimate_Storybook_Collection_-_four_mockups.png" alt="Colección de 4 libros de tela con muñeca" loading="eager">
+    <div class="strip"><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20261103_022241915_baf7a3b2-0803-4242-96a1-5f0bdd49d456.jpg" alt="Libro de Navidad" loading="lazy"><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260110_053909149.MP_004f729c-6336-431d-a51d-70885bb64af7.jpg" alt="Casita de muñecas" loading="lazy"><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260110_055405458_a4762aea-75ac-4e7b-aa9c-dcfece88d63f.jpg" alt="Libro de aventuras" loading="lazy"><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260429_005751580_c1e91257-5dc0-43b6-9c63-bd7763d0c0b9.jpg" alt="Libro de juegos" loading="lazy"></div>
+    <ul>
+      <li>4 libros: casita, aventuras, juegos y Navidad</li>
+      <li>Se cosen a mano, con máquina, o se pegan</li>
+      <li>Muñequito niña o niño con su ropa</li>
+      <li>6 bonos, incluida una guía para vender lo que cosés</li>
+    </ul>
+    <a class="btn cta" href="#dentro">Quiero la colección<small>Mirá qué hay dentro</small></a>
+    <p class="trust">🔒 Pago seguro · 📩 Entrega por correo · 🧵 Sin experiencia previa</p>
+  </div>
+</header>
+<!-- ============ 2. ¿TE PASA ESTO? ============ -->
+<section class="pains">
+  <div class="wrap">
+    <h2>¿Te pasa <em style="color:var(--plum);font-style:normal;">esto</em>?</h2>
+    <div class="grid2">
+      <div class="card"><span class="ico">🧺</span><h3>«Tengo una bolsa de retazos y no sé qué hacer con ella»</h3><p>Telas que guardaste «por si acaso». Acá se vuelven libros de tela, una muñeca y todo lo que va adentro.</p></div>
+      <div class="card"><span class="ico">🎁</span><h3>«Quiero regalar algo que no sea comprado»</h3><p>Un regalo hecho por vos, con tiempo y cariño, que nadie más va a tener igual.</p></div>
+      <div class="card"><span class="ico">🪡</span><h3>«Nunca cosí, seguro es muy difícil»</h3><p>Se hace a mano, con puntadas simples y fotos de cada paso. Empezás por lo más fácil.</p></div>
+      <div class="card"><span class="ico">📵</span><h3>«Quiero un rato tranquilo, lejos de las pantallas»</h3><p>Un proyecto lento y reconfortante, para hacer a tu ritmo, sola o acompañada. Y después, un juguete que tampoco las necesita.</p></div>
+          <div class="card"><span class="ico">💭</span><h3>«Quisiera sumar un ingreso extra, pero no sé por dónde empezar»</h3><p>Querés algo para hacer desde tu casa, a tu ritmo y sin una inversión enorme.</p></div>
+      <div class="card"><span class="ico">📌</span><h3>«Guardo ideas en Pinterest y nunca las hago»</h3><p>Mirás libros de tela y pensás «algún día». Con un patrón claro, el día es este finde.</p></div>
+    </div>
+    <p class="closer">Con tus manos, tus retazos y un buen patrón, <span style="color:var(--plum);">podés empezar este finde.</span> ✦</p>
+  </div>
+</section>
+
+<!-- ============ 3. UN JUGUETE DE TELA ============ -->
+<section style="background:linear-gradient(180deg,var(--rose),var(--wash));">
+  <div class="wrap">
+    <span class="eyebrow">¿Qué es un libro de tela?</span>
+    <h2>Un juguete de tela que <em style="color:var(--plum);font-style:normal;">juega sin pantallas</em></h2>
+    <p class="lead">Libros de tela que se abren y se cierran, con escenas para decorar y una misma muñeca que pasa de un mundo a otro: casita, aventuras, juegos y Navidad. Para imaginar, contar historias y jugar con las manos.</p>
+    <div class="grid3 grid3-x">
+      <div class="card"><span class="ico">📵</span><h3>Cero pantallas</h3><p>Un rato de juego tranquilo, sin cables ni baterías.</p></div>
+      <div class="card"><span class="ico">🧠</span><h3>Aprende jugando</h3><p>Imagina, ordena, cuenta historias y cuida a su muñeca.</p></div>
+      <div class="card"><span class="ico">🪡</span><h3>Gusto de hacer</h3><p>Para vos, un proyecto lento y reconfortante con tus manos.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. ¿PARA QUÉ LO QUERÉS? ============ -->
+<section>
+  <div class="wrap">
+    <h2>¿Para qué lo querés? <em style="color:var(--plum);font-style:normal;">Elegí tu camino</em></h2>
+    <div class="grid3 grid3-x">
+      <div class="card"><span class="ico">🧸</span><h3>Para mi peque</h3><p>Soltá la pantalla y que aprenda con las manos. Una muñeca y cuatro mundos que van a ser suyos.</p></div>
+      <div class="card"><span class="ico">🎀</span><h3>Para regalar</h3><p>Cumpleaños, Día del Niño, Reyes o Navidad. Un regalo único, hecho por vos, que nadie más tiene igual.</p></div>
+      <div class="card"><span class="ico">💸</span><h3>Para vender</h3><p>Hacé libros y muñecas para ferias, redes o Mercado Libre. Con etiquetas y tarjetas para presentarlos como en una tienda.</p></div>
+    </div>
+    <!-- LICENCIA: el patrón es propio, así que acá hay que dejar escrito en el PDF y en los términos que se pueden VENDER las piezas hechas con el patrón (no el archivo). Confirmarlo antes de publicar. -->
+  </div>
+</section>
+
+<!-- ============ ¿QUÉ ES LO QUE HAY DENTRO? ============ -->
+<section class="inside" id="dentro">
+  <div class="wrap">
+    <span class="eyebrow">¿Qué es lo que hay dentro?</span>
+    <h2>No son moldes sueltos: <em style="font-style:normal;">es una repisa entera de libros ya diseñados</em></h2>
+    <p class="lead">Cuatro libros fáciles de coser. La misma muñeca juega en todos.</p>
+    <div class="bks">
+      <article class="bk"><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260110_053909149.MP_004f729c-6336-431d-a51d-70885bb64af7.jpg" alt="La Casita de Muñecas" loading="lazy"><div class="body"><span class="badge">Libro 1</span><h3>La Casita de Muñecas</h3><p>6 ambientes para decorar: dormitorio, baño, living, comedor, cuarto de hobbies y placard, más la tapa exterior. Con libro, toalla, manta y almohadón.</p><a class="btn cta" href="#bonos">Quiero la colección</a></div></article>
+      <article class="bk"><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260110_055405458_a4762aea-75ac-4e7b-aa9c-dcfece88d63f.jpg" alt="El Libro de Aventuras" loading="lazy"><div class="body"><span class="badge">Libro 2</span><h3>El Libro de Aventuras</h3><p>7 escenas al aire libre: carpa, colinas soleadas, picnic, hamaca, playa, columpio y casa del árbol. Con mapa, libro, bolso y almohadón.</p><a class="btn cta" href="#bonos">Quiero la colección</a></div></article>
+      <article class="bk"><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260429_005751580_c1e91257-5dc0-43b6-9c63-bd7763d0c0b9.jpg" alt="El Libro de Juegos" loading="lazy"><div class="body"><span class="badge">Libro 3</span><h3>El Libro de Juegos</h3><p>8 escenas: caja de disfraces, té de muñecas, sala de música, tobogán, pileta, atelier de pintura, rincón acogedor y bicicleta.</p><a class="btn cta" href="#bonos">Quiero la colección</a></div></article>
+      <article class="bk"><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20261103_022241915_baf7a3b2-0803-4242-96a1-5f0bdd49d456.jpg" alt="El Libro de Navidad" loading="lazy"><div class="body"><span class="badge">Libro 4 · Nuevo</span><h3>El Libro de Navidad</h3><p>7 escenas: casa con carta a Papá Noel, árbol, regalos, Papá Noel y su trineo, renos, dormitorio y chimenea. Con plantilla de carta y corona infantil.</p><a class="btn cta" href="#bonos">Quiero la colección</a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. PASOS ============ -->
+<section style="background:linear-gradient(180deg,var(--rose),var(--champ-lt));">
+  <div class="wrap">
+    <span class="eyebrow">Así de simple · en un fin de semana</span>
+    <h2>De tu impresora a tu primer libro, <em style="color:var(--plum);font-style:normal;">en un fin de semana</em></h2>
+    <div class="steps">
+      <div class="card"><h3>Imprimí</h3><img class="step-img" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/dollhouse_opened_up_inside_b5883bd9-c3f5-4190-b38c-0f6f6da7ef1e.jpg" alt="" loading="lazy"><p>En tu casa, en hoja A4 o carta, o en la imprenta. La muñeca se imprime una sola vez para los 4 libros.</p></div>
+      <div class="card"><h3>Cortá, cosé o pegá</h3><img class="step-img" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/adventure_book_opened_up_inside_817a2baa-b688-4efa-944d-e0c484342a0d.jpg" alt="" loading="lazy"><p>Pasás los moldes a tus retazos y cosés a mano o pegás con pegamento para tela, con una foto en cada paso.</p></div>
+      <div class="card"><h3>Jugá, regalá o vendé</h3><img class="step-img" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20261103_021517520_9217f7a2-f91b-46e8-ae15-fcaa232cbcb8.jpg" alt="" loading="lazy"><p>La muñeca y los libros quedan listos para jugar, regalar o vender.</p></div>
+    </div>
+    <p style="text-align:center;margin-top:22px;"><a class="btn cta" href="#bonos">Quiero la colección</a></p>
+  </div>
+</section>
+
+<!-- ============ 6. LO QUE VAS A LOGRAR ============ -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Lo que vas a lograr</span>
+    <h2>Cuatro mundos en miniatura hechos con tus manos</h2>
+    <ul class="goals">
+      <li>Coser una muñeca de 14–15 cm, en versión niña y niño, con su ropa (vestido, remera y short)</li>
+      <li>Armar 4 libros plegables: casita (6 ambientes), aventuras (7), juegos (8) y Navidad (7)</li>
+      <li>Hacer los accesorios de cada escena: libro, toalla, manta, mapa, corona, capa y más</li>
+      <li>Usar tus retazos y tu ropa vieja, y evitar comprar tela nueva</li>
+      <li>Seguir cada paso con instrucciones escritas y una foto de cada etapa</li>
+      <li>Imprimir los moldes en casa, en A4 o carta, o llevarlos a la imprenta</li>
+      <li>Tener un regalo único para una nena, un nene o para vos</li>
+      <li>Vender lo que cosés y sumar una entrada extra, desde casa</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ LOS 4 MUNDOS POR DENTRO ============ -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Cómo son por dentro</span>
+    <h2>Cuatro mundos que se abren y se cierran como un libro</h2>
+    <div class="gallery"><figure class="ph r-1x1" data-label=""><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/dollhouse_opened_up_inside_b5883bd9-c3f5-4190-b38c-0f6f6da7ef1e.jpg" alt="Casita de muñecas por dentro" loading="lazy"></figure><figure class="ph r-1x1" data-label=""><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/adventure_book_opened_up_inside_817a2baa-b688-4efa-944d-e0c484342a0d.jpg" alt="Libro de aventuras por dentro" loading="lazy"></figure><figure class="ph r-1x1" data-label=""><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260429_010534432_0f2e7506-4abf-42b2-b5d5-e1f50283c9f2.jpg" alt="Libro de juegos: té de muñecas y sala de música" loading="lazy"></figure><figure class="ph r-1x1" data-label=""><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20261103_021411226.MP_de0d1a58-aee2-4071-bce1-2b566f542cb8.jpg" alt="Libro de Navidad: árbol y chimenea" loading="lazy"></figure><figure class="ph r-1x1" data-label=""><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20261103_021517520_9217f7a2-f91b-46e8-ae15-fcaa232cbcb8.jpg" alt="Libro de Navidad: Papá Noel y los renos" loading="lazy"></figure><figure class="ph r-1x1" data-label=""><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20261123_003637722_1.jpg" alt="Los 4 libros con las muñecas y los accesorios" loading="lazy"></figure></div>
+    <div class="grid3 grid3-x" style="margin-top:26px;">
+      <div class="card"><span class="ico">🧵</span><h3>Con lo que ya tenés</h3><p>Retazos de tela o de fieltro. Los patrones están pensados para aprovechar lo que sobra.</p></div>
+      <div class="card"><span class="ico">🌿</span><h3>Un ratito a la vez</h3><p>Podés coser una escena por tarde. No hace falta terminar todo de una vez.</p></div>
+      <div class="card"><span class="ico">🎀</span><h3>Fácil de personalizar</h3><p>Elegí los colores y los detalles, y hacé que sea tu libro.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. QUÉ INCLUYE ============ -->
+<section class="includes" id="incluye">
+  <div class="wrap">
+    <span class="eyebrow">Qué incluye la colección</span>
+    <h2>Qué trae tu <em style="color:var(--plum);font-style:normal;">pack de patrones digitales</em></h2>
+    <div class="inc">
+      <article class="part">
+        <figure class="ph r-4x5" data-label=""><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260110_053909149.MP_004f729c-6336-431d-a51d-70885bb64af7.jpg" alt="Muñeca de tela, versión niña y niño" loading="lazy"></figure>
+        <div class="body"><span class="badge">Parte 1</span><h3>La muñeca y su ropa</h3><p>Patrón de 14–15 cm en dos versiones. La cosés una vez y visita todos los libros.</p>
+          <ul><li>Muñeca niña y muñeco niño</li><li>Vestido, remera y short</li><li>Pasos escritos y con fotos</li></ul><span class="incl-tag">Incluido</span></div>
+      </article>
+      <article class="part">
+        <figure class="ph r-4x5" data-label=""><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20261123_003637722_1.jpg" alt="Los 4 libros de tela con las muñecas" loading="lazy"></figure>
+        <div class="body"><span class="badge">Parte 2</span><h3>Los 4 libros plegables</h3><p>Todas las escenas y accesorios de cada libro.</p>
+          <ul><li>Casita de muñecas · 6 ambientes</li><li>Aventuras · 7 escenas</li><li>Juegos · 8 escenas</li><li>Navidad · 7 escenas</li></ul><span class="incl-tag">Incluido</span></div>
+      </article>
+      <article class="part">
+        <figure class="ph r-4x5" data-label=""><img src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/PXL_20260429_005751580_c1e91257-5dc0-43b6-9c63-bd7763d0c0b9.jpg" alt="Accesorios de tela: corona, capa, guitarra y más" loading="lazy"></figure>
+        <div class="body"><span class="badge">Parte 3</span><h3>Accesorios e instrucciones</h3><p>Los detalles que le dan vida.</p>
+          <ul><li>Cómo coser la bolsita para guardar muñecas y accesorios</li><li>Plantillas para imprimir en A4 o carta</li><li>Carta a Papá Noel y corona infantil (en el libro de Navidad)</li></ul><span class="incl-tag">Incluido</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. BONOS ============ -->
+<section class="bonuses" id="bonos">
+  <div class="wrap">
+    <span class="eyebrow">Incluidos sin costo</span>
+    <h2>6 regalos <em style="color:var(--plum);font-style:normal;">para arrancar y vender</em></h2>
+    <p class="lead">Un libro más, una guía para empezar desde cero y todo para presentar y vender lo que cosés.</p>
+    <!-- IMPORTANTE: producir los 6 bonos antes de lanzar. No poner valores tachados de bonos que no existan. Imágenes de bonos: pendientes. -->
+    <div class="bon-grid">
+      <article class="part">
+        <figure class="ph r-16x9" data-label="IMAGEN BONO 1 · libro de playa (16:9)"><img src="" alt="Bono 1: Libro extra de playa" loading="lazy"></figure>
+        <div class="body"><span class="badge bonus">Bono 1</span><h3>Libro extra de playa</h3><p>Un quinto libro de tela con escenas de playa, más un cuento corto imprimible para leer con el libro armado.</p><div class="bval"><span class="incl-tag">Incluido</span></div></div>
+      </article>
+      <article class="part">
+        <figure class="ph r-16x9" data-label="IMAGEN BONO 2 · primer proyecto (16:9)"><img src="" alt="Bono 2: Mi primer proyecto de costura" loading="lazy"></figure>
+        <div class="body"><span class="badge bonus">Bono 2</span><h3>Mi primer proyecto de costura</h3><p>Las puntadas básicas, cómo elegir telas y fieltro y cómo usar los moldes. Para empezar sin miedo.</p><div class="bval"><span class="incl-tag">Incluido</span></div></div>
+      </article>
+      <article class="part">
+        <figure class="ph r-16x9" data-label="IMAGEN BONO 3 · sin máquina (16:9)"><img src="" alt="Bono 3: Versión a mano, sin máquina" loading="lazy"></figure>
+        <div class="body"><span class="badge bonus">Bono 3</span><h3>Versión a mano, sin máquina</h3><p>Cómo coser a mano o pegar las piezas con pegamento para tela, sin máquina de coser.</p><div class="bval"><span class="incl-tag">Incluido</span></div></div>
+      </article>
+      <article class="part">
+        <figure class="ph r-16x9" data-label="IMAGEN BONO 4 · muñecas personalizadas (16:9)"><img src="" alt="Bono 4: Muñecas personalizadas" loading="lazy"></figure>
+        <div class="body"><span class="badge bonus">Bono 4</span><h3>Muñecas personalizadas</h3><p>Peinados, pelo y ropa extra para hacer una muñeca distinta para cada peque.</p><div class="bval"><span class="incl-tag">Incluido</span></div></div>
+      </article>
+      <article class="part">
+        <figure class="ph r-16x9" data-label="IMAGEN BONO 5 · etiquetas y tarjetas (16:9)"><img src="" alt="Bono 5: Etiquetas y tarjetas" loading="lazy"></figure>
+        <div class="body"><span class="badge bonus">Bono 5</span><h3>Etiquetas y tarjetas</h3><p>Para presentar cada libro como en una tienda, listo para regalar o vender.</p><div class="bval"><span class="incl-tag">Incluido</span></div></div>
+      </article>
+      <article class="part">
+        <figure class="ph r-16x9" data-label="IMAGEN BONO 6 · materiales e impresión (16:9)"><img src="" alt="Bono 6: Guía de materiales e impresión" loading="lazy"></figure>
+        <div class="body"><span class="badge bonus">Bono 6</span><h3>Guía de materiales e impresión</h3><p>Qué telas sirven, cómo aprovechar retazos y ropa vieja, y moldes en A4 y carta listos para llevar a la imprenta.</p><div class="bval"><span class="incl-tag">Incluido</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. OFERTA (kit completo + todo lo que te llevás hoy) ============ -->
+<section id="oferta" style="background:var(--wash);">
+  <div class="wrap">
+    <span class="eyebrow">Esto es todo lo que te llevás hoy</span>
+    <h2>Tu kit completo, en un solo pago</h2>
+    <img class="offer-img" src="https://cdn.shopify.com/s/files/1/0959/4755/5099/files/Ultimate_Storybook_Collection_-_four_mockups.png" alt="Oferta completa: 4 libros de tela y 6 bonos" loading="lazy" style="border-radius:20px">
+    <div class="offer-card">
+      <h2>Colección de Cuentos de Tela</h2>
+      <p class="once">4 libros de tela con muñequito nena o nene · Patrones PDF + 6 bonos</p>
+      <div class="timer-wrap" id="timer-wrap">
+        <strong style="font-size:14px;color:var(--plum);">El precio de lanzamiento termina en:</strong>
+        <div class="timer"><div id="t-d">00<span>días</span></div><div id="t-h">00<span>horas</span></div><div id="t-m">00<span>min</span></div><div id="t-s">00<span>seg</span></div></div>
+      </div>
+      <!-- PRECIOS: en Impultienda configurá el producto con precio 17900 y precio original 71600 (17900 × 4) -->
+      <div class="price-was"><s>{{original_price}}</s></div>
+      <div class="price">{{price}}</div>
+      <p class="save-line">Te ahorrás {{savings}}</p>
+      <p class="once">Pago único · Acceso inmediato · Sin suscripción</p>
+      <div data-cupon-show style="display:none" class="mini-guar">Usá el cupón <b data-cupon-code></b> al pagar</div>
+      <ul class="checklist"><li><span>Parte 1 · La muñeca niña y niño, con su ropa</span></li><li><span>Parte 2 · Los 4 libros plegables, con todas las escenas</span></li><li><span>Parte 3 · Accesorios, plantillas y guía paso a paso</span></li><li class="bono"><span>Bono 1 · Libro extra de playa</span></li><li class="bono"><span>Bono 2 · Mi primer proyecto de costura</span></li><li class="bono"><span>Bono 3 · Versión a mano, sin máquina</span></li><li class="bono"><span>Bono 4 · Muñecas personalizadas</span></li><li class="bono"><span>Bono 5 · Etiquetas y tarjetas</span></li><li class="bono"><span>Bono 6 · Guía de materiales e impresión</span></li></ul>
+      <a class="btn btn-block cta" href="/checkout">Quiero mi colección ahora<small>Pago único de {{price}} · Acceso inmediato por correo</small></a>
+      <div class="pay"><strong>Medios de pago</strong>Mercado Pago · Tarjetas de crédito y débito</div>
+      <!-- [PLACEHOLDER: política de devoluciones. No se inventó garantía] -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. PRUEBA SOCIAL ============ -->
+<!-- La web de referencia usa capturas reales de chats de SUS clientas. Acá solo van capturas reales de TUS compradoras, con permiso. Mientras no haya, dejar esta sección fuera. -->
+<!-- Solo agregar testimonios REALES de compradores propios, con permiso. No usar las reseñas de la tienda que se modeló. No inventar mensajes ni nombres. -->
+
+<!-- ============ 11. DEVOLUCIONES ============ -->
+<!-- [PLACEHOLDER: sección de garantía/devoluciones. El original no ofrece reembolso; definí tu política antes de agregarla] -->
+
+<!-- ============ 12. FAQ ============ -->
+<section id="faq">
+  <div class="wrap">
+    <span class="eyebrow">Preguntas frecuentes</span>
+    <h2>Las dudas más comunes, respondidas</h2>
+    <div class="faq">
+      <details><summary>¿Necesito experiencia previa?</summary><p>No. Los patrones están pensados para quien empieza: cada parte tiene pasos escritos y una foto de cada etapa, y el bono 2 te enseña lo básico desde cero.</p></details>
+      <details><summary>¿Necesito máquina de coser?</summary><p>No. Se pueden coser a mano o pegar las piezas con pegamento para tela. El bono 3 está pensado para eso.</p></details>
+      <details><summary>¿Puedo vender lo que haga?</summary><p>Sí. Podés vender lo que cosés con los patrones. Lo que no se puede es compartir ni revender los archivos PDF. El bono 5 trae etiquetas y tarjetas para presentarlos como en una tienda.</p></details>
+      <details><summary>¿Qué incluye la colección?</summary><p>Los 4 patrones: la casita de muñecas, el libro de aventuras, el libro de juegos y el libro de Navidad. Cada uno trae la muñeca (niña y niño) con su ropa, y un PDF paso a paso con fotos de cada etapa.</p></details>
+      <details><summary>¿Qué materiales necesito?</summary><p>Retazos de tela o de fieltro (algodón, lino o lona liviana), hilo, aguja, tijera y relleno. Sirve la ropa vieja. No incluye telas ni materiales.</p></details>
+      <details><summary>¿Cómo recibo los patrones?</summary><p>Son digitales: te llegan por correo electrónico en minutos, una vez acreditado el pago. No se envía nada físico. Si no lo ves, revisá spam.</p></details>
+      <details><summary>¿Cómo los imprimo?</summary><p>En casa, en hoja A4 o carta, o en la imprenta (el bono 6 trae los moldes listos para eso). Los moldes de la muñeca se imprimen una sola vez para los 4 libros.</p></details>
+      <details><summary>¿Puedo comprar los libros por separado?</summary><p><!-- [PLACEHOLDER: ¿vendés cada libro por separado? Si no, respondé: «La colección es la forma de llevarte los 4 juntos».] -->La colección es la forma más conveniente de llevarte los 4.</p></details>
+      <details><summary>¿Hay devolución?</summary><p><!-- [PLACEHOLDER: definí tu política de devoluciones] -->[Completar con tu política de devoluciones.]</p></details>
+      <details><summary>¿Es seguro comprar acá?</summary><p>El pago se hace en un checkout seguro. Si tenés cualquier duda antes de comprar, escribinos.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 13. CIERRE ============ -->
+<section class="final">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--gold-lt);">El finde que viene ya la tenés</span>
+    <h2>Este finde, en vez de scrollear, <em style="color:var(--gold-lt);font-style:normal;">armá tu primer libro</em></h2>
+    <p>4 libros de tela con la misma muñeca, más 6 bonos (un libro de playa, guías para empezar sin máquina y todo para vender), para que cosas tu mundo en miniatura con tus retazos.</p>
+    <div class="price-was"><s class="js-orig">{{original_price}}</s></div>
+    <div class="price">{{price}}</div>
+    <p class="once" style="color:#f3dcd2;">Pago único · Acceso inmediato por correo</p>
+    <a class="btn cta" href="/checkout">Quiero empezar por {{price}}<small>Acceso inmediato por correo</small></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Colección de Cuentos de Tela</strong> · Patrones digitales en PDF · Libros de tela con muñeca</p>
+    <!-- Enlaces legales: agregá Términos y condiciones, Política de privacidad y Contacto -->
+    <p style="max-width:720px;margin:12px auto 0;">Producto digital: no se envía ningún artículo físico. Los resultados dependen de la dedicación, la práctica y la gestión de ventas de cada persona; no garantizamos ingresos. Se pueden vender las piezas cosidas, no el archivo del patrón. Las imágenes son ilustrativas. Este sitio no es parte de Facebook ni de Meta Platforms, Inc.</p>
+    <p>© <span id="yr">2026</span> Colección de Cuentos de Tela. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- BARRA FIJA -->
+<div class="stk" id="stk">
+  <div class="p">{{price}}<small>Pago único · Acceso inmediato</small></div>
+  <a class="btn cta" href="/checkout">Lo quiero</a>
+</div>
+
+<script>
+(function(){
+  /* ===== CONFIGURACIÓN ===== */
+  var EDIT = true;      // true = muestra los espacios de foto vacíos; poner false al publicar para ocultar los que sigan sin imagen
+  var DEADLINE = "";    // [FECHA_CIERRE] fecha REAL de fin de la promo, ej. "2026-12-24T23:59:00-03:00". Vacío = no se muestra urgencia ni contador
+
+  
+  
+  /* espacios de imagen: marcar los completos, ocultar vacíos si EDIT=false */
+  document.querySelectorAll('.ph').forEach(function(f){
+    var m=f.querySelector('img,video');
+    var ok=m && m.getAttribute('src');
+    if(ok){f.classList.add('filled');}
+    else if(!EDIT){f.remove();}
+  });
+  /* prueba social: si EDIT=false y no hay ninguna imagen, eliminar la sección */
+  if(!EDIT){
+    var pr=document.getElementById('prueba');
+    if(pr && !pr.querySelector('.ph')){pr.remove();}
+  }
+
+  /* urgencia honesta: solo con fecha real */
+  if(DEADLINE){
+    var end=new Date(DEADLINE).getTime();
+    if(!isNaN(end) && end>Date.now()){
+      document.getElementById('urg').classList.add('on');
+      document.getElementById('timer-wrap').classList.add('on');
+      document.getElementById('urg-date').textContent=new Date(end).toLocaleDateString('es-AR',{day:'numeric',month:'long'});
+      var pad=function(n){return (n<10?'0':'')+n;};
+      var tick=function(){
+        var d=end-Date.now(); if(d<0)d=0;
+        var s=Math.floor(d/1000);
+        document.getElementById('t-d').firstChild.nodeValue=pad(Math.floor(s/86400));
+        document.getElementById('t-h').firstChild.nodeValue=pad(Math.floor(s%86400/3600));
+        document.getElementById('t-m').firstChild.nodeValue=pad(Math.floor(s%3600/60));
+        document.getElementById('t-s').firstChild.nodeValue=pad(s%60);
+      };
+      tick(); setInterval(tick,1000);
+    }
+  }
+
+  /* barra fija al hacer scroll */
+  var st=document.getElementById('stk');
+  var bon=document.querySelector('.bonuses');
+  function chk(){
+    var fin=bon?bon.getBoundingClientRect().bottom+window.scrollY:99999;
+    st.classList.toggle('show',window.scrollY+window.innerHeight>fin);
+  }
+  window.addEventListener('resize',chk);
+  window.addEventListener('scroll',chk,{passive:true});chk();
+
+  /* seguimiento: AddToCart al tocar cualquier botón de compra (si el Pixel está instalado) */
+  document.querySelectorAll('.cta[href="/checkout"]').forEach(function(a){
+    a.addEventListener('click',function(){ if(window.fbq){try{fbq('track','AddToCart');}catch(e){}} });
+  });
+})();
+</script>
+</body>
+</html>

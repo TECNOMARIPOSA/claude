@@ -1,5 +1,9 @@
 ## 2026-12-14
 **Procesado:** —
+**Cambios:** landing de Cuentos de Tela v5: precio 17.900 y tachado 71.600 (×4), héroe con «primera casita libro de tela», botones internos a «qué hay dentro» y a los bonos, tarjeta de oferta fusionada bajo la imagen, cupones de Impultienda. `OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v5.txt`.
+
+## 2026-12-14
+**Procesado:** —
 **Cambios:** landing de Cuentos de Tela rehecha sobre la base aportada por el usuario («Mi Casita de Tela»): oferta de 4 libros y 6 bonos, imágenes originales, colores más vibrantes, sección «¿Qué es lo que hay dentro?», sin garantía ni videos. `OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v4.txt`.
 
 ## 2026-12-14
