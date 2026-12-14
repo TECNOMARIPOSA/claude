@@ -1,5 +1,9 @@
 ## 2026-12-14
 **Procesado:** —
+**Cambios:** imagen 2 de la landing (casita: habitación con la nena metida en la cama-bolsillo, manta y almohada sueltas); 1 crédito. `OUTPUTS/imagenes-cuentos-de-tela/02-casita-habitacion-nena-en-la-cama.png`.
+
+## 2026-12-14
+**Procesado:** —
 **Cambios:** imagen 1, versión 3 (estilo detallado, menos recortes y menos detalle, telas variadas, muñecos idénticos por pares, «FELIZ NAVIDAD»); 1 crédito más (3 en total). Versiones anteriores: `-v1-detallado`, `-v2-simple`.
 
 ## 2026-12-14
