@@ -1,5 +1,9 @@
 ## 2026-12-14
 **Procesado:** —
+**Cambios:** imagen 1 rehecha más simple (formas grandes, muñecos idénticos por pares, nene de Navidad con remera roja y gorro, cartel «FELIZ NAVIDAD»); 1 crédito más. La versión detallada queda como `-v1-detallado`.
+
+## 2026-12-14
+**Procesado:** —
 **Cambios:** imagen 1 de la landing de Cuentos de Tela (pack de los 4 libros, títulos en español, muñeco nena/nene, telas de retazos nuevas), 1 crédito de Higgsfield: `OUTPUTS/imagenes-cuentos-de-tela/01-hero-pack-4-libros.png`.
 
 ## 2026-12-14
