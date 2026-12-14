@@ -1,4 +1,8 @@
 ## 2026-12-14
+**Procesado:** nada de RAW/.
+**Cambios:** landing v6 con imágenes incrustadas en base64 (autocontenida): `OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v6-imagenes-incrustadas.txt`.
+
+## 2026-12-14
 **Procesado:** nada de RAW/ (trabajo de producción de la landing).
 **Cambios:** 9 imágenes nuevas generadas con Higgsfield (9 créditos): 6 de bonos (17–22) y 3 de pasos (23–25) en `OUTPUTS/imagenes-cuentos-de-tela/`. Versiones web en JPG (1000 px) en `imagenes-cuentos-de-tela/web/`. Landing `OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v6.txt`: todas las imágenes de la tienda original reemplazadas por las recreadas con IA (rutas relativas `imagenes-cuentos-de-tela/web/…`; hay que subirlas a Impultienda y cambiar el `src`). Aclarado en el texto que el libro del estante se pega con abrojo.
 
