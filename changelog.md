@@ -1,5 +1,9 @@
 ## 2026-12-14
 **Procesado:** —
+**Cambios:** imagen 2 v3: vista cenital con las dos páginas del mismo tamaño (1 crédito más, 3 en total para esta imagen). Escenas elegidas para las otras 3 de la tira: aventuras (barco con la nena), juegos (caja de disfraces con el nene), Navidad (chimenea con medias).
+
+## 2026-12-14
+**Procesado:** —
 **Cambios:** imagen 2 rehecha: página derecha lisa con cesto con osito y estante con libro pegado con abrojo; 1 crédito más. Pendiente aclarar en el producto que el libro del estante va con abrojo. La versión con la tapa queda como `-v1-tapa`.
 
 ## 2026-12-14
