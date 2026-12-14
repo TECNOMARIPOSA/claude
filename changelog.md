@@ -1,3 +1,7 @@
+## 2026-12-14
+**Procesado:** —
+**Cambios:** sobre la base «Mi Casita de Tela v3» del usuario: 14 imágenes incrustadas (recortes de las fotos del modelo, sin gráficos con logo ajeno), 2 portadas de color provisorias (bonos 4 y 5), info completada (bolsita, accesorios por libro, pegar sin máquina, imprenta) y paleta más vibrante; `OUTPUTS/2026-12-14-landing-mi-casita-de-tela-v4-vibrante.txt`.
+
 ## 2026-12-13
 **Procesado:** —
 **Cambios:** landing de Cuentos de Tela: 6 bonos (nuevo bono 6, guía de materiales e impresión), versión a mano/pegado confirmada y venta de lo cosido permitida; brief actualizado.
