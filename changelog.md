@@ -1,5 +1,9 @@
 ## 2026-12-14
 **Procesado:** nada de RAW/.
+**Cambios:** MVP del producto generado por código (sin Higgsfield): `OUTPUTS/mvp-casita/casita-de-munecas-de-tela-MVP-A4.pdf` (16 págs. A4, moldes a tamaño real: muñeca niña/niño + ropa y libro de la casita con tapa, dormitorio y living, mapas de armado, uso comercial). Script en `OUTPUTS/mvp-casita/generar-pdf.py`. Sin probar cosiendo: moldes por validar.
+
+## 2026-12-14
+**Procesado:** nada de RAW/.
 **Cambios:** landing v8 (`OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v8.txt` y `...-v8-imagenes-incrustadas.txt`): sección «Qué es lo que hay dentro» con título «Cuatro mundos que se abren y se cierran como un libro» y libros 1–3 con las imágenes interiores (casita, aventuras, juegos); galería «Cuatro mundos» eliminada (se mantienen las 3 tarjetas); primera imagen de la tira del hero = Navidad árbol y chimenea; imagen principal del hero con el trineo y renos en la parte baja de la tarjeta de Navidad (composición por código; original guardado como `01-hero-pack-4-libros-v3-original.png`).
 
 ## 2026-12-14
