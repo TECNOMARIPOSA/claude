@@ -1,4 +1,8 @@
 ## 2026-12-14
+**Procesado:** nada de RAW/ (trabajo de producción de la landing).
+**Cambios:** 9 imágenes nuevas generadas con Higgsfield (9 créditos): 6 de bonos (17–22) y 3 de pasos (23–25) en `OUTPUTS/imagenes-cuentos-de-tela/`. Versiones web en JPG (1000 px) en `imagenes-cuentos-de-tela/web/`. Landing `OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v6.txt`: todas las imágenes de la tienda original reemplazadas por las recreadas con IA (rutas relativas `imagenes-cuentos-de-tela/web/…`; hay que subirlas a Impultienda y cambiar el `src`). Aclarado en el texto que el libro del estante se pega con abrojo.
+
+## 2026-12-14
 **Procesado:** —
 **Cambios:** 13 imágenes de la web recreadas con IA (telas variadas, muñecos propios, artículos reubicados), 13 créditos: casita (tapa, exterior, interior), aventuras (libro abierto, exterior, interior), juegos (té y música, tobogán y pileta, pintura y rincón), Navidad (tapa, árbol y chimenea, trineo y renos) y los 4 libros juntos. `OUTPUTS/imagenes-cuentos-de-tela/04` a `16`.
 
