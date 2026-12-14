@@ -1,5 +1,9 @@
 ## 2026-12-14
 **Procesado:** —
+**Cambios:** imagen 1 de la landing de Cuentos de Tela (pack de los 4 libros, títulos en español, muñeco nena/nene, telas de retazos nuevas), 1 crédito de Higgsfield: `OUTPUTS/imagenes-cuentos-de-tela/01-hero-pack-4-libros.png`.
+
+## 2026-12-14
+**Procesado:** —
 **Cambios:** landing de Cuentos de Tela v5: precio 17.900 y tachado 71.600 (×4), héroe con «primera casita libro de tela», botones internos a «qué hay dentro» y a los bonos, tarjeta de oferta fusionada bajo la imagen, cupones de Impultienda. `OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v5.txt`.
 
 ## 2026-12-14
