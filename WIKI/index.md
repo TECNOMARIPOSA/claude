@@ -81,6 +81,7 @@ El dominio es coherente y se puede resumir en una frase: **vender productos digi
 
 ## Outputs
 
+- [Landing Mi Casita de Tela v4 · colores vibrantes, imágenes reales y «¿Qué hay dentro?»](../OUTPUTS/2026-12-14-landing-mi-casita-de-tela-v4-vibrante.txt) — base v3 con imágenes del pack, hero con tira de fotos y sección de los 4 libros; bonos 4 y 5 sin imagen
 - [Landing Mi Casita de Tela v4 · colores vibrantes e imágenes completas](../OUTPUTS/2026-12-14-landing-mi-casita-de-tela-v4-vibrante.txt) — base del usuario con 14 fotos incrustadas, info completada y paleta magenta/violeta/naranja; HTML autocontenido (~1,3 MB)
 - [Landing Colección Completa de Cuentos de Tela (modelada, Argentina)](../OUTPUTS/2026-12-13-landing-storybook-collection-arg.txt) — HTML para Impultienda, 11 CTAs, imágenes originales, marca y reseñas en placeholder
 - [Brief · Colección de Cuentos de Tela](../OUTPUTS/2026-12-13-brief-landing-storybook-collection-arg.md) — mapa, avatar, ángulo y pendientes
