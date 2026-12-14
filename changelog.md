@@ -1,5 +1,9 @@
 ## 2026-12-14
 **Procesado:** —
+**Cambios:** imagen 2 v4: vista cenital, páginas iguales, telas variadas (lino, algodón, gingham, pana, lona, yute, satín, toalla) y osito de toalla, sin aspecto de fieltro; 1 crédito. Versiones anteriores: `-v1-tapa`, `-v2-angulo`, `-v3-cenital`.
+
+## 2026-12-14
+**Procesado:** —
 **Cambios:** imagen 2 v3: vista cenital con las dos páginas del mismo tamaño (1 crédito más, 3 en total para esta imagen). Escenas elegidas para las otras 3 de la tira: aventuras (barco con la nena), juegos (caja de disfraces con el nene), Navidad (chimenea con medias).
 
 ## 2026-12-14
