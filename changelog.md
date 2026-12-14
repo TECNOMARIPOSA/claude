@@ -1,5 +1,9 @@
 ## 2026-12-14
 **Procesado:** —
+**Cambios:** imagen 2 rehecha: página derecha lisa con cesto con osito y estante con libro pegado con abrojo; 1 crédito más. Pendiente aclarar en el producto que el libro del estante va con abrojo. La versión con la tapa queda como `-v1-tapa`.
+
+## 2026-12-14
+**Procesado:** —
 **Cambios:** imagen 2 de la landing (casita: habitación con la nena metida en la cama-bolsillo, manta y almohada sueltas); 1 crédito. `OUTPUTS/imagenes-cuentos-de-tela/02-casita-habitacion-nena-en-la-cama.png`.
 
 ## 2026-12-14
