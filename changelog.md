@@ -1,5 +1,9 @@
 ## 2026-12-14
 **Procesado:** —
+**Cambios:** imagen de prueba: recreación con IA de la foto «caja de disfraces» del libro de juegos con telas variadas y muñecos propios (nena de colitas y nene con corona); 1 crédito. `OUTPUTS/imagenes-cuentos-de-tela/03-juegos-caja-de-disfraces-recreada.png`.
+
+## 2026-12-14
+**Procesado:** —
 **Cambios:** imagen 2 v4: vista cenital, páginas iguales, telas variadas (lino, algodón, gingham, pana, lona, yute, satín, toalla) y osito de toalla, sin aspecto de fieltro; 1 crédito. Versiones anteriores: `-v1-tapa`, `-v2-angulo`, `-v3-cenital`.
 
 ## 2026-12-14
