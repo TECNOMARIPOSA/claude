@@ -1,5 +1,9 @@
 ## 2026-12-14
 **Procesado:** nada de RAW/.
+**Cambios:** PDF de prueba ampliado a 25 págs.: libro de 7 páginas (tapa + 6 ambientes: dormitorio, living, baño, comedor, hobbies, placard) con moldes y mapas de armado a tamaño real, más 2 págs. de paso a paso del libro (8 pasos con espacio para fotos). Se agregaron 4 ambientes (no 3) para coincidir con los 6 ambientes que promete la landing. Sin probar cosiendo.
+
+## 2026-12-14
+**Procesado:** nada de RAW/.
 **Cambios:** MVP del producto generado por código (sin Higgsfield): `OUTPUTS/mvp-casita/casita-de-munecas-de-tela-MVP-A4.pdf` (16 págs. A4, moldes a tamaño real: muñeca niña/niño + ropa y libro de la casita con tapa, dormitorio y living, mapas de armado, uso comercial). Script en `OUTPUTS/mvp-casita/generar-pdf.py`. Sin probar cosiendo: moldes por validar.
 
 ## 2026-12-14
