@@ -1,5 +1,9 @@
 ## 2026-12-14
 **Procesado:** —
+**Cambios:** imagen 1, versión 3 (estilo detallado, menos recortes y menos detalle, telas variadas, muñecos idénticos por pares, «FELIZ NAVIDAD»); 1 crédito más (3 en total). Versiones anteriores: `-v1-detallado`, `-v2-simple`.
+
+## 2026-12-14
+**Procesado:** —
 **Cambios:** imagen 1 rehecha más simple (formas grandes, muñecos idénticos por pares, nene de Navidad con remera roja y gorro, cartel «FELIZ NAVIDAD»); 1 crédito más. La versión detallada queda como `-v1-detallado`.
 
 ## 2026-12-14
