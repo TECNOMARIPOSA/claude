@@ -1,5 +1,9 @@
 ## 2026-12-14
 **Procesado:** nada de RAW/.
+**Cambios:** landing v7 (`OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v7.txt` y `...-v7-imagenes-incrustadas.txt`): imágenes completas en su proporción (sin recorte `cover`) y colores de las imágenes de los libros más vibrantes (saturación selectiva con PIL sobre 02–25, sin Higgsfield). Colores de la web sin cambios. JPG web regenerados en `imagenes-cuentos-de-tela/web/`.
+
+## 2026-12-14
+**Procesado:** nada de RAW/.
 **Cambios:** landing v6 con imágenes incrustadas en base64 (autocontenida): `OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v6-imagenes-incrustadas.txt`.
 
 ## 2026-12-14
