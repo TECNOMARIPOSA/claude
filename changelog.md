@@ -1,5 +1,9 @@
 ## 2026-12-14
 **Procesado:** —
+**Cambios:** 13 imágenes de la web recreadas con IA (telas variadas, muñecos propios, artículos reubicados), 13 créditos: casita (tapa, exterior, interior), aventuras (libro abierto, exterior, interior), juegos (té y música, tobogán y pileta, pintura y rincón), Navidad (tapa, árbol y chimenea, trineo y renos) y los 4 libros juntos. `OUTPUTS/imagenes-cuentos-de-tela/04` a `16`.
+
+## 2026-12-14
+**Procesado:** —
 **Cambios:** imagen de prueba: recreación con IA de la foto «caja de disfraces» del libro de juegos con telas variadas y muñecos propios (nena de colitas y nene con corona); 1 crédito. `OUTPUTS/imagenes-cuentos-de-tela/03-juegos-caja-de-disfraces-recreada.png`.
 
 ## 2026-12-14
