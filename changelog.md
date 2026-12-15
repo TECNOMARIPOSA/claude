@@ -1,3 +1,7 @@
+## 2026-12-15
+**Procesado:** nada de RAW/.
+**Cambios:** imágenes de la página de Facebook «Mundo Pequeños» en `OUTPUTS/mundo-pequenos-fb/`: perfil 800×800 y portada 1640×624. 1 crédito de Higgsfield (solo el icono: casita-libro de retazos); texto, fondo y composición por código.
+
 ## 2026-12-14
 **Procesado:** nada de RAW/.
 **Cambios:** PDF de prueba ampliado a 25 págs.: libro de 7 páginas (tapa + 6 ambientes: dormitorio, living, baño, comedor, hobbies, placard) con moldes y mapas de armado a tamaño real, más 2 págs. de paso a paso del libro (8 pasos con espacio para fotos). Se agregaron 4 ambientes (no 3) para coincidir con los 6 ambientes que promete la landing. Sin probar cosiendo.
