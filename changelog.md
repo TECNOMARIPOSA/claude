@@ -1,5 +1,9 @@
 ## 2026-12-15
 **Procesado:** nada de RAW/.
+**Cambios:** guion del anuncio en video (literal y adaptado) y avatar IA para el gancho: `OUTPUTS/anuncio-video/avatar-ugc-1x1.png` (1 crédito de Higgsfield; mujer latina de ~35 años con el libro y la muñeca). El clip de 3 s no se generó todavía: pendiente de aprobación (≈ 14,8 créditos con sincronización de labios).
+
+## 2026-12-15
+**Procesado:** nada de RAW/.
 **Cambios:** imágenes de la página de Facebook «Mundo Pequeños» en `OUTPUTS/mundo-pequenos-fb/`: perfil 800×800 y portada 1640×624. 1 crédito de Higgsfield (solo el icono: casita-libro de retazos); texto, fondo y composición por código.
 
 ## 2026-12-14
