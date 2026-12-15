@@ -1,5 +1,9 @@
 ## 2026-12-15
 **Procesado:** nada de RAW/.
+**Cambios:** clip del avatar (3 s, 1:1, 960×960) con los labios sincronizados al audio del usuario: `OUTPUTS/anuncio-video/clip-avatar-3s-sincronizado.mp4` (y versión sin sincronizar). Costo real ≈ 13,95 créditos de Higgsfield (clip Grok Lite + sync). Quedan: B-roll y resto del anuncio.
+
+## 2026-12-15
+**Procesado:** nada de RAW/.
 **Cambios:** guion del anuncio en video (literal y adaptado) y avatar IA para el gancho: `OUTPUTS/anuncio-video/avatar-ugc-1x1.png` (1 crédito de Higgsfield; mujer latina de ~35 años con el libro y la muñeca). El clip de 3 s no se generó todavía: pendiente de aprobación (≈ 14,8 créditos con sincronización de labios).
 
 ## 2026-12-15
