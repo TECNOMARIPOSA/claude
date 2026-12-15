@@ -1,5 +1,9 @@
 ## 2026-12-15
 **Procesado:** nada de RAW/.
+**Cambios:** versión 9:16 del gancho sin créditos (ffmpeg): `OUTPUTS/anuncio-video/clip-avatar-3s-9x16-sin-creditos.mp4` (1080×1920, clip 1:1 sobre fondo celeste, logo, nombre y subtítulo).
+
+## 2026-12-15
+**Procesado:** nada de RAW/.
 **Cambios:** clip del avatar (3 s, 1:1, 960×960) con los labios sincronizados al audio del usuario: `OUTPUTS/anuncio-video/clip-avatar-3s-sincronizado.mp4` (y versión sin sincronizar). Costo real ≈ 13,95 créditos de Higgsfield (clip Grok Lite + sync). Quedan: B-roll y resto del anuncio.
 
 ## 2026-12-15
