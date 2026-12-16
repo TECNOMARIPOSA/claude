@@ -1,4 +1,8 @@
 ## 2026-12-16
+**Procesado:** nada de RAW/. Videos de referencia de la casita (5, sin audio) y video de la muñeca: solo como guía de técnica.
+**Cambios:** nuevo producto con patrones originales: `OUTPUTS/mvp-cuentos-de-tela/casita-de-munecas-de-tela-patron.pdf` (48 págs. A4/Carta: muñeca nena y nene, tapa y 6 ambientes con piezas, moldes 1:1, mapas y paso a paso, armado, licencia). Generador en `OUTPUTS/mvp-cuentos-de-tela/generador/`. Pendiente: prueba de costura por el usuario y fotos reales.
+
+## 2026-12-16
 **Procesado:** nada de RAW/.
 **Cambios:** MVP anterior archivado (no borrado): `OUTPUTS/mvp-casita/` → `OUTPUTS/archivo/mvp-casita-v1/`. Enlaces de WIKI/index.md y del brief actualizados. Se rehará el MVP con patrones originales.
 
