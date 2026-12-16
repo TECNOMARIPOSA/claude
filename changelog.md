@@ -1,5 +1,9 @@
 ## 2026-12-16
 **Procesado:** nada de RAW/.
+**Cambios:** brief de la oferta `OUTPUTS/2026-12-16-brief-oferta-cuentos-de-tela.md` (consolida precio, contenido, bonos, ángulo, objeciones y pendientes).
+
+## 2026-12-16
+**Procesado:** nada de RAW/.
 **Cambios:** anuncio completo de 33 s sin créditos (ffmpeg, audio del usuario): `OUTPUTS/anuncio-video/anuncio-completo-9x16-sin-creditos.mp4` y `...-1x1-sin-creditos.mp4`, con scripts `armar-anuncio-*.py`. Usa el clip del avatar, imágenes recreadas con IA y páginas del PDF; subtítulos y botón «Ver más detalles».
 
 ## 2026-12-15
