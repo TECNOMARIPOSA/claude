@@ -1,5 +1,9 @@
 ## 2026-12-16
 **Procesado:** nada de RAW/.
+**Cambios:** MVP anterior archivado (no borrado): `OUTPUTS/mvp-casita/` → `OUTPUTS/archivo/mvp-casita-v1/`. Enlaces de WIKI/index.md y del brief actualizados. Se rehará el MVP con patrones originales.
+
+## 2026-12-16
+**Procesado:** nada de RAW/.
 **Cambios:** brief de la oferta `OUTPUTS/2026-12-16-brief-oferta-cuentos-de-tela.md` (consolida precio, contenido, bonos, ángulo, objeciones y pendientes).
 
 ## 2026-12-16

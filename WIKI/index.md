@@ -82,7 +82,7 @@ El dominio es coherente y se puede resumir en una frase: **vender productos digi
 ## Outputs
 
 - [Landing Cuentos de Tela v5 · precio 17.900 (tachado 71.600), botones a secciones, oferta fusionada](../OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v5.txt) — primer botón a «qué hay dentro», el resto a los bonos; tokens de Impultienda y cupones
-- [MVP del producto: PDF de patrón Casita de Muñecas (A4)](../OUTPUTS/mvp-casita/casita-de-munecas-de-tela-MVP-A4.pdf) — muñeca + libro de la casita (tapa + 6 ambientes, 25 págs.), moldes a escala real y paso a paso; falta probar cosiendo.
+- [MVP del producto: PDF de patrón Casita de Muñecas (A4)](../OUTPUTS/archivo/mvp-casita-v1/casita-de-munecas-de-tela-MVP-A4.pdf) — ARCHIVADO (reemplazado por el MVP nuevo): muñeca + libro de la casita (tapa + 6 ambientes, 25 págs.), moldes a escala real y paso a paso; falta probar cosiendo.
 - [Brief de la oferta Cuentos de Tela (Mundo Pequeños)](../OUTPUTS/2026-12-16-brief-oferta-cuentos-de-tela.md) — precio $17.900 vs $71.600, 4 libros + 6 bonos, ángulo, objeciones y pendientes.
 - [Landing cuentos de tela v6 (imágenes recreadas con IA)](../OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v6.txt) — v5 con todas las imágenes propias; carpeta `OUTPUTS/imagenes-cuentos-de-tela/`.
 - [Landing Colección de Cuentos de Tela · base «Mi Casita de Tela», colores vibrantes](../OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v4.txt) — estructura de la landing base con la oferta de 4 libros y 6 bonos, sin garantía ni valores tachados; precio con tokens

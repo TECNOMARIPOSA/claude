@@ -1,7 +1,7 @@
 ---
 fecha: 2026-12-16
 pregunta: Brief de la oferta creada para Cuentos de Tela (Mundo Pequeños) en Impultienda, Argentina
-fuentes: [OUTPUTS/2026-12-13-brief-landing-storybook-collection-arg.md, OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v8.txt, OUTPUTS/mvp-casita/casita-de-munecas-de-tela-MVP-A4.pdf, OUTPUTS/2026-12-15-anuncio-video-guion-literal-y-adaptado.md]
+fuentes: [OUTPUTS/2026-12-13-brief-landing-storybook-collection-arg.md, OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v8.txt, OUTPUTS/archivo/mvp-casita-v1/casita-de-munecas-de-tela-MVP-A4.pdf, OUTPUTS/2026-12-15-anuncio-video-guion-literal-y-adaptado.md]
 ---
 # Brief de la oferta · Colección de Cuentos de Tela
 
@@ -69,7 +69,7 @@ Lógica del tachado: se presenta como «los 4 libros por separado». Los bonos n
 ## 8. Piezas ya hechas
 - Landing: `OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v8.txt` (y versión con imágenes incrustadas).
 - Imágenes de producto, bonos y pasos: `OUTPUTS/imagenes-cuentos-de-tela/`.
-- MVP del producto: `OUTPUTS/mvp-casita/` (PDF de 25 págs.).
+- MVP del producto: `OUTPUTS/archivo/mvp-casita-v1/` (PDF de 25 págs.).
 - Página de Facebook: perfil y portada en `OUTPUTS/mundo-pequenos-fb/`, bio en el chat.
 - Anuncio: guion y avatar en `OUTPUTS/anuncio-video/` (versiones 9:16 y 1:1, 33 s).
 
