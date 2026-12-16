@@ -1,3 +1,7 @@
+## 2026-12-16
+**Procesado:** nada de RAW/.
+**Cambios:** anuncio completo de 33 s sin créditos (ffmpeg, audio del usuario): `OUTPUTS/anuncio-video/anuncio-completo-9x16-sin-creditos.mp4` y `...-1x1-sin-creditos.mp4`, con scripts `armar-anuncio-*.py`. Usa el clip del avatar, imágenes recreadas con IA y páginas del PDF; subtítulos y botón «Ver más detalles».
+
 ## 2026-12-15
 **Procesado:** nada de RAW/.
 **Cambios:** versión 9:16 del gancho sin créditos (ffmpeg): `OUTPUTS/anuncio-video/clip-avatar-3s-9x16-sin-creditos.mp4` (1080×1920, clip 1:1 sobre fondo celeste, logo, nombre y subtítulo).
