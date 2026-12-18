@@ -1,4 +1,8 @@
 ## 2026-12-18
+**Procesado:** nada de RAW/.
+**Cambios:** 4 bonos en `OUTPUTS/mvp-cuentos-de-tela/bonos/`: bono 2 primer proyecto (9 págs.), bono 3 versión a mano (8 págs.), bono 5 etiquetas y tarjetas (9 págs.), bono 6 guía de materiales e impresión (9 págs.). Generador: `bonos_lib.py` + `build_bono2/3/5/6.py`. Pendientes: bono 1 (libro de playa) y bono 4 (muñecas personalizadas), a la espera de videos.
+
+## 2026-12-18
 **Procesado:** nada de RAW/. 6 videos de referencia del libro de Navidad (navidad 1 a 5 y último, sin audio), solo como guía de técnica.
 **Cambios:** `OUTPUTS/mvp-cuentos-de-tela/navidad-en-tela-patron.pdf` (59 págs.: tapa con casita nevada, carta a Papá Noel, árbol, chimenea, salita, regalos, reno, trineo, noche de nieve, 10 accesorios, muñecos, armado con bolsa, licencia). Generador: `data_na.py` + `build_navidad.py`. Pendiente: prueba de costura por el usuario.
 

@@ -86,6 +86,10 @@ El dominio es coherente y se puede resumir en una frase: **vender productos digi
 - [Patrón Libro de Aventuras de Tela (PDF final, 61 págs.)](../OUTPUTS/mvp-cuentos-de-tela/aventuras-en-tela-patron.pdf) — tapa, mochila, 7 escenas, accesorios, muñecos; pendiente de prueba de costura.
 - [Patrón Libro de Juegos de Tela (PDF final, 62 págs.)](../OUTPUTS/mvp-cuentos-de-tela/juegos-en-tela-patron.pdf) — tapa, 8 escenas, 13 accesorios, muñecos; pendiente de prueba de costura.
 - [Patrón Libro de Navidad de Tela (PDF final, 59 págs.)](../OUTPUTS/mvp-cuentos-de-tela/navidad-en-tela-patron.pdf) — tapa, 8 páginas (carta, árbol, chimenea, salita, regalos, reno, trineo, nieve), accesorios, muñecos; pendiente de prueba de costura.
+- [Bono 2 · Mi primer proyecto de costura](../OUTPUTS/mvp-cuentos-de-tela/bonos/bono-2-mi-primer-proyecto-de-costura.pdf) — estrellita de fieltro y las 4 puntadas.
+- [Bono 3 · Versión a mano, sin máquina](../OUTPUTS/mvp-cuentos-de-tela/bonos/bono-3-version-a-mano-sin-maquina.pdf) — equivalencias máquina/mano y armado a mano.
+- [Bono 5 · Etiquetas y tarjetas](../OUTPUTS/mvp-cuentos-de-tela/bonos/bono-5-etiquetas-y-tarjetas.pdf) — hojas para imprimir, cartel y precio.
+- [Bono 6 · Guía de materiales e impresión](../OUTPUTS/mvp-cuentos-de-tela/bonos/bono-6-guia-de-materiales-e-impresion.pdf) — retazos, compras e imprenta.
 - [MVP del producto: PDF de patrón Casita de Muñecas (A4)](../OUTPUTS/archivo/mvp-casita-v1/casita-de-munecas-de-tela-MVP-A4.pdf) — ARCHIVADO (reemplazado por el MVP nuevo): muñeca + libro de la casita (tapa + 6 ambientes, 25 págs.), moldes a escala real y paso a paso; falta probar cosiendo.
 - [Brief de la oferta Cuentos de Tela (Mundo Pequeños)](../OUTPUTS/2026-12-16-brief-oferta-cuentos-de-tela.md) — precio $17.900 vs $71.600, 4 libros + 6 bonos, ángulo, objeciones y pendientes.
 - [Landing cuentos de tela v6 (imágenes recreadas con IA)](../OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v6.txt) — v5 con todas las imágenes propias; carpeta `OUTPUTS/imagenes-cuentos-de-tela/`.
