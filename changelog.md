@@ -1,3 +1,7 @@
+## 2026-12-18
+**Procesado:** nada de RAW/. 5 videos de referencia del libro de juegos (sin audio, "playbook" 1, 2 y 3, 4, 5, 7), solo como guía de técnica. Falta el playbook 6.
+**Cambios:** `OUTPUTS/mvp-cuentos-de-tela/juegos-en-tela-patron.pdf` (60 págs.: tapa, caja de disfraces, sala de música, té de muñecas, tobogán, pileta, atelier, rincón acogedor, bicicleta, 13 accesorios, muñecos, armado, licencia). Generador: `data_ju.py` + `build_juegos.py`.
+
 ## 2026-12-17
 **Procesado:** nada de RAW/. 4 videos de referencia del libro de aventuras (sin audio), solo como guía de técnica.
 **Cambios:** `OUTPUTS/mvp-cuentos-de-tela/aventuras-en-tela-patron.pdf` (61 págs.: tapa, mochila, 7 escenas, accesorios, muñecos, armado, licencia). Generador refactorizado en `generador/` (`common.py`, `build_casita.py`, `build_aventuras.py`). Corrección en la Casita: las caras de dorso (baño, comedor, placard) llevan el lomo a la derecha; PDF de la casita regenerado (48 págs.).
