@@ -8,6 +8,7 @@
 <!-- META PIXEL: pegá acá tu código base del Pixel (PageView) -->
 <!-- PRECIOS: {{price}}, {{original_price}} y {{savings}} los reemplaza la plataforma por el valor formateado. Configurá el producto en Impultienda con tu precio y tu precio original. No escribir símbolos de moneda al lado del token. {{savings}} = ahorro en dinero (no en porcentaje). -->
 <!-- MULTI-CURRENCY: los tokens ya salen en la moneda de la tienda; si vendés en más de un país, configurá cada mercado en Impultienda. -->
+<!-- IMÁGENES: por ahora apuntan al CDN de la página modelo (craft.epicbundles.in) como marcador. Reemplazá cada src por tus imágenes subidas a Impultienda; si la otra página las borra, se rompen. -->
 <!-- CHECKOUT: todos los botones (.cta) apuntan a /checkout, igual que las landings anteriores de este proyecto. Cambiá el href si usás otro link. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -192,7 +193,7 @@ footer p+p{margin-top:6px;}
           <span class="chip">♾️ Acceso de por vida</span>
         </div>
       </div>
-      <figure class="ph r-1x1" data-label="IMAGEN HERO · mockup del pack de juguetes de papel armados (1:1)"><img src="" alt="Juguetes de papel en 3D armados: animales, robots y autos" loading="eager"></figure>
+      <figure class="ph r-1x1" data-label="IMAGEN HERO · mockup del pack de juguetes de papel armados (1:1)"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/hero-mockup.jpg" alt="Juguetes de papel en 3D armados: animales, robots y autos" loading="eager"></figure>
     </div>
     <div class="steps-strip">
       <div><span>🖨️</span>1 · Imprimí</div>
@@ -211,13 +212,13 @@ footer p+p{margin-top:6px;}
     <p class="lead">Mirá cómo una hoja común se convierte en personajes, animales y mundos para jugar.</p>
     <div class="duo">
       <article>
-        <figure class="ph r-4x3" data-label="FOTO 1 · chico/a mostrando su juguete de papel armado (4:3)"><img src="" alt="Niño mostrando orgulloso su juguete de papel armado" loading="lazy"></figure>
+        <figure class="ph r-16x9" data-label="FOTO 1 · chico/a mostrando su juguete de papel armado (16:9)"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/happy-child-1.jpg" alt="Niño mostrando orgulloso su juguete de papel armado" loading="lazy"></figure>
         <div class="cap">✨ Orgullo de haberlo hecho · ✂️ Logro con las manos</div>
         <h3>De una hoja impresa a una obra de la que se sienten orgullosos</h3>
         <p style="color:var(--soft);font-size:15px;">Armar con las propias manos les da algo que una pantalla no da: ver terminado lo que ellos hicieron.</p>
       </article>
       <article>
-        <figure class="ph r-4x3" data-label="FOTO 2 · chicos coloreando y recortando en la mesa (4:3)"><img src="" alt="Chicos coloreando y recortando juguetes de papel en la mesa" loading="lazy"></figure>
+        <figure class="ph r-16x9" data-label="FOTO 2 · chicos coloreando y recortando en la mesa (16:9)"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/happy-child-2.jpg" alt="Chicos coloreando y recortando juguetes de papel en la mesa" loading="lazy"></figure>
         <div class="cap">🎨 Pura imaginación · 🌈 Diversión sin pantallas</div>
         <h3>Horas de entretenimiento sin celular ni tablet</h3>
         <p style="color:var(--soft);font-size:15px;">Colorear, cortar y armar mantiene a los chicos entretenidos, concentrados y creando.</p>
@@ -234,14 +235,14 @@ footer p+p{margin-top:6px;}
     <p class="lead">Deslizá para ver las 8 colecciones (más de 150 diseños).</p>
     <p class="hint">← deslizá →</p>
     <div class="car">
-      <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · animales para recortar y pegar"><img src="" alt="Animales de papel para recortar y pegar en 3D" loading="lazy"></figure><div class="num">01</div><h3>Animales para recortar y pegar</h3><p>Leones, elefantes, zorros y pájaros de safari que se arman en 3D.</p></article>
-      <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · autos y vehículos"><img src="" alt="Autos y vehículos de papel en 3D" loading="lazy"></figure><div class="num">02</div><h3>Autos y vehículos</h3><p>Para los que aman las ruedas, armados con papel y pegamento.</p></article>
-      <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · personajes para recortar y pegar"><img src="" alt="Personajes de papel estilo bloques y píxeles" loading="lazy"></figure><div class="num">03</div><h3>Personajes para recortar y pegar</h3><p>Figuras estilo bloques y personajes de fantasía en píxeles.</p></article>
-      <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · robots y mechas"><img src="" alt="Robots y mechas de papel recortables" loading="lazy"></figure><div class="num">04</div><h3>Robots y mechas</h3><p>Robots recortables para armar, personalizar y hacer pelear.</p></article>
-      <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · proyectos de ciencia y cohetes"><img src="" alt="Modelos de ciencia y cohetes de papel" loading="lazy"></figure><div class="num">05</div><h3>Proyectos de ciencia</h3><p>Modelos STEM y cohetes para aprender mientras arman.</p></article>
-      <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · páginas para colorear"><img src="" alt="Páginas para colorear incluidas en el pack" loading="lazy"></figure><div class="num">06</div><h3>Páginas para colorear</h3><p>Diseños listos para pintar con lo que tengas en casa.</p></article>
-      <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · tarjetas de emociones"><img src="" alt="Tarjetas de emociones para chicos" loading="lazy"></figure><div class="num">07</div><h3>Tarjetas de emociones</h3><p>Para conversar con ellos sobre cómo se sienten, jugando.</p></article>
-      <article class="card-t more"><div class="num" style="color:#ffb81f;">08</div><h3>+140 diseños más</h3><p>Castillos, espacio, dinosaurios y más: castillos medievales, pájaros voladores, casas de campo, transbordadores, packs de dinosaurios, dioramas y novedades de temporada.</p></article>
+      <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · animales para recortar y pegar"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/Animals-Cut-Glue.jpg" alt="Animales de papel para recortar y pegar en 3D" loading="lazy"></figure><div class="num">01</div><h3>Animales para recortar y pegar</h3><p>Leones, elefantes, zorros y pájaros de safari que se arman en 3D.</p></article>
+      <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · autos y vehículos"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/Cars-Cut-Glue.jpg" alt="Autos y vehículos de papel en 3D" loading="lazy"></figure><div class="num">02</div><h3>Autos y vehículos</h3><p>Para los que aman las ruedas, armados con papel y pegamento.</p></article>
+      <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · personajes para recortar y pegar"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/Characters-Cut-Glue.jpg" alt="Personajes de papel estilo bloques y píxeles" loading="lazy"></figure><div class="num">03</div><h3>Personajes para recortar y pegar</h3><p>Figuras estilo bloques y personajes de fantasía en píxeles.</p></article>
+      <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · robots y mechas"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/Robot-Cutouts.jpg" alt="Robots y mechas de papel recortables" loading="lazy"></figure><div class="num">04</div><h3>Robots y mechas</h3><p>Robots recortables para armar, personalizar y hacer pelear.</p></article>
+      <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · proyectos de ciencia y cohetes"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/Science-Backed-Projects.jpg" alt="Modelos de ciencia y cohetes de papel" loading="lazy"></figure><div class="num">05</div><h3>Proyectos de ciencia</h3><p>Modelos STEM y cohetes para aprender mientras arman.</p></article>
+      <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · páginas para colorear"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/Coloring-Pages.jpg" alt="Páginas para colorear incluidas en el pack" loading="lazy"></figure><div class="num">06</div><h3>Páginas para colorear</h3><p>Diseños listos para pintar con lo que tengas en casa.</p></article>
+      <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · tarjetas de emociones"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/Emotional-Flash-Cards.jpg" alt="Tarjetas de emociones para chicos" loading="lazy"></figure><div class="num">07</div><h3>Tarjetas de emociones</h3><p>Para conversar con ellos sobre cómo se sienten, jugando.</p></article>
+      <article class="card-t more"><figure class="ph r-4x3" style="margin-bottom:8px;"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/kids-crafting.jpg" alt="Más de 140 diseños de juguetes de papel para imprimir" loading="lazy"></figure><div class="num" style="color:#ffb81f;">08</div><h3>+140 diseños más</h3><p>Castillos, espacio, dinosaurios y más: castillos medievales, pájaros voladores, casas de campo, transbordadores, packs de dinosaurios, dioramas y novedades de temporada.</p></article>
     </div>
     <div class="cta-row"><a class="btn cta" href="/checkout">Quiero la colección completa<small>Pago único de {{price}} · Acceso inmediato</small></a></div>
   </div>
@@ -272,6 +273,7 @@ footer p+p{margin-top:6px;}
     <p class="lead">Si apagás el celular y escuchás «¡me aburro!», este pack es para vos.</p>
     <div class="ps">
       <div class="no">
+        <figure class="ph r-4x3" data-label="IMAGEN · chico aburrido con la tablet (4:3)" style="margin-bottom:12px;"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/screen-time-struggle.jpg" alt="Chico aburrido y cansado mirando la tablet" loading="lazy"></figure>
         <h3>Lo que te pasa hoy</h3>
         <ul>
           <li>Horas perdidas entre tablet y tele</li>
@@ -281,6 +283,7 @@ footer p+p{margin-top:6px;}
         </ul>
       </div>
       <div class="yes">
+        <figure class="ph r-4x3" data-label="IMAGEN · chico armando un león de papel (4:3)" style="margin-bottom:12px;"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/crafting-joy.jpg" alt="Chico armando feliz un león de papel en 3D" loading="lazy"></figure>
         <h3>Lo que cambia con el pack</h3>
         <ul>
           <li>Más de 150 actividades listas para imprimir</li>
@@ -317,15 +320,15 @@ footer p+p{margin-top:6px;}
     <h2>3 bonos exclusivos, gratis</h2>
     <p class="lead">Incluidos sin costo adicional en tu compra.</p>
     <article class="bn">
-      <figure class="ph r-4x3" data-label="IMAGEN BONO 1 · portada (4:3)"><img src="" alt="Bono 1: más de 500 libros y páginas para colorear" loading="lazy"></figure>
+      <figure class="ph r-4x3" data-label="IMAGEN BONO 1 · portada (4:3)"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/bonus-1-coloring.jpg" alt="Bono 1: más de 500 libros y páginas para colorear" loading="lazy"></figure>
       <div><span class="badge">BONO #1</span><h3>Más de 500 libros y páginas para colorear</h3><p>Animales de safari, naturaleza, castillos de fantasía, vehículos y patrones para garabatear.</p><span class="free">Incluido gratis con tu compra</span></div>
     </article>
     <article class="bn">
-      <figure class="ph r-4x3" data-label="IMAGEN BONO 2 · portada (4:3)"><img src="" alt="Bono 2: guía del taller creativo" loading="lazy"></figure>
+      <figure class="ph r-4x3" data-label="IMAGEN BONO 2 · portada (4:3)"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/bonus-2-workshop.jpg" alt="Bono 2: guía del taller creativo" loading="lazy"></figure>
       <div><span class="badge">BONO #2</span><h3>Guía del taller creativo</h3><p>«Ideas simples. Mucha creatividad. ¡Hacé, armá e imaginá!». Ideas para pintar y decorar, y técnicas para armar dioramas.</p><span class="free">Incluido gratis con tu compra</span></div>
     </article>
     <article class="bn">
-      <figure class="ph r-4x3" data-label="IMAGEN BONO 3 · portada (4:3)"><img src="" alt="Bono 3: pack de actividades de motricidad fina" loading="lazy"></figure>
+      <figure class="ph r-4x3" data-label="IMAGEN BONO 3 · portada (4:3)"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/bonus-3-motor-skills.jpg" alt="Bono 3: pack de actividades de motricidad fina" loading="lazy"></figure>
       <div><span class="badge">BONO #3</span><h3>Pack de actividades de motricidad fina</h3><p>Líneas para practicar el corte con tijera, recorridos de doblado y ejercicios de coordinación.</p><span class="free">Incluido gratis con tu compra</span></div>
     </article>
   </div>
@@ -374,7 +377,7 @@ footer p+p{margin-top:6px;}
         <div style="font-weight:800;font-size:13px;color:var(--coral-deep);">El precio especial termina en</div>
         <div class="timer"><div id="t-d">00<span>días</span></div><div id="t-h">00<span>horas</span></div><div id="t-m">00<span>min</span></div><div id="t-s">00<span>seg</span></div></div>
       </div>
-      <figure class="ph r-1x1" data-label="IMAGEN · oferta completa: pack + 3 bonos (1:1)" style="margin-bottom:18px;"><img src="" alt="Pack de más de 150 juguetes de papel y los 3 bonos" loading="lazy"></figure>
+      <figure class="ph r-1x1" data-label="IMAGEN · oferta completa: pack + 3 bonos (1:1)" style="margin-bottom:18px;"><img src="https://craft.epicbundles.in/wp-content/uploads/2026/08/hero-mockup.jpg" alt="Pack de más de 150 juguetes de papel y los 3 bonos" loading="lazy"></figure>
       <div class="head">
         <div class="was"><s>{{original_price}}</s></div>
         <div class="now">{{price}}</div>
