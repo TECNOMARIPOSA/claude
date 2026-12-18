@@ -27,13 +27,13 @@ footer()
 # bienvenida
 newpage('¡Bienvenida!','Qué vas a hacer y cómo recorrer este libro',outline='Bienvenida')
 y=H-4.0
-y=text(c,1.6,y,17.8,'Con este patrón vas a coser un <b>libro para jugar a todo</b>: una tapa con estante y cartel, <b>8 escenas</b> (caja de disfraces, sala de música, té de muñecas, tobogán, pileta, atelier de pintura, rincón acogedor y bicicleta) y <b>dos muñecos</b> con sus accesorios: corona, guitarra, paleta, osito y más.',size=12.5)-0.4
+y=text(c,1.6,y,17.8,'Con este patrón vas a coser un <b>libro para jugar a todo</b>: una tapa con estante y cartel, <b>8 escenas</b> (caja de disfraces, sala de música, té de muñecas, tobogán, pileta, atelier de pintura, rincón acogedor y bicicleta) y <b>dos muñecos</b> con sus accesorios: capa, corona, alas de hada, guitarra, paleta, osito y más.',size=12.5)-0.4
 y=text(c,1.6,y,17.8,'Cada pieza tiene su molde, cada escena su mapa y cada paso está explicado con palabras simples. Un ambiente por tarde es un buen ritmo.',size=12.5)-0.5
 c.drawImage(ImageReader(IMG+'11-juegos-tobogan-y-pileta.jpg'),P(11.3),P(11.0),P(8.4),P(8.4),preserveAspectRatio=True)
 c.drawImage(ImageReader(IMG+'12-juegos-pintura-y-rincon.jpg'),P(11.3),P(2.4),P(8.4),P(8.4),preserveAspectRatio=True)
 y0=y
 chip(1.6,y0-0.5,'LO QUE VAS A TENER AL FINAL',PINK,6.6); y=y0-1.2
-y=bullets(c,1.6,y,9.2,['Un libro de <b>20 × 22 cm</b> que se cierra con una cinta.','<b>8 escenas</b> para jugar con los muñecos.','13 accesorios: corona, guitarra, paleta, pincel, lámina, osito, almohadón, gorro, varita, moño, torta y mitones.','Una <b>muñeca nena</b> y un <b>muñeco nene</b> de 15 cm.'],size=11.5)-0.3
+y=bullets(c,1.6,y,9.2,['Un libro de <b>20 × 22 cm</b> que se cierra con una cinta.','<b>8 escenas</b> para jugar con los muñecos.','17 accesorios y prendas: capa reversible, corona, alas de hada, varita, guitarra, paleta, delantal, osito y más.','Una <b>muñeca nena</b> y un <b>muñeco nene</b> de 15 cm.'],size=11.5)-0.3
 chip(1.6,y-0.2,'CÓMO USAR ESTE LIBRO',BLUE,4.8); y-=1.0
 y=bullets(c,1.6,y,9.2,['<b>Materiales, impresión y técnicas</b> primero.','<b>Muñecos y accesorios:</b> se cosen primero.','<b>Tapa y escenas:</b> piezas, moldes, mapa y paso a paso.','<b>Armado final:</b> unir todo y cerrar el libro.'],size=11.5)-0.3
 box_note(1.6,y,9.2,'Tiempo estimado','Muñecos: 3 a 4 horas · Accesorios: 3 horas · Tapa: 2 horas · Cada escena: 2 a 3 horas · Armado final: 2 horas. A mano lleva el doble, pero queda igual de lindo.')
@@ -91,16 +91,23 @@ bullets(c,1.6,y-0.4,17.6,['Los dos paneles de la carpita se cosen enfrentados po
 doll_section('Una nena y un nene de 15 cm para jugar',img='10-juegos-te-y-musica.jpg')
 
 # accesorios
-newpage('Los accesorios','Todo lo que se usa para jugar: corona, guitarra, paleta, osito…',outline='Accesorios')
+newpage('Los accesorios','Prendas y objetos para jugar: capa, corona, alas, guitarra, paleta, osito…',outline='Accesorios')
 y=H-4.2
 y=materials_table(y,ACCES)-0.4
 y=box_note(1.6,y,17.8,'Cómo se usan','Los accesorios <b>no van cosidos a las páginas</b>: se guardan en el bolsillo de la caja de disfraces y se llevan a cualquier escena. Podés agregar un trocito de <b>abrojo</b> donde quieras que se queden (áspero en la página, suave en el accesorio).')
-numbered(c,1.6,y,17.8,[
+newpage('Cómo se cosen los accesorios','Un paso a paso corto para cada uno',outline='Accesorios · paso a paso')
+numbered(c,1.6,H-4.2,17.8,[
  '<b>Piezas con dos capas</b> (corona, guitarra, paleta, lámina, osito, almohadón, gorro, estrella, torta, mitones): enfrentá los derechos, cosé por la línea punteada dejando 2 cm abiertos, hacé cortecitos en las curvas, dalas vuelta y cerrá con puntada escondida. Rellená el osito, el almohadón y la corona (apenas).',
  '<b>Osito:</b> bordá la carita (dos nudos franceses y la nariz) antes de coser. Cosé la panza sobre el frente con puntadas chiquitas.',
  '<b>Varita:</b> pegá un palito de brochette entre las dos estrellas antes de coser el borde.',
  '<b>Lámina de pintura:</b> bordá sol, casita y tulipanes en el frente antes de coser.',
- '<b>Moño:</b> doblá la tira por el medio y atá un trocito de cinta para el nudo.'],size=10.5,gap=0.2)
+ '<b>Moño:</b> doblá la tira por el medio y atá un trocito de cinta para el nudo.',
+ '<b>Capa reversible (X14):</b> cosé las dos capas del derecho contra derecho por el borde curvo y los costados, dejando abierto el cuello. Cortá los picos, dala vuelta y planchá. Cerrá el cuello con una cinta de 25 cm a cada lado para atarla en el cuello del muñeco.',
+ '<b>Corona:</b> cosé una cinta de elástico de 8 cm entre las dos capas, a los costados, antes de coser el contorno. Dala vuelta, rellená apenas y cerrá.',
+ '<b>Alas de hada (X15):</b> cosé dos tiritas de elástico de 6 cm como ojalitos en el centro del dorso. Enfrentá las dos piezas, cosé el borde dejando 3 cm abiertos, cortá las curvas, dalas vuelta con una aguja de tejer y cerrá. El muñeco pasa los brazos por los ojalitos.',
+ '<b>Varita:</b> enrollá una tira de fieltro rosa de 1 × 6 cm y cosela con puntada chiquita; pegale la estrella en la punta.',
+ '<b>Guitarra:</b> pegá la boca negra y el puente antes de coser, cosé el mástil entre las capas y rellená apenas con vellón.',
+ '<b>Delantal y camisita (X16 y X18):</b> pegá un cuadradito de vichy de 2,5 cm como bolsillo en el frente con puntada pespunteada, cosé frente y forro derecho contra derecho, dalos vuelta y cerrá. El delantal se ata con dos cintas en el cuello y dos en la cintura.'],size=10.5,gap=0.2)
 pattern_pages('Accesorios',ACCES,outline='Moldes · Accesorios')
 
 # tapa y escenas

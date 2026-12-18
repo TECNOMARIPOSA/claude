@@ -29,6 +29,22 @@ def bear():
     return norm(unary_union(parts))
 def mitten():
     return norm(unary_union([rpoly(2.8,3.6,tl=1.4,tr=1.4,br=0.2,bl=0.2),translate(ell(1.2,1.8),-0.8,0.9)]))
+def cape(r0=2.2,r1=8.6,ang=120):
+    a0=math.radians(90-ang/2); a1=math.radians(90+ang/2); n=40
+    out=[(r1*math.cos(a0+(a1-a0)*i/n),r1*math.sin(a0+(a1-a0)*i/n)) for i in range(n+1)]
+    inn=[(r0*math.cos(a1-(a1-a0)*i/n),r0*math.sin(a1-(a1-a0)*i/n)) for i in range(n+1)]
+    return norm(Polygon(out+inn))
+def wings():
+    up=[rotate(translate(ell(3.2,6.0),0,0),a,origin=(0,0)) for a in (40,-40)]
+    up=[translate(g,dx,0) for g,dx in zip(up,(-1.6,1.6))]
+    lo=[rotate(ell(2.4,4.2),a,origin=(0,0)) for a in (-30,30)]
+    lo=[translate(g,dx,-2.6) for g,dx in zip(lo,(-1.2,1.2))]
+    return norm(unary_union(up+lo+[ell(2.0,3.2)]))
+def apron():
+    return norm(Polygon([(2.2,0),(3.6,0),(3.8,3.0),(6.0,3.0),(6.4,0.6),(6.4,-4.8),(0,-4.8),(0,0.6),(0.4,3.0),(2.2,3.0)])) if False else norm(unary_union([box(0.9,0,3.9,3.4),Polygon([(0,0),(4.8,0),(5.4,-5.0),(-0.6,-5.0)])]))
+def shirt():
+    body=box(0,0,5.0,6.0); arms=box(-2.4,3.0,7.4,5.4)
+    return norm(unary_union([body,arms]))
 def cake(): return Polygon([(0,0),(4.0,0),(4.0,2.4),(0,3.0)])
 def bow(): return norm(unary_union([tri_up(3.4,3.0).__class__([(0,0),(3.4,1.5),(0,3.0)]),Polygon([(6.4,0),(3.4,1.5),(6.4,3.0)]),box(2.9,1.0,3.9,2.0)]))
 def ring(d_out,d_in): return norm(Point(0,0).buffer(d_out/2,48).difference(Point(0,0).buffer(d_in/2,48)))
@@ -125,7 +141,7 @@ BICI=[
 ]
 ACCES=[
  pc('X1','Corona',2,'Fieltro amarillo','C',crown(),'Frente y dorso'),
- pc('X2','Guitarra',2,'Corderoy marrón','C',guitar(),'Frente y dorso'),
+ pc('X2','Guitarra (ukelele)',2,'Fieltro o corderoy marrón','C',guitar(),'Frente y dorso, se rellena apenas'),
  pc('X3','Paleta de pintura',2,'Fieltro verde azulado','C',paleta(),'Frente y dorso'),
  pc('X4','Pincel',1,'Fieltro marrón','A',box(0,0,0.7,6.5)),
  pc('X5','Lámina de pintura',2,'Lienzo crudo','C',rpoly(7.0,5.0,tl=0.3),'Bordá sol, casita y tulipanes'),
@@ -137,6 +153,10 @@ ACCES=[
  pc('X11','Moño',1,'Cinta o tela rosa','A',bow()),
  pc('X12','Porción de torta',2,'Fieltro marrón y blanco','C',cake(),'Frente y dorso'),
  pc('X13','Mitón',4,'Algodón estampado','C',mitten(),'Dos pares'),
+ pc('X14','Capa reversible',2,'Lino violeta + algodón de lunares','C',cape(),'Una de cada tela, con cintas al cuello'),
+ pc('X15','Alas de hada',2,'Algodón rosa estampado','C',wings(),'Frente y dorso, con 2 ojalitos de elástico'),
+ pc('X16','Delantal de pintor',2,'Lienzo crudo','C',apron(),'Frente y forro. Bolsillo: cuadrado de vichy de 2,5 × 2,5 cm'),
+ pc('X18','Camisita floreada',2,'Algodón floreado','C',shirt(),'Frente y forro'),
 ]
 
 # ---------- posiciones ----------

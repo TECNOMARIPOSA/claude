@@ -1,5 +1,9 @@
 ## 2026-12-18
-**Procesado:** nada de RAW/. 5 videos de referencia del libro de juegos (sin audio, "playbook" 1, 2 y 3, 4, 5, 7), solo como guía de técnica. Falta el playbook 6.
+**Procesado:** nada de RAW/. Videos de referencia del libro de juegos: playbook 6.1–6.3 y 8.1–8.3 (sin audio), solo como guía de técnica.
+**Cambios:** `juegos-en-tela-patron.pdf` ampliado a 62 págs.: se suman capa reversible, alas de hada, delantal de pintor y camisita floreada; corona, varita y guitarra ajustadas a lo visto. Ya no falta ningún video del libro de Juegos.
+
+## 2026-12-18
+**Procesado:** nada de RAW/. 5 videos de referencia del libro de juegos (sin audio, "playbook" 1, 2 y 3, 4, 5, 7), solo como guía de técnica. 
 **Cambios:** `OUTPUTS/mvp-cuentos-de-tela/juegos-en-tela-patron.pdf` (60 págs.: tapa, caja de disfraces, sala de música, té de muñecas, tobogán, pileta, atelier, rincón acogedor, bicicleta, 13 accesorios, muñecos, armado, licencia). Generador: `data_ju.py` + `build_juegos.py`.
 
 ## 2026-12-17
