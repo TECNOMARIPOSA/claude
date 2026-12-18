@@ -88,6 +88,8 @@ El dominio es coherente y se puede resumir en una frase: **vender productos digi
 - [Patrón Libro de Navidad de Tela (PDF final, 59 págs.)](../OUTPUTS/mvp-cuentos-de-tela/navidad-en-tela-patron.pdf) — tapa, 8 páginas (carta, árbol, chimenea, salita, regalos, reno, trineo, nieve), accesorios, muñecos; pendiente de prueba de costura.
 - [Bono 2 · Mi primer proyecto de costura](../OUTPUTS/mvp-cuentos-de-tela/bonos/bono-2-mi-primer-proyecto-de-costura.pdf) — estrellita de fieltro y las 4 puntadas.
 - [Bono 3 · Versión a mano, sin máquina](../OUTPUTS/mvp-cuentos-de-tela/bonos/bono-3-version-a-mano-sin-maquina.pdf) — equivalencias máquina/mano y armado a mano.
+- [Bono 1 · Libro extra de playa](../OUTPUTS/mvp-cuentos-de-tela/bonos/bono-1-libro-extra-de-playa.pdf) — ambientes de playa y cuento imprimible.
+- [Bono 4 · Muñecas personalizadas](../OUTPUTS/mvp-cuentos-de-tela/bonos/bono-4-munecas-personalizadas.pdf) — pelo, piel, ropa y detalles.
 - [Bono 5 · Etiquetas y tarjetas](../OUTPUTS/mvp-cuentos-de-tela/bonos/bono-5-etiquetas-y-tarjetas.pdf) — hojas para imprimir, cartel y precio.
 - [Bono 6 · Guía de materiales e impresión](../OUTPUTS/mvp-cuentos-de-tela/bonos/bono-6-guia-de-materiales-e-impresion.pdf) — retazos, compras e imprenta.
 - [MVP del producto: PDF de patrón Casita de Muñecas (A4)](../OUTPUTS/archivo/mvp-casita-v1/casita-de-munecas-de-tela-MVP-A4.pdf) — ARCHIVADO (reemplazado por el MVP nuevo): muñeca + libro de la casita (tapa + 6 ambientes, 25 págs.), moldes a escala real y paso a paso; falta probar cosiendo.

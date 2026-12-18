@@ -1,4 +1,8 @@
 ## 2026-12-18
+**Procesado:** nada de RAW/. Sin videos de referencia (diseño propio, por pedido del usuario).
+**Cambios:** bono 1 libro extra de playa (`bonos/bono-1-libro-extra-de-playa.pdf`, 42 págs.: 5 ambientes, accesorios, armado y cuento imprimible «Un día en la playa») y bono 4 muñecas personalizadas (`bonos/bono-4-munecas-personalizadas.pdf`, 16 págs.: tonos de piel, 6 peinados, 10 prendas con molde, looks). Generadores: `data_pl.py`/`build_bono1.py` y `data_pe.py`/`build_bono4.py`. Pendiente: prueba de costura por el usuario.
+
+## 2026-12-18
 **Procesado:** nada de RAW/.
 **Cambios:** bono 3 ajustado: se quitó la nota de «no probado» y se sumó la opción de coser pieza sobre pieza con los derechos hacia afuera y bordes a la vista (página nueva y filas en la tabla de equivalencias). PDF de 10 págs.
 
