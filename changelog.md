@@ -1,4 +1,8 @@
 ## 2026-12-18
+**Procesado:** nada de RAW/. Landing de referencia craft.epicbundles.in (lectura web).
+**Cambios:** `OUTPUTS/2026-12-18-landing-juguetes-de-papel-modelo-craft-epicbundles.txt` (HTML) y `OUTPUTS/2026-12-18-brief-landing-juguetes-de-papel.md`; enlazados en `WIKI/index.md`. Pendientes: precios, imágenes, reseñas reales, marca y soporte.
+
+## 2026-12-18
 **Procesado:** nada de RAW/. Sin videos de referencia (diseño propio, por pedido del usuario).
 **Cambios:** bono 1 libro extra de playa (`bonos/bono-1-libro-extra-de-playa.pdf`, 42 págs.: 5 ambientes, accesorios, armado y cuento imprimible «Un día en la playa») y bono 4 muñecas personalizadas (`bonos/bono-4-munecas-personalizadas.pdf`, 16 págs.: tonos de piel, 6 peinados, 10 prendas con molde, looks). Generadores: `data_pl.py`/`build_bono1.py` y `data_pe.py`/`build_bono4.py`. Pendiente: prueba de costura por el usuario.
 
