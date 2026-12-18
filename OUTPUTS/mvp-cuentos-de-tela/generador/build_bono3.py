@@ -14,6 +14,7 @@ chip(1.6,y-0.2,'LO QUE SE PEGA Y LO QUE SE COSE',PINK,7.6); y-=1.0
 y=bullets(c,1.6,y,17.6,[
  '<b>Se pega (sin coser):</b> todos los apliques de las escenas, con entretela fusible doble faz y plancha.',
  '<b>Se cose a mano:</b> el borde de cada hoja, la tapa con el forro, la unión del lomo, y las piezas rellenas (muñecos y accesorios).',
+ '<b>Sin dobladillos ni dar vuelta:</b> también podés coser pieza sobre pieza, con los derechos hacia afuera y los bordes a la vista (hay una página para eso).',
  '<b>Pespuntes decorativos</b> (a 2 mm del borde de cada aplique): opcionales a mano. Para que no se despeguen, usá cola para tela además de la plancha.'],size=11.5)-0.4
 chip(1.6,y-0.2,'CUÁNTO TARDA',BLUE,3.6); y-=1.0
 y=text(c,1.6,y,17.6,'A mano lleva más o menos <b>el doble</b> de tiempo que a máquina. Una escena pasa de 2 horas a unas 4. Si cosés una por semana, en un mes tenés un libro.',size=11.5)-0.4
@@ -40,6 +41,20 @@ y=tech(y,'2 · Punto atrás (el reemplazo de la máquina)',['Salí con la aguja 
 y=tech(y,'3 · Punto ojal (para fieltro)',['Con la aguja salí por el borde, pasá el hilo por debajo de la aguja y tirá.','Cada puntada queda perpendicular al borde.','Sirve para el borde de apliques de fieltro y para cerrar sin vuelta.'],d_blanket)
 y=tech(y,'4 · Puntada escondida (para cerrar)',['Doblá hacia adentro los dos bordes abiertos.','Pasá la aguja por el doblez de un lado y salí por el doblez del lado opuesto.','Tirá suave: la costura desaparece.'],d_ladder)
 
+newpage('Coser sin dar vuelta: bordes a la vista',None,outline='Bordes a la vista')
+y=H-3.4
+y=text(c,1.6,y,17.8,'Hay otra forma de coser que no usa dobladillos ni «revés»: ponés <b>una pieza sobre la otra con los derechos hacia afuera</b> y cosés el borde. Los bordes quedan a la vista, como un detalle decorativo. No hay que dejar abertura, ni dar vuelta, ni hacer cortecitos. Es más rápido, ideal para empezar.',size=11.5)-0.3
+def d_exposed(x,y):
+    frame(x,y); c.setFillColor(HexColor('#cfe0f4')); c.setStrokeColor(BLUE); c.setLineWidth(1.0)
+    c.roundRect(P(x+.5),P(y-2.7),P(4.4),P(2.2),P(.3),stroke=1,fill=1)
+    c.setStrokeColor(INK); c.setLineWidth(1.0); c.setDash(2.2,1.6); c.roundRect(P(x+.8),P(y-2.4),P(3.8),P(1.6),P(.2),stroke=1,fill=0); c.setDash()
+y=tech(y,'Cómo se hace',['Cortá las dos piezas. Para que el borde quede prolijo, <b>cortá por la línea punteada</b> (la línea de costura, sin margen).','Poné una pieza sobre la otra, <b>con los derechos hacia afuera</b>, y sujetalas con alfileres o broches.','Cosé a <b>4 a 5 mm del borde</b>, dando la vuelta completa. A mano usá <b>punto ojal</b> o punto atrás; a máquina, puntada recta o zigzag angosto.','Si la pieza se rellena (corona, galletita, estrella), dejá <b>3 cm sin coser</b>, rellená con un palito y terminá de coser. No hace falta cerrar a escondidas.'],d_exposed,h=4.2)
+chip(1.6,y-0.2,'DÓNDE QUEDA MEJOR',PINK,5.4); y-=1.0
+y=bullets(c,1.6,y,17.6,['<b>Fieltro:</b> no se deshilacha, así que el borde queda perfecto.','<b>Accesorios:</b> corona, medias, galletita, estrellas, gorro, regalitos y libritos.','<b>Bolsillos, carteles y apliques decorativos</b> que querés que se vean cosidos.','<b>Hojas y tapa del libro:</b> poné tapa y forro de revés con revés y bordeá todo el contorno con punto ojal. Los bordes de la tela quedan visibles, por eso conviene usar tela con entretela termoadhesiva (se deshilacha menos).'],size=11)-0.3
+chip(1.6,y-0.2,'CON TELA DE ALGODÓN',BLUE,5.0); y-=1.0
+y=bullets(c,1.6,y,17.6,['Se deshilacha un poco en el borde. Pasá antes una línea de <b>cola para tela</b> en el borde y dejala secar, o terminá el contorno con <b>punto ojal</b> o zigzag.','Si querés que se deshilache a propósito (aspecto «rústico»), lavá la pieza una vez y recortá los hilos que sobren.'],size=11)-0.3
+box_note(1.6,y,17.8,'Lo bueno y lo que cambia','<b>Ventajas:</b> mucho más rápido, sin vuelta ni relleno complicado, y el borde decorativo queda lindo. <b>Cambia:</b> las piezas se cortan sin margen de costura, y la costura queda a la vista (usá hilo de un color que combine).',col=SOFTPINK,edge=PINK)
+
 newpage('De la máquina a la mano',None,outline='Equivalencias')
 y=H-3.6
 y=text(c,1.6,y,17.8,'Cada vez que un paso dice «cosé a máquina», usá la columna de la derecha:',size=12)-0.3
@@ -49,7 +64,8 @@ rows=[('En el libro dice…','Hacelo a mano así'),
  ('Bolsillo: cosé costados y base','Punto atrás con hilo doble. Dejá arriba libre.'),
  ('Cosé las dos páginas derecho con derecho (hojas)','Punto atrás a 0,5 cm del borde, con hilo doble, puntadas de 3 mm. Dejá 6 cm abierto.'),
  ('Unión de las hojas sobre el lomo','Punto atrás con hilo doble o hilo de bordar de 6 hebras. Es la costura más difícil: hacela con dedal.'),
- ('Tapa y forro: cosé todo el contorno','Punto atrás por el contorno. Cerrá la abertura con puntada escondida.')]
+ ('Tapa y forro: cosé todo el contorno','Punto atrás por el contorno. Cerrá la abertura con puntada escondida. O coselos revés con revés, bordes a la vista, con punto ojal.'),
+ ('Cualquier pieza con «dar vuelta»','Opción sin vuelta: pieza sobre pieza, derechos hacia afuera, punto ojal a 4 mm del borde (ver página anterior).')]
 yy=y
 for i,(a,b) in enumerate(rows):
     h=1.35 if i else 0.7
@@ -84,7 +100,7 @@ y=bullets(c,1.6,y,17.6,[
  '<b>Semana 4:</b> armado final. Dos tardes alcanzan.'],size=11.5)-0.4
 chip(1.6,y-0.2,'SI QUERÉS PEGAR TODO Y COSER MENOS',BLUE,8.0); y-=1.0
 y=bullets(c,1.6,y,17.6,[
- 'Podés pegar los bordes de las hojas con <b>cola para tela</b> y dejarlos prensar bajo un libro pesado 24 horas. Queda menos durable que cosido y no lo probamos con uso intenso; usalo para libros de decoración.',
+ 'Podés pegar los bordes de las hojas con <b>cola para tela</b> y dejarlos prensar bajo un libro pesado 24 horas. Es una opción práctica para libros de decoración o de uso suave.',
  'Los accesorios chicos (medias, galletita, estrellas) se pueden pegar con cola entre dos capas de fieltro. Revisá que no queden rebabas.'],size=11)-0.4
 chip(1.6,y-0.2,'PROBLEMAS Y SOLUCIONES',PINK,5.6); y-=1.0
 y=bullets(c,1.6,y,17.6,[

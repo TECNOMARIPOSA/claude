@@ -1,5 +1,9 @@
 ## 2026-12-18
 **Procesado:** nada de RAW/.
+**Cambios:** bono 3 ajustado: se quitó la nota de «no probado» y se sumó la opción de coser pieza sobre pieza con los derechos hacia afuera y bordes a la vista (página nueva y filas en la tabla de equivalencias). PDF de 10 págs.
+
+## 2026-12-18
+**Procesado:** nada de RAW/.
 **Cambios:** 4 bonos en `OUTPUTS/mvp-cuentos-de-tela/bonos/`: bono 2 primer proyecto (9 págs.), bono 3 versión a mano (8 págs.), bono 5 etiquetas y tarjetas (9 págs.), bono 6 guía de materiales e impresión (9 págs.). Generador: `bonos_lib.py` + `build_bono2/3/5/6.py`. Pendientes: bono 1 (libro de playa) y bono 4 (muñecas personalizadas), a la espera de videos.
 
 ## 2026-12-18
