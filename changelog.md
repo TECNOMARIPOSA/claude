@@ -1,4 +1,8 @@
 ## 2026-12-18
+**Procesado:** nada de RAW/. 6 videos de referencia del libro de Navidad (navidad 1 a 5 y último, sin audio), solo como guía de técnica.
+**Cambios:** `OUTPUTS/mvp-cuentos-de-tela/navidad-en-tela-patron.pdf` (59 págs.: tapa con casita nevada, carta a Papá Noel, árbol, chimenea, salita, regalos, reno, trineo, noche de nieve, 10 accesorios, muñecos, armado con bolsa, licencia). Generador: `data_na.py` + `build_navidad.py`. Pendiente: prueba de costura por el usuario.
+
+## 2026-12-18
 **Procesado:** nada de RAW/. Videos de referencia del libro de juegos: playbook 6.1–6.3 y 8.1–8.3 (sin audio), solo como guía de técnica.
 **Cambios:** `juegos-en-tela-patron.pdf` ampliado a 62 págs.: se suman capa reversible, alas de hada, delantal de pintor y camisita floreada; corona, varita y guitarra ajustadas a lo visto. Ya no falta ningún video del libro de Juegos.
 
