@@ -228,9 +228,6 @@ footer p+p{margin-top:6px;}
         </div>
       </div>
     </div>
-    <div class="steps-strip">
-      <div><span>🧸</span>¡Jugá en 3D!</div>
-    </div>
   </div>
 </header>
 
