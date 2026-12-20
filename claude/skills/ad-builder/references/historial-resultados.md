@@ -217,6 +217,7 @@ Conclusión provisoria: el anuncio sí trae tráfico que llega al pago (6 inicio
 | 20/12 | SIM-N3_IMG_H04_v1 | Simplicidad | N3 | IMG 4:5 | Igual que H03 con panda y colores de texto de la referencia | — | — | — | — | — | — | ⏳ sin correr |
 | 20/12 | SIM-N3_IMG_H05_v1 | Simplicidad | N3 | IMG 4:5 | Igual que H04 con gato gris | — | — | — | — | — | — | ⏳ sin correr |
 | 20/12 | PSL-N3_IMG_H06_v1 | Problema–solución | N3 | IMG 4:5 | «Juego STEM sin pantallas que desarrolla el enfoque» — mamá e hija armando | — | — | — | — | — | — | ⏳ sin correr |
+| 20/12 | PSL-N3_IMG_H06_v2 | Problema–solución | N3 | IMG 4:5 | Igual que v1 cambiando «STEM» por «Ciencia y construcción» | — | — | — | — | — | — | ⏳ sin correr |
 
 **Aprendido:**
 - 20/12: ambos desciende de un anuncio ganador de otra marca en inglés («They Built It Themselves!»), recreado desde cero (no editado) en español, con otra paleta, otros niños y otras figuras. Pendiente: no hay datos propios todavía; la fila queda ⏳. Defecto conocido: el botón «¡Lo quiero ahora!» cae en el ~84–90 % de altura, dentro de la zona insegura inferior de Meta (22 %). Si la plataforma lo tapa con su propio botón, subir el cartel.
