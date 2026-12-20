@@ -1,5 +1,9 @@
 ## 2026-12-20
 **Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/personajes/`: 6 moldes de personajes de la imagen del usuario (Rey, Pirata, Hada, Niño, Niña, Caballero), 3 págs. cada uno (cabeza 5 cm, cuerpo 3,6 × 2,8 × 4,4, brazos, piernas y accesorios: corona, sombrero con calavera, corona de flores y alas, mochila, colitas, casco/escudo/espada/penacho) con dibujo «Así queda terminado». Construcción propia; no probados en papel.
+
+## 2026-12-20
+**Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/Cajas_de_regalo_molde.pdf` (2 págs.): caja roja con cinta verde y caja verde con lunares blancos y cinta roja, cada una de 4,5 cm con lazo aparte y dibujo «Así queda terminado».
 
 ## 2026-12-20
