@@ -1,5 +1,9 @@
 ## 2026-12-20
 **Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/Papa_Noel_molde_v3_forma_imagen.pdf` (4 págs.): Papá Noel con la forma del de la imagen de la colección (cabeza cúbica con barba aparte, cuerpo más ancho que hondo, brazos con guante negro, dos piernas con botas que salen hacia adelante, gorro con pompón aparte). Muestra; faltan árbol, reno, muñeco y poste.
+
+## 2026-12-20
+**Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/Papa_Noel_molde_v2_imagen.pdf`: Papá Noel con la cara y la forma de la imagen de la colección (gorro con ala, barba grande, bigote, nariz redonda, cinturón con hebilla, botas). Muestra; faltan árbol, reno, muñeco de nieve y poste a la espera del visto bueno.
 
 ## 2026-12-20
