@@ -1,4 +1,8 @@
 ## 2026-12-20
+**Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/2026-12-20-landing-juguetes-de-papel-v4-resenas-de-prueba.txt`: 6 reseñas de prueba (inventadas, nombres argentinos) para completar la página, con `data-demo` y etiqueta «DE PRUEBA»; el script las elimina con EDIT=false. Precio pasa a 11.990 (configurar en Impultienda). Pendiente: reemplazar por reseñas reales antes de publicar.
+
+## 2026-12-20
 **Procesado:** nada de RAW/. Revisados los PDF de los bonos 2 y 3 (subidos por el usuario, en inglés).
 **Cambios:** `OUTPUTS/2026-12-20-landing-juguetes-de-papel-v3-imagenes-propias.txt` con todas las imágenes nuevas insertadas (generadas con Higgsfield; carpetas `juguetes-de-papel/tarjetas/`, `desafio/`, `bonos/`, más hero, promo y creaciones). Tarjeta 05 pasa a «Robots»; texto de Navidad ahora dentro de la imagen; bono 1 pasa a «páginas» (sin «libros»); bono 2 y 3 reescritos según los PDF. Pendientes: traducir los PDF de los bonos y confirmar licencia de reventa (autoras ajenas); tarjeta 10 con criatura amarilla parecida a un personaje registrado (aceptada por el usuario); subir imágenes a Impultienda y reemplazar rutas; reseñas reales, marca y soporte; precio original.
 
