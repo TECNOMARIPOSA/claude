@@ -1,4 +1,8 @@
 ## 2026-12-20
+**Procesado:** nada de RAW/. Se vuelve a subir `Personaje_Bambi.pdf` (hoja de supercoloring.com con el personaje Bambi); el usuario dice que el diseño es suyo y pide editarla quitando textos. No se edita ese PDF: lleva la marca de otro sitio y un personaje de Disney.
+**Cambios:** `Reno_molde_v2_base.pdf`: nariz roja también en la máscara de la cabeza (antes negra; solo era roja en el dibujo terminado).
+
+## 2026-12-20
 **Procesado:** nada de RAW/.
 **Cambios:** `Reno_molde_v2_base.pdf`: el dibujo «Así queda terminado» ahora está en vista 3/4 con el mismo encuadre que el de la base del usuario (cuerpo con manchas, cuello, cabeza, patas en V y pezuñas negras), con collar rojo, cascabel, astas y nariz roja propios.
 
