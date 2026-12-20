@@ -1,26 +1,63 @@
-# Textos de anuncio — 20/12/2026
+# Textos de anuncio — juguetes de papel (20/12/2026)
 
-Basados en el texto que dio el usuario. Cambios: «150 diseños» → «más de 2000» (cifra del producto) y se quitó «alta resolución» (no está confirmado en el producto; la landing dice «listos para imprimir, A4 y Carta»).
+Reglas usadas: sin precio, sin promesas de salud ni de desarrollo médico, «+2000» (cifra del producto), entrega por correo e impresión A4/Carta (lo que dice la landing). Rioplatense, voseo.
 
-## `2012 AUT-N3_TUT_H09_v1` — «Que construya su propio mundo»
-(mismo ángulo que el texto del usuario: autonomía / satisfacción de construir)
+---
 
-1. Imprimí la plantilla.
-2. Coloreá y cortá.
-3. Doblá y construí.
+## `2012 AUT-N3_TUT_H09_v1` — «¡Que construya su propio mundo!»
 
-Dale a tu hijo la satisfacción de construir su propio mundo desde cero.
+**Texto principal (opción A — pasos)**
+¿Y si esta tarde tu hijo construye su propio mundo? 🌎✂️
 
-Con más de 2000 diseños listos para imprimir, tu impresora pasa a ser un taller creativo.
+1️⃣ Imprimís la plantilla.
+2️⃣ Coloreás y cortás.
+3️⃣ Doblás y construís.
 
-## `2012 REG-N3_IMG_H10_v1` — «El regalo de Navidad que no cuesta una fortuna»
-(ángulo: regalo económico para esta Navidad; vigente hasta el 25/12 por la promo de la colección de Navidad)
+Dinosaurios, robots, castillos, cohetes y mucho más, hechos de papel y en 3D. Más de 2000 diseños para que arme, juegue y vuelva a empezar.
 
-Este año, regalale algo que arme él solo.
-1. Imprimí la plantilla.
-2. Coloreá y cortá.
-3. Doblá y construí.
+Tu impresora pasa a ser un taller creativo. Sin pantallas, sin pilas y las veces que quieras. 👇
 
-Más de 2000 juguetes de papel en un solo regalo, que llega al instante a tu correo. Sin pilas, sin pantallas y las veces que quieras imprimir.
+**Texto principal (opción B — emoción)**
+Hay algo que ninguna pantalla le da: la cara de orgullo de armar algo con sus propias manos. 😊
 
-Hasta el 25 de diciembre, la colección de Navidad de regalo.
+Con más de 2000 juguetes de papel para imprimir, tu hijo elige, colorea, corta, dobla… y construye su propio mundo desde cero.
+
+Llega al instante a tu correo y lo imprimís en casa, en A4 o Carta. 👇
+
+**Titular:** Que construya su propio mundo
+**Descripción:** +2000 juguetes de papel para imprimir y armar
+**Botón:** Comprar ahora (o «Más información»)
+
+---
+
+## `2012 REG-N3_IMG_H10_v1` — «El regalo de Navidad que no cuesta una fortuna» (hasta el 25/12)
+
+**Texto principal (opción A — regalo)**
+🎄 El regalo de Navidad que arman ellos solos… y no cuesta una fortuna.
+
+Con un solo regalo, tu hijo tiene más de 2000 juguetes de papel en 3D para imprimir, colorear, cortar y armar: animales, robots, autos, castillos, Papá Noel y mucho más.
+
+✅ Llega al instante a tu correo
+✅ Lo imprimís las veces que quieras
+✅ Sin pantallas ni pilas
+🎁 Hasta el 25 de diciembre, la colección de Navidad de regalo.
+
+Tocá el botón y que la Navidad se arme en casa. 👇
+
+**Texto principal (opción B — corta)**
+¿Buscás un regalo lindo, que dure y no te desarme el presupuesto? 🎁
+
+Más de 2000 juguetes de papel para armar en familia, sin pantallas. Los recibís por correo en minutos y los imprimís cuando quieras.
+
+Colección de Navidad de regalo, solo hasta el 25/12. 👇
+
+**Titular:** El regalo que arman ellos solos
+**Descripción:** +2000 juguetes de papel · Colección de Navidad de regalo hasta el 25/12
+**Botón:** Comprar ahora
+
+---
+
+Notas
+- «150 diseños» del texto original → «más de 2000». «Alta resolución» no se usa: no está confirmado en el producto.
+- El anuncio de Navidad se apaga después del 25/12 (la promo de la landing se oculta sola).
+- Si Meta rechaza algo, suavizar «sin pantallas» a «lejos de las pantallas».
