@@ -1,5 +1,9 @@
 ## 2026-12-20
 **Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/personajes/pirata-plantilla-higgsfield.png`: hoja con la plantilla plana del pirata generada con Higgsfield (gpt_image_2, calidad baja, 3:4, 880 × 1168 px, 0,5 créditos). Es un dibujo sin medidas reales; el molde medido sigue siendo `Pirata_molde.pdf`.
+
+## 2026-12-20
+**Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/personajes/pirata-imagen-higgsfield.png`: imagen del pirata armado y su plantilla, generada con Higgsfield (nano_banana, 1 crédito, 1:1).
 
 ## 2026-12-20
