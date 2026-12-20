@@ -73,3 +73,23 @@ Cambiá el rato de tablet por algo que arma con sus propias manos: elige, colore
 Notas- «150 diseños» del texto original → «más de 2000». «Alta resolución» no se usa: no está confirmado en el producto.
 - El anuncio de Navidad se apaga después del 25/12 (la promo de la landing se oculta sola).
 - Si Meta rechaza algo, suavizar «sin pantallas» a «lejos de las pantallas».
+
+## `PSL-N3_VID_H14` — guion de voz en off (video de 8 s)
+
+Ritmo: ~2,5 palabras por segundo, voz cálida de mamá o papá, rioplatense. Sin promesas de salud.
+
+**Opción A — pregunta + solución (recomendada)**
+- 0,0–3,0 s (título en pantalla): «¿Mucha pantalla? Dale algo para armar.»
+- 3,2–5,5 s (se pliega el cuerpo y llega la cabeza): «Imprimís, cortás, doblás… y lo arma él solo.»
+- 5,6–8,0 s (tigre listo + botón): «Más de dos mil juguetes de papel. ¡Tocá y empezá hoy!»
+
+**Opción B — emoción**
+- «¿Mucho tiempo frente a la pantalla? Cambialo por algo que arma con sus manos. Dos mil juguetes de papel para imprimir. ¡Lo quiero ahora!»
+
+**Opción C — corta, con ritmo**
+- «Pantalla… ¿o tijera y papel? Imprimí, cortá, doblá y jugá. Más de dos mil juguetes, tocá el botón.»
+
+Notas
+- «Más de dos mil» = «+2000» del producto. Sin precio ni plazos.
+- Si Meta rechaza algo, quitar «¿Mucha pantalla?» del audio y dejarlo solo en texto.
+- Música suave de fondo, a bajo volumen; la voz debe quedar clara en celular sin sonido alto.
