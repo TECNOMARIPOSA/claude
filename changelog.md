@@ -1,5 +1,9 @@
 ## 2026-12-20
 **Procesado:** nada de RAW/.
+**Cambios:** molde del árbol de Navidad con dibujo isométrico «Así queda terminado» en la página 2 (`OUTPUTS/juguetes-de-papel/moldes-navidad/Arbol_de_Navidad_molde.pdf`).
+
+## 2026-12-20
+**Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/Arbol_de_Navidad_molde.pdf` (2 págs.): árbol de 3 pisos de caja (6, 4,6 y 3,2 cm) con festón, guirnalda, bolitas y bastones, tronco de 1,6 cm y estrella doble. Pendiente: reno, muñeco de nieve y poste.
 
 ## 2026-12-20
