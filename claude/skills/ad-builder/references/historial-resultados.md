@@ -213,6 +213,7 @@ Conclusión provisoria: el anuncio sí trae tráfico que llega al pago (6 inicio
 | 20/12 | AUT-N3_IMG_H02_v1 | Autonomía | N3 | IMG 4:5 | Igual, versión niña | — | — | — | — | — | — | ⏳ sin correr |
 | 20/12 | AUT-N3_IMG_H01_v3 | Autonomía | N3 | IMG 4:5 | Edición de la referencia (mismo encuadre y figura), niño moreno claro | — | — | — | — | — | — | ⏳ sin correr |
 | 20/12 | AUT-N3_IMG_H02_v2 | Autonomía | N3 | IMG 4:5 | Edición de la referencia, niña, textos más llamativos | — | — | — | — | — | — | ⏳ sin correr |
+| 20/12 | SIM-N3_IMG_H03_v1 | Simplicidad | N3 | IMG 4:5 | «¡De una hoja plana a la magia 3D!» — hoja desplegada → elefante armado | — | — | — | — | — | — | ⏳ sin correr |
 
 **Aprendido:**
 - 20/12: ambos desciende de un anuncio ganador de otra marca en inglés («They Built It Themselves!»), recreado desde cero (no editado) en español, con otra paleta, otros niños y otras figuras. Pendiente: no hay datos propios todavía; la fila queda ⏳. Defecto conocido: el botón «¡Lo quiero ahora!» cae en el ~84–90 % de altura, dentro de la zona insegura inferior de Meta (22 %). Si la plataforma lo tapa con su propio botón, subir el cartel.
