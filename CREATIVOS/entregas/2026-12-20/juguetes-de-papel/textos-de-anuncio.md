@@ -57,7 +57,19 @@ Colección de Navidad de regalo, solo hasta el 25/12. 👇
 
 ---
 
-Notas
-- «150 diseños» del texto original → «más de 2000». «Alta resolución» no se usa: no está confirmado en el producto.
+## `PSL-N3_IMG_H11_v1` — «¿Mucha pantalla? Dale algo para armar» (zorro)
+
+**Texto principal**
+¿Tu hijo pasa horas frente a la pantalla? 📱
+Cambiá el rato de tablet por algo que arma con sus propias manos: elige, colorea, corta, dobla… y juega con lo que hizo.
++2000 juguetes de papel en 3D para imprimir en casa, las veces que quieras. Llegan al instante a tu correo. 👇
+
+**Titular:** Menos pantalla, más manos creativas
+**Descripción:** +2000 juguetes de papel para imprimir y armar
+**Botón:** Comprar ahora
+
+---
+
+Notas- «150 diseños» del texto original → «más de 2000». «Alta resolución» no se usa: no está confirmado en el producto.
 - El anuncio de Navidad se apaga después del 25/12 (la promo de la landing se oculta sola).
 - Si Meta rechaza algo, suavizar «sin pantallas» a «lejos de las pantallas».
