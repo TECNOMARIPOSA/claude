@@ -1,4 +1,8 @@
 ## 2026-12-20
+**Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/Papa_Noel_molde_v2_imagen.pdf`: Papá Noel con la cara y la forma de la imagen de la colección (gorro con ala, barba grande, bigote, nariz redonda, cinturón con hebilla, botas). Muestra; faltan árbol, reno, muñeco de nieve y poste a la espera del visto bueno.
+
+## 2026-12-20
 **Procesado:** nada de RAW/. `MOLDE_EJEMPLO.pdf` (plantilla tipo cubeecraft de otro autor, con aviso de derechos) usada solo como guía de proporciones: cabeza 5 cm, cuerpo 3,5 × 3,5 × 5 cm, brazos 1,3 cm.
 **Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/Papa_Noel_molde.pdf` (muestra, 3 páginas, dibujo propio, vectorial). Pendiente de visto bueno del usuario: árbol, reno, muñeco de nieve y poste del Polo Norte.
 
