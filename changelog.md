@@ -1,3 +1,7 @@
+## 2026-12-19
+**Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/2026-12-19-landing-juguetes-de-papel-v2-rediseno.txt` (rediseño de la landing con los 9 cambios pedidos; 2000+ juguetes, $11.900, débito/crédito/Mercado Pago) e imagen promo de Navidad `OUTPUTS/juguetes-de-papel/promo-navidad.jpg` (original PNG incluido). Pendientes: reemplazar imágenes de la página modelo (el hero dice «150+»), reseñas reales, marca y soporte, precio original en Impultienda.
+
 ## 2026-12-18
 **Procesado:** nada de RAW/. Landing de referencia craft.epicbundles.in (lectura web).
 **Cambios:** `OUTPUTS/2026-12-18-landing-juguetes-de-papel-modelo-craft-epicbundles.txt` (HTML) y `OUTPUTS/2026-12-18-brief-landing-juguetes-de-papel.md`; enlazados en `WIKI/index.md`. Pendientes: precios, imágenes, reseñas reales, marca y soporte.

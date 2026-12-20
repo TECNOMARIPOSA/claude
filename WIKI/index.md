@@ -81,6 +81,7 @@ El dominio es coherente y se puede resumir en una frase: **vender productos digi
 
 ## Outputs
 
+- [Landing «Juguetes de papel» v2 · rediseño (2000+ juguetes, $11.900)](../OUTPUTS/2026-12-19-landing-juguetes-de-papel-v2-rediseno.txt) — paleta cálida infantil y tipografía redondeada, hero sin precio con botón a «Qué vas a recibir», imagen promo de Navidad (generada, en `OUTPUTS/juguetes-de-papel/`), carrusel con flechas y 11 tarjetas, iconos, sin botones antes de la oferta, pago con débito, crédito y Mercado Pago.
 - [Landing «Juguetes de papel» modelada sobre craft.epicbundles.in](../OUTPUTS/2026-12-18-landing-juguetes-de-papel-modelo-craft-epicbundles.txt) — misma estructura (13 secciones, 6 CTAs), español rioplatense, precios con tokens de Impultienda, urgencia solo con fecha real, reseñas e imágenes por completar. Brief: [brief](../OUTPUTS/2026-12-18-brief-landing-juguetes-de-papel.md).
 - [Landing Cuentos de Tela v5 · precio 17.900 (tachado 71.600), botones a secciones, oferta fusionada](../OUTPUTS/2026-12-14-landing-cuentos-de-tela-base-casita-v5.txt) — primer botón a «qué hay dentro», el resto a los bonos; tokens de Impultienda y cupones
 - [Patrón Casita de Muñecas de Tela (PDF final, 48 págs.)](../OUTPUTS/mvp-cuentos-de-tela/casita-de-munecas-de-tela-patron.pdf) — muñeca nena/nene, tapa y 6 ambientes, moldes 1:1; pendiente de prueba de costura.
