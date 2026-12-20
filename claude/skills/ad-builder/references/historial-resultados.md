@@ -225,6 +225,7 @@ Conclusión provisoria: el anuncio sí trae tráfico que llega al pago (6 inicio
 | 20/12 | PSL-N3_IMG_H11_v1 | Problema–solución (pantallas) | N3 | IMG 4:5 | «¿Mucha pantalla? Dale algo para armar» — zorro, mismo esqueleto que panda/gato (H04/H05), tablet apagada al costado. Pedido por CTR 1,2–1,5 % | — | — | — | — | — | — | ⏳ sin correr |
 | 20/12 | PSL-N3_IMG_H12_v1 | Problema–solución (pantallas) | N3 | IMG 4:5 | «¿Mucha pantalla? Dale algo para armar» — panda (misma base que H04, que ya vendió) | — | — | — | — | — | — | ⏳ sin correr |
 | 20/12 | PSL-N3_IMG_H13_v1 | Problema–solución (pantallas) | N3 | IMG 4:5 | «¿Mucha pantalla? Dale algo para armar» — tigre (inspirado en el esqueleto del panda; no es copia del tigre del ejemplo original) | — | — | — | — | — | — | ⏳ sin correr |
+| 20/12 | PSL-N3_IMG_H13_v2 | Problema–solución (pantallas) | N3 | IMG 4:5 | Igual que H13 v1 con el tigre del anuncio de ejemplo del usuario (naranja vivo, rayas finas, boca abierta con lengua rosa) | — | — | — | — | — | — | ⏳ sin correr |
 
 **Aprendido:**
 - 20/12: CTR de los anuncios entre 1,2 y 1,5 % (bajo la meta de 1,5–2 %). Decisión del usuario: nuevos anuncios con el problema de las pantallas en el texto de la imagen y en el texto del anuncio. H11 (zorro) es el primero. Defecto: el botón quedó a ~91 % de altura, aún en la zona insegura de Meta; H12 y H13 repitieron el defecto aunque se pidió 78 %: la IA no respeta la posición, hay que recortar o mover el botón a mano. Comparación limpia: H12 (panda + pantallas) contra H04 (panda original).
