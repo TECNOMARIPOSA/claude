@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Más de 2000 Juguetes de Papel para Imprimir | Cambiá pantallas por tiempo de crear</title>
+<meta name="description" content="Más de 2000 juguetes de papel en 3D para imprimir, colorear, recortar, doblar y armar. Actividad sin pantallas para chicos, con 3 bonos incluidos. Acceso inmediato por correo. Garantía de 7 días.">
+<!-- META PIXEL: pegá acá tu código base del Pixel (PageView) -->
+<!-- PRECIOS: {{price}}, {{original_price}} y {{savings}} los reemplaza la plataforma por el valor formateado. Configurá el producto en Impultienda con precio 11.990 y tu precio original (necesario para el tachado y el ahorro). No escribir símbolos de moneda al lado del token. {{savings}} = ahorro en dinero (no en porcentaje). -->
+<!-- MEDIOS DE PAGO: tarjeta de débito, tarjeta de crédito y Mercado Pago. Activá los tres en Impultienda. -->
+<!-- IMÁGENES (v5): cada <img> lleva width y height con las proporciones reales de la imagen (evita saltos al cargar). Si las subís en WebP, mantené las mismas proporciones y actualizá los números si cambia el tamaño. En móvil, la imagen principal del hero se muestra justo debajo del título. (v3): todas son propias, generadas y guardadas en OUTPUTS/juguetes-de-papel/ (hero.jpg, promo-navidad-v2.jpg, creaciones-1/2.jpg, tarjetas/01..11, desafio/01-02, bonos/01..03). Subilas a Impultienda y reemplazá cada src relativo (juguetes-de-papel/...) por la URL que te dé. La imagen de la oferta reutiliza hero.jpg. -->
+<!-- CHECKOUT: los botones de compra (.cta) apuntan a /checkout, igual que las landings anteriores de este proyecto. El primer botón del hero baja a la sección «Qué vas a recibir» (#recibir). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--kraft:#fffaf0;--kraft-2:#fff0c2;--pink-bg:#ffe6ee;--sun:#ffc531;--sun-deep:#f59e0b;--coral:#ff7a1a;--coral-deep:#e4560a;--pink:#ff5c8a;--pink-deep:#c2255c;--teal:#18b8aa;--teal-deep:#0b7f75;--teal-bg:#d9f6f2;--navy:#6b2d4d;--ink:#4a3038;--soft:#7a5d62;--line:#ffdcae;--red-bg:#ffe3df;--white:#fff;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:var(--kraft);-webkit-font-smoothing:antialiased;line-height:1.6;padding-bottom:84px;}
+img{max-width:100%;display:block;}
+a{color:inherit;}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px;}
+section{padding:52px 0;}
+h1,h2,h3{font-family:'Fredoka',system-ui,sans-serif;font-weight:700;line-height:1.14;color:var(--navy);}
+h1{font-size:clamp(28px,6.6vw,48px);}
+h2{font-size:clamp(25px,5.2vw,36px);text-align:center;margin-bottom:12px;}
+h3{font-size:20px;}
+.eyebrow{display:block;text-align:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--pink-deep);margin-bottom:10px;}
+.lead{max-width:640px;margin:0 auto 28px;text-align:center;color:var(--soft);font-size:17px;}
+.todo{background:#fff3b8;color:#6b4e00;padding:0 4px;border-radius:3px;font-weight:700;}
+/* recuadros destacados */
+.box{display:inline-block;border-radius:16px;padding:10px 16px;font-weight:800;line-height:1.4;}
+.box-y{background:#fff0a8;border:2px solid #ffd84d;color:#6b4a00;}
+.box-t{background:var(--teal-bg);border:2px solid #8fe0d6;color:var(--teal-deep);}
+.box-p{background:var(--pink-bg);border:2px solid #ffb3c9;color:var(--pink-deep);}
+.hl{background:#ffd84d;color:var(--navy);padding:0 8px;border-radius:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone;}
+/* barras */
+.topbar{background:var(--navy);color:#ffe9b0;text-align:center;font-size:13px;padding:9px 12px;font-weight:700;}
+.urg{background:var(--sun);color:var(--navy);text-align:center;font-size:14px;padding:8px 12px;font-weight:800;display:none;}
+.urg.on{display:block;}
+/* botones */
+.btn{display:inline-block;text-align:center;text-decoration:none;background:linear-gradient(135deg,#ff8a1f,#ff4d7a);color:#fff;font-family:'Fredoka',sans-serif;font-weight:700;font-size:19px;padding:15px 30px;border-radius:999px;box-shadow:0 8px 20px rgba(255,77,122,.35);text-shadow:0 1px 2px rgba(120,30,40,.25);transition:transform .15s;line-height:1.2;}
+.btn:hover{transform:translateY(-2px);}
+.btn small{display:block;font-family:'Nunito',sans-serif;font-size:12px;font-weight:700;opacity:.95;margin-top:2px;text-shadow:none;}
+.btn-block{display:block;width:100%;}
+/* placeholders de imagen */
+.ph{position:relative;border-radius:18px;overflow:hidden;background:repeating-linear-gradient(45deg,#fff1d6,#fff1d6 10px,#ffe2e9 10px,#ffe2e9 20px);border:2px dashed #f2b3c3;}
+.ph::after{content:attr(data-label);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;font-size:13px;font-weight:800;color:#a2506a;}
+.ph.filled{border:0;background:none;}
+.ph.filled::after{display:none;}
+.ph img{width:100%;height:100%;object-fit:cover;position:relative;z-index:1;}
+.r-1x1{aspect-ratio:1/1;}.r-4x5{aspect-ratio:4/5;}.r-4x3{aspect-ratio:4/3;}.r-16x9{aspect-ratio:16/9;}
+/* iconos (mismo estilo que la landing anterior: emoji en baldosa redondeada) */
+.ico{flex:0 0 auto;width:54px;height:54px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:28px;line-height:1;background:#fff0a8;box-shadow:inset 0 -3px 0 rgba(0,0,0,.06);}
+.ico.c2{background:var(--pink-bg);}.ico.c3{background:var(--teal-bg);}.ico.c4{background:#ffe5cf;}
+/* hero */
+.hero{padding:34px 0 46px;background:linear-gradient(180deg,#fff3c9 0%,var(--kraft) 70%);}
+.hero-grid{display:grid;gap:28px;align-items:center;}
+.hero .eyebrow{text-align:left;}
+.hero p.sub{margin:14px 0 18px;font-size:18px;}
+.hero ul{list-style:none;display:grid;gap:9px;margin-bottom:22px;}
+.hero li{padding-left:30px;position:relative;font-weight:700;}
+.hero li::before{content:"✓";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--teal);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center;}
+.price-line{display:flex;align-items:baseline;gap:12px;justify-content:center;margin-bottom:12px;font-family:'Fredoka',sans-serif;}
+.price-line s{color:var(--soft);font-size:20px;}
+.price-line b{font-size:40px;color:var(--coral-deep);line-height:1;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;justify-content:center;}
+.chip{background:var(--white);border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:800;padding:6px 12px;color:var(--navy);}
+.steps-strip{display:flex;justify-content:center;margin-top:34px;}
+.steps-strip div{background:var(--white);border:2px solid var(--line);border-radius:16px;padding:12px 28px;text-align:center;font-family:'Fredoka',sans-serif;font-weight:700;color:var(--navy);}
+.steps-strip span{display:block;font-size:26px;}
+/* promo navidad */
+.promo{position:relative;width:88%;margin:14px auto 0;aspect-ratio:16/9;border-radius:20px;overflow:hidden;border:3px solid #fff;box-shadow:0 10px 24px rgba(107,45,77,.2);background:#dff0f3;}
+.promo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+/* creaciones */
+.duo{display:grid;gap:22px;}
+.duo article{background:var(--white);border-radius:20px;padding:14px;border:2px solid var(--line);}
+.duo .cap{display:inline-block;font-weight:800;color:var(--pink-deep);font-size:13px;margin:12px 0 6px;background:var(--pink-bg);border:2px solid #ffb3c9;border-radius:999px;padding:3px 12px;}
+.duo h3{margin-bottom:6px;}
+/* carrusel */
+.car-wrap{position:relative;}
+.car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 18px 18px;margin:0 -18px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;}
+.car::-webkit-scrollbar{height:6px;}.car::-webkit-scrollbar-thumb{background:#f2b3c3;border-radius:6px;}
+.arr{position:absolute;top:34%;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--pink-deep);font-size:24px;font-weight:800;line-height:1;cursor:pointer;box-shadow:0 6px 16px rgba(107,45,77,.28);display:flex;align-items:center;justify-content:center;}
+.arr:hover{background:var(--pink-bg);}
+.arr.prev{left:-6px;}.arr.next{right:-6px;}
+.card-t{flex:0 0 74%;max-width:280px;scroll-snap-align:center;background:var(--white);border:2px solid var(--line);border-radius:20px;padding:12px;}
+.card-t .num{font-family:'Fredoka',sans-serif;font-weight:700;color:var(--pink);font-size:15px;margin:10px 0 2px;}
+.card-t p{font-size:14px;color:var(--soft);margin-top:4px;}
+.card-t.more{background:var(--navy);border-color:var(--navy);display:flex;flex-direction:column;justify-content:center;text-align:center;}
+.card-t.more h3{color:#ffe9b0;font-size:26px;}.card-t.more p{color:#ffe3ec;}
+.hint{text-align:center;font-size:13px;color:var(--soft);margin-bottom:6px;}
+/* beneficios */
+.grid6{display:grid;gap:14px;}
+.ben{background:var(--white);border:2px solid var(--line);border-radius:20px;padding:20px;}
+.ben .ico{margin-bottom:12px;}
+.ben .tag{display:inline-block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:var(--teal-deep);background:var(--teal-bg);border-radius:999px;padding:3px 10px;margin-bottom:8px;}
+.ben p{color:var(--soft);font-size:15px;margin:6px 0 12px;}
+.ben .ok{font-size:14px;padding:8px 12px;}
+/* problema / solución */
+.ps{display:grid;gap:16px;}
+.ps div{border-radius:20px;padding:22px;}
+.ps .no{background:var(--red-bg);}.ps .yes{background:var(--teal-bg);}
+.ps h3{margin-bottom:10px;}
+.ps ul{list-style:none;display:grid;gap:9px;}
+.ps li{padding-left:28px;position:relative;font-weight:700;}
+.ps .no li::before{content:"✕";position:absolute;left:0;color:var(--coral-deep);font-weight:800;}
+.ps .yes li::before{content:"✓";position:absolute;left:0;color:var(--teal-deep);font-weight:800;}
+.callout{margin-top:20px;text-align:center;background:#fff0a8;border:3px solid #ffd84d;color:var(--navy);border-radius:20px;padding:18px;font-family:'Fredoka',sans-serif;font-size:21px;font-weight:600;}
+/* pasos */
+.steps4{display:grid;gap:14px;}
+.st{background:var(--white);border:2px solid var(--line);border-radius:20px;padding:20px;display:flex;gap:14px;align-items:flex-start;}
+.st .n{flex:0 0 44px;height:44px;border-radius:50%;background:var(--sun);color:var(--navy);font-family:'Fredoka',sans-serif;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center;}
+.st p{color:var(--soft);font-size:15px;}
+.st .ic{position:relative;}
+.st .ic i{position:absolute;right:-6px;bottom:-6px;width:22px;height:22px;border-radius:50%;background:var(--pink);color:#fff;font-style:normal;font-family:'Fredoka',sans-serif;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center;border:2px solid #fff;}
+/* bonos */
+.bonuses{background:var(--pink-bg);}
+.bn{display:grid;gap:16px;background:var(--white);border:2px solid var(--line);border-radius:22px;padding:16px;margin-bottom:16px;}
+.bn .badge{display:inline-block;background:var(--pink);color:#fff;font-weight:800;font-size:12px;border-radius:999px;padding:3px 12px;margin-bottom:6px;}
+.bn p{color:var(--soft);font-size:15px;margin-top:6px;}
+.bn .free{margin-top:10px;font-size:13px;padding:5px 12px;border-radius:999px;}
+/* reseñas */
+.tgrid{display:grid;gap:14px;}
+.tc{background:var(--white);border:2px solid var(--line);border-radius:20px;padding:20px;}
+.stars{color:var(--sun-deep);letter-spacing:2px;font-size:15px;}
+.tc p{margin:8px 0 10px;font-size:15px;}
+.tc .who{font-weight:800;font-size:14px;color:var(--navy);}
+/* acceso */
+.acc{display:grid;gap:12px;max-width:640px;margin:0 auto;}
+.acc .st{align-items:center;}
+/* oferta */
+.offer{background:var(--white);border:3px solid var(--sun);border-radius:26px;padding:26px 20px;max-width:560px;margin:0 auto;box-shadow:0 14px 34px rgba(245,158,11,.22);}
+.offer .head{text-align:center;}
+.offer .was{color:var(--soft);font-size:20px;font-family:'Fredoka',sans-serif;}
+.offer .now{font-family:'Fredoka',sans-serif;font-weight:700;font-size:56px;color:var(--coral-deep);line-height:1.05;}
+.offer .save{display:inline-block;background:var(--teal-bg);color:var(--teal-deep);font-weight:800;border-radius:999px;padding:4px 14px;font-size:14px;margin-top:6px;}
+.offer .once{margin-top:10px;font-size:13px;padding:6px 14px;border-radius:999px;}
+.offer ul{list-style:none;margin:20px 0;display:grid;gap:9px;}
+.offer li{padding-left:28px;position:relative;font-weight:700;font-size:15px;}
+.offer li::before{content:"✓";position:absolute;left:0;color:var(--teal-deep);font-weight:800;}
+.pay{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 16px;}
+.pm{background:var(--kraft);border:2px solid var(--line);border-radius:12px;padding:6px 12px;font-weight:800;font-size:13px;color:var(--navy);}
+.offer .sec{text-align:center;font-size:13px;color:var(--soft);margin-top:12px;}
+.timer-wrap{display:none;text-align:center;margin-bottom:14px;}
+.timer-wrap.on{display:block;}
+.timer{display:flex;gap:8px;justify-content:center;margin-top:6px;}
+.timer div{background:var(--navy);color:#ffe9b0;border-radius:12px;padding:6px 10px;min-width:58px;font-family:'Fredoka',sans-serif;font-weight:700;font-size:22px;line-height:1.1;}
+.timer span{display:block;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;}
+/* garantía */
+.guar{max-width:640px;margin:0 auto;text-align:center;background:var(--teal-bg);border-radius:24px;padding:28px 22px;}
+.guar .big{font-size:44px;}
+.guar p{margin-top:8px;color:var(--ink);}
+.guar .box{margin-bottom:6px;}
+/* faq */
+.faq{max-width:720px;margin:0 auto;display:grid;gap:10px;}
+details{background:var(--white);border:2px solid var(--line);border-radius:16px;padding:14px 18px;}
+summary{cursor:pointer;font-weight:800;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:12px;}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--pink);}
+details[open] summary::after{content:"–";}
+details p{margin-top:10px;color:var(--soft);font-size:15px;}
+/* final */
+.final{background:var(--navy);text-align:center;}
+.final h2{color:#ffe9b0;}
+.final p{color:#ffe3ec;max-width:560px;margin:0 auto 22px;}
+.final .price-line s{color:#f3b8cb;}.final .price-line b{color:#ffc531;}
+.final .badges{margin-top:16px;font-size:13px;color:#ffd1df;font-weight:700;}
+footer{background:#46203a;color:#e8b9cb;text-align:center;font-size:12px;padding:26px 18px;}
+footer p+p{margin-top:6px;}
+/* sticky */
+.stk{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--white);border-top:3px solid var(--sun);box-shadow:0 -6px 20px rgba(0,0,0,.08);padding:9px 14px;display:none;align-items:center;justify-content:space-between;gap:10px;}
+.stk.on{display:flex;}
+.stk .info{font-size:12px;line-height:1.3;font-weight:800;color:var(--navy);}
+.stk .info b{display:block;font-family:'Fredoka',sans-serif;font-size:19px;color:var(--coral-deep);}
+.stk .info s{color:var(--soft);font-weight:700;margin-right:4px;}
+.stk .btn{font-size:16px;padding:11px 20px;box-shadow:none;}
+#recibir{scroll-margin-top:8px;}
+/* móvil: la imagen principal va justo debajo del título (H1) */
+@media(max-width:719px){
+  .hero-grid{gap:14px;}
+  .hero-grid>div:first-child{display:contents;}
+  .hero-grid>div:first-child>.eyebrow{order:1;}
+  .hero-grid>div:first-child>h1{order:2;}
+  .hero-grid>div:last-child{order:3;}
+  .hero-grid>div:first-child>.sub{order:4;margin:6px 0 4px;}
+  .hero-grid>div:first-child>ul{order:5;}
+  .hero-grid>div:first-child>.cta{order:6;}
+  .hero-grid>div:first-child>.chips{order:7;}
+}
+@media(min-width:720px){
+  .hero-grid{grid-template-columns:1.05fr .95fr;}
+  .duo{grid-template-columns:1fr 1fr;}
+  .grid6{grid-template-columns:repeat(3,1fr);}
+  .ps{grid-template-columns:1fr 1fr;}
+  .steps4{grid-template-columns:repeat(2,1fr);}
+  .bn{grid-template-columns:240px 1fr;align-items:center;}
+  .tgrid{grid-template-columns:repeat(3,1fr);}
+  .card-t{flex-basis:260px;}
+  .arr.prev{left:-20px;}.arr.next{right:-20px;}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">Hoy ahorrás {{savings}} · Acceso inmediato por correo</div>
+<div class="urg" id="urg">Precio especial disponible hasta el <span id="urg-date"></span></div>
+
+<!-- ============ SEC 1 · HERO (botón: baja a «Qué vas a recibir») ============ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Actividad 100% sin pantallas para chicos</span>
+        <h1>Cambiá el celular y la tablet por <span class="hl">más de 2000 juguetes de papel en 3D</span> que tus hijos arman solos</h1>
+        <p class="sub box box-y">Animales, robots, autos, edificios, personajes y modelos de ciencia para colorear, recortar, doblar y construir. Los imprimís en casa, las veces que quieras.</p>
+        <ul>
+          <li>Más de 2000 juguetes de papel y recortables en más de 10 colecciones</li>
+          <li>3 bonos gratis incluidos: más de 500 páginas para colorear, guías y packs de actividades</li>
+          <li>Entrega automática e inmediata a tu correo</li>
+        </ul>
+        <a class="btn btn-block cta" href="#recibir">Quiero los más de 2000 juguetes de papel<small>Mirá qué vas a recibir ↓</small></a>
+        <div class="chips">
+          <span class="chip">🛡️ Garantía de 7 días</span>
+          <span class="chip">🖨️ Impresión casera A4 / Carta</span>
+          <span class="chip">♾️ Acceso de por vida</span>
+        </div>
+      </div>
+      <div>
+        <figure class="ph r-1x1" data-label="IMAGEN HERO · mockup del pack de juguetes de papel armados (1:1)"><img src="juguetes-de-papel/hero.jpg" width="1400" height="1400" alt="Juguetes de papel en 3D armados: animales, robots y autos" loading="eager"></figure>
+        <!-- PROMO NAVIDAD: se oculta sola después del 25/12/2026 (ver script) -->
+        <div class="promo" id="promo">
+          <img src="juguetes-de-papel/promo-navidad-v2.jpg" width="1600" height="893" alt="Hasta el 25 de diciembre te llevas la colección de Navidad de regalo: Papá Noel, adornos y Polo Norte hechos con figuras de papel en 3D" loading="eager">
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ SEC 2 · CREACIONES REALES ============ -->
+<section style="background:var(--pink-bg);">
+  <div class="wrap">
+    <span class="eyebrow">Hecho por chicos</span>
+    <h2>Creaciones reales de chicos reales</h2>
+    <p class="lead">Mirá cómo una hoja común se convierte en personajes, animales y mundos para jugar.</p>
+    <div class="duo">
+      <article>
+        <figure class="ph r-16x9" data-label="FOTO 1 · chico/a mostrando su juguete de papel armado (16:9)"><img src="juguetes-de-papel/creaciones-1.jpg" width="1600" height="905" alt="Niño mostrando orgulloso su juguete de papel armado" loading="lazy"></figure>
+        <div class="cap">✨ Orgullo de haberlo hecho · ✂️ Logro con las manos</div>
+        <h3>De una hoja impresa a una obra de la que se sienten orgullosos</h3>
+        <p style="color:var(--soft);font-size:15px;">Armar con las propias manos les da algo que una pantalla no da: ver terminado lo que ellos hicieron.</p>
+      </article>
+      <article>
+        <figure class="ph r-16x9" data-label="FOTO 2 · chicos coloreando y recortando en la mesa (16:9)"><img src="juguetes-de-papel/creaciones-2.jpg" width="1600" height="905" alt="Chicos coloreando y recortando juguetes de papel en la mesa" loading="lazy"></figure>
+        <div class="cap">🎨 Pura imaginación · 🌈 Diversión sin pantallas</div>
+        <h3>Horas de entretenimiento sin celular ni tablet</h3>
+        <p style="color:var(--soft);font-size:15px;">Colorear, cortar y armar mantiene a los chicos entretenidos, concentrados y creando.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEC 3 · QUÉ VAS A RECIBIR (carrusel con flechas, sin botón) ============ -->
+<section id="recibir">
+  <div class="wrap">
+    <span class="eyebrow">Qué vas a recibir</span>
+    <h2>La colección digital completa</h2>
+    <p class="lead">Deslizá para ver las colecciones (más de 2000 diseños).</p>
+    <p class="hint">← deslizá →</p>
+    <div class="car-wrap">
+      <button class="arr prev" id="car-prev" type="button" aria-label="Ver tarjetas anteriores">‹</button>
+      <button class="arr next" id="car-next" type="button" aria-label="Ver más tarjetas">›</button>
+      <div class="car" id="car">
+        <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · Navidad: Papá Noel, adornos y Polo Norte"><img src="juguetes-de-papel/tarjetas/01-navidad.jpg" width="1024" height="1024" alt="Colección de Navidad: Papá Noel, adornos y Polo Norte de papel" loading="lazy"></figure><div class="num">01</div><h3>Navidad</h3><p>Papá Noel, adornos navideños y un Polo Norte de papel para recortar y armar.</p></article>
+        <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · animales para recortar y pegar"><img src="juguetes-de-papel/tarjetas/02-animales.jpg" width="1024" height="1024" alt="Animales de papel para recortar y pegar en 3D" loading="lazy"></figure><div class="num">02</div><h3>Animales para recortar y pegar</h3><p>Leones, elefantes, zorros y pájaros de safari que se arman en 3D.</p></article>
+        <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · autos y vehículos"><img src="juguetes-de-papel/tarjetas/03-autos.jpg" width="1024" height="1024" alt="Autos y vehículos de papel en 3D" loading="lazy"></figure><div class="num">03</div><h3>Autos y vehículos</h3><p>Para los que aman las ruedas, armados con papel y pegamento.</p></article>
+        <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · personajes para recortar y pegar"><img src="juguetes-de-papel/tarjetas/04-personajes.jpg" width="1024" height="1024" alt="Personajes de papel estilo bloques y píxeles" loading="lazy"></figure><div class="num">04</div><h3>Personajes para recortar y pegar</h3><p>Figuras estilo bloques y personajes de fantasía en píxeles.</p></article>
+        <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · robots"><img src="juguetes-de-papel/tarjetas/05-robots.jpg" width="1024" height="1024" alt="Robots de papel recortables, algunos para pintar" loading="lazy"></figure><div class="num">05</div><h3>Robots</h3><p>Robots recortables para armar, pintar y personalizar a tu gusto.</p></article>
+        <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · proyectos de ciencia y cohetes"><img src="juguetes-de-papel/tarjetas/06-ciencia.jpg" width="1024" height="1024" alt="Modelos de ciencia y cohetes de papel" loading="lazy"></figure><div class="num">06</div><h3>Proyectos de ciencia</h3><p>Modelos STEM y cohetes para aprender mientras arman.</p></article>
+        <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · páginas para colorear"><img src="juguetes-de-papel/tarjetas/07-colorear.jpg" width="1024" height="1024" alt="Páginas para colorear incluidas en el pack" loading="lazy"></figure><div class="num">07</div><h3>Páginas para colorear</h3><p>Diseños listos para pintar con lo que tengas en casa.</p></article>
+        <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · tarjetas de emociones"><img src="juguetes-de-papel/tarjetas/08-emociones.jpg" width="1024" height="1024" alt="Tarjetas de emociones para chicos" loading="lazy"></figure><div class="num">08</div><h3>Tarjetas de emociones</h3><p>Para conversar con ellos sobre cómo se sienten, jugando.</p></article>
+        <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · casas y castillos de papel (1:1)"><img src="juguetes-de-papel/tarjetas/09-casas.jpg" width="1024" height="1024" alt="Casas y castillos de papel para armar" loading="lazy"></figure><div class="num">09</div><h3>Casas y castillos</h3><p>Casitas, castillos medievales y fortalezas de papel para armar y decorar.</p></article>
+        <article class="card-t"><figure class="ph r-1x1" data-label="IMAGEN · personajes de anime y dibujos animados (1:1)"><img src="juguetes-de-papel/tarjetas/10-personajes-anime.jpg" width="1024" height="1024" alt="Personajes de anime y dibujos animados de papel para armar" loading="lazy"></figure><div class="num">10</div><h3>Personajes de anime y dibujos animados</h3><p>Criaturas coleccionables, héroes de caricatura y muchos personajes más para armar.</p></article>
+        <article class="card-t more"><figure class="ph r-4x3" style="margin-bottom:8px;"><img src="juguetes-de-papel/tarjetas/11-mas-disenos.jpg" width="1168" height="880" alt="Muchos más diseños de juguetes de papel para imprimir" loading="lazy"></figure><div class="num" style="color:#ffc531;">11</div><h3>Y muchos diseños más</h3><p>Dinosaurios, espacio, granja, pájaros voladores, transbordadores, dioramas y novedades de temporada.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEC 4 · MÁS QUE ENTRETENIMIENTO (con iconos) ============ -->
+<section style="background:var(--kraft-2);">
+  <div class="wrap">
+    <span class="eyebrow">Más que entretenimiento</span>
+    <h2>Qué trabajan tus hijos mientras arman</h2>
+    <p class="lead">Es un juego, pero con las manos y la cabeza activas.</p>
+    <div class="grid6">
+      <article class="ben"><div class="ico">📐</div><span class="tag">Razonamiento espacial</span><h3>Noción 3D y geometría</h3><p>Pasan de una hoja plana a una figura con volumen, y entienden cómo se arma.</p><div class="ok box box-t">✓ Cambia la pantalla plana por geometría en 3D</div></article>
+      <article class="ben"><div class="ico c2">✂️</div><span class="tag">Destreza manual</span><h3>Motricidad fina y agarre</h3><p>Cortar por la línea y doblar por el punteado ejercita los dedos y el pulso.</p><div class="ok box box-t">✓ Fuerza en la mano y precisión con la tijera</div></article>
+      <article class="ben"><div class="ico c3">🎯</div><span class="tag">Atención</span><h3>Paciencia y foco sostenido</h3><p>Un modelo lleva su tiempo: lo opuesto a los videos de 15 segundos que se deslizan sin parar.</p><div class="ok box box-t">✓ Un buen rato de concentración, sin pantalla</div></article>
+      <article class="ben"><div class="ico c4">🎨</div><span class="tag">Creatividad</span><h3>Expresión artística propia</h3><p>Cada uno elige los colores y los detalles. Ningún juguete sale igual.</p><div class="ok box box-t">✓ Creadores activos, no espectadores pasivos</div></article>
+      <article class="ben"><div class="ico">🌟</div><span class="tag">Autoestima</span><h3>El orgullo de hacerlo ellos</h3><p>Tener en la mano algo que armaron solos se nota en la cara.</p><div class="ok box box-t">✓ «¡Lo hice yo solo!»</div></article>
+      <article class="ben"><div class="ico c2">👨‍👩‍👧</div><span class="tag">En familia</span><h3>Tiempo de calidad sin pantallas</h3><p>Una mesa, papel y ganas: un plan tranquilo para toda la familia.</p><div class="ok box box-t">✓ Manualidades que unen</div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEC 5 · EL DESAFÍO DE LAS PANTALLAS (sin botón) ============ -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">El desafío de las pantallas</span>
+    <h2>¿Qué puede hacer mi hijo que sea divertido y con las manos?</h2>
+    <p class="lead">Si apagás el celular y escuchás «¡me aburro!», este pack es para vos.</p>
+    <div class="ps">
+      <div class="no">
+        <figure class="ph r-4x3" data-label="IMAGEN · chico aburrido con la tablet (4:3)" style="margin-bottom:12px;"><img src="juguetes-de-papel/desafio/01-nino-aburrido.jpg" width="1168" height="880" alt="Chico aburrido y cansado mirando la tablet" loading="lazy"></figure>
+        <h3>Lo que te pasa hoy</h3>
+        <ul>
+          <li>Horas perdidas entre tablet y tele</li>
+          <li>Apagás la pantalla y llega el «¡me aburro!»</li>
+          <li>Comprás juguetes de plástico caros que se olvidan en dos días</li>
+          <li>Pasás un montón de tiempo buscando ideas de manualidades</li>
+        </ul>
+      </div>
+      <div class="yes">
+        <figure class="ph r-4x3" data-label="IMAGEN · chico armando un león de papel (4:3)" style="margin-bottom:12px;"><img src="juguetes-de-papel/desafio/02-nino-feliz-leon.jpg" width="1168" height="880" alt="Chico armando feliz un león de papel en 3D" loading="lazy"></figure>
+        <h3>Lo que cambia con el pack</h3>
+        <ul>
+          <li>Más de 2000 actividades listas para imprimir</li>
+          <li>Crean en vez de mirar</li>
+          <li>La satisfacción de terminar algo propio</li>
+          <li>Imprimís las veces que quieras, en casa</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout">Una biblioteca de actividades lista, para horas de diversión sin pantallas</div>
+  </div>
+</section>
+
+<!-- ============ SEC 6 · EXPERIENCIA EN 4 PASOS ============ -->
+<section style="background:var(--teal-bg);">
+  <div class="wrap">
+    <span class="eyebrow">Fácil de usar</span>
+    <h2>Así de simple, en 4 pasos</h2>
+    <p class="lead"><span class="box box-y">No necesitás materiales raros: una impresora común, tijera de punta redonda, voligoma o plasticola en barra y lápices o fibras.</span></p>
+    <div class="steps4">
+      <div class="st"><div class="n">1</div><div><h3>Elegí e imprimí</h3><p>Elegí el diseño y lo imprimís en hoja A4 o Carta.</p></div></div>
+      <div class="st"><div class="n">2</div><div><h3>Coloreá y decorá</h3><p>Con lápices, fibras o témperas, como más les guste.</p></div></div>
+      <div class="st"><div class="n">3</div><div><h3>Cortá y doblá</h3><p>Línea sólida: se corta. Línea punteada: se dobla. Con pestañas para pegar.</p></div></div>
+      <div class="st"><div class="n">4</div><div><h3>¡Armá y jugá!</h3><p>Pegás las pestañas y el juguete de papel ya está listo para jugar.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEC 7 · 3 BONOS ============ -->
+<section class="bonuses" id="bonos">
+  <div class="wrap">
+    <span class="eyebrow">Regalo</span>
+    <h2>3 bonos exclusivos, gratis</h2>
+    <p class="lead">Incluidos sin costo adicional en tu compra.</p>
+    <article class="bn">
+      <figure class="ph r-4x3" data-label="IMAGEN BONO 1 · portada (4:3)"><img src="juguetes-de-papel/bonos/01-paginas-colorear.jpg" width="1168" height="880" alt="Bono 1: más de 500 páginas para colorear" loading="lazy"></figure>
+      <div><span class="badge">BONO #1</span><h3>Más de 500 páginas para colorear</h3><p>Animales de safari, naturaleza, castillos de fantasía, vehículos y patrones para garabatear.</p><span class="free box box-t">🎁 Incluido gratis con tu compra</span></div>
+    </article>
+    <article class="bn">
+      <figure class="ph r-4x3" data-label="IMAGEN BONO 2 · portada (4:3)"><img src="juguetes-de-papel/bonos/02-guia-taller.jpg" width="1168" height="880" alt="Bono 2: guía del taller creativo, actividades con elementos de la naturaleza" loading="lazy"></figure>
+      <div><span class="badge">BONO #2</span><h3>Guía del taller creativo</h3><p>Actividades prácticas y creativas con elementos de la naturaleza: pintar con pinceles de ramitas y hojas, sellos de verduras, pintura en la ventana, sonajeros de hojas secas y mucho más.</p><span class="free box box-t">🎁 Incluido gratis con tu compra</span></div>
+    </article>
+    <article class="bn">
+      <figure class="ph r-4x3" data-label="IMAGEN BONO 3 · portada (4:3)"><img src="juguetes-de-papel/bonos/03-mochila-actividades.jpg" width="1168" height="880" alt="Bono 3: mochila de actividades para chicos" loading="lazy"></figure>
+      <div><span class="badge">BONO #3</span><h3>Mochila de actividades</h3><p>Hojas para repasar líneas punteadas, recortar figuras, colorear por formas y practicar la coordinación de la mano.</p><span class="free box box-t">🎁 Incluido gratis con tu compra</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ SEC 8 · RESEÑAS ============ -->
+<section id="prueba">
+  <div class="wrap">
+    <span class="eyebrow">Opiniones</span>
+    <h2>Lo que dicen las familias que buscan juego sin pantallas</h2>
+    <p class="lead">Lo que cuentan las familias que ya lo usan.</p>
+    <!-- RESEÑAS PROVISORIAS: textos y nombres escritos como ejemplo. El dueño del sitio las reemplaza a mano por las reseñas reales de sus compradores. -->
+    <div class="tgrid">
+      <article class="tc"><div class="stars">★★★★★</div><p>“Mi hijo de 6 años pasaba la tarde pegado a la tablet. Imprimí unas hojas un domingo y se pasó dos horas recortando y armando un dinosaurio. Ahora me pide “armar algo” en vez de pedir el celular.”</p><div class="who">Valeria R. · mamá de Joaquín, 6 años · Córdoba</div></article>
+      <article class="tc"><div class="stars">★★★★★</div><p>“Las guías de doblado son re claras, con las líneas punteadas se entiende todo. Usamos papel común de 75 g y tijera de punta redonda, nada más. A mi nena de 8 le salieron todos solos.”</p><div class="who">Martín G. · papá de Emilia, 8 años · Rosario</div></article>
+      <article class="tc"><div class="stars">★★★★★</div><p>“Compré el pack en vez de otro juguete de plástico que se rompía a la semana. Acá los chicos arman, juegan y si se rompe, imprimimos otro. Y encima se entretienen más tiempo.”</p><div class="who">Carolina S. · mamá de Bruno y Mili · Mendoza</div></article>
+      <article class="tc"><div class="stars">★★★★★</div><p>“Pagué y a los pocos minutos ya tenía el mail con el link. Los archivos se ven nítidos al imprimir y están ordenados por colecciones, así que encontrás todo rápido.”</p><div class="who">Federico L. · papá de Lucas, 7 años · Buenos Aires</div></article>
+      <article class="tc"><div class="stars">★★★★★</div><p>“Los bonos de la mochila de actividades me encantaron: mi sobrina de 4 años practica el recorte y repasa los trazos con las hojas punteadas. Una genialidad para las tardes de lluvia.”</p><div class="who">Luciana P. · mamá de Sofía, 4 años · La Plata</div></article>
+      <article class="tc"><div class="stars">★★★★★</div><p>“Lo mejor es que podés volver a imprimir cuando algo sale mal o se arruina. Ya armamos el castillo tres veces porque a mis dos hijos les encanta. Súper recomendable.”</p><div class="who">Natalia B. · mamá de Tomás y Francisca · Tucumán</div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEC 9 · SIN ESPERAS / ACCESO INSTANTÁNEO (con iconos) ============ -->
+<section style="background:var(--kraft-2);">
+  <div class="wrap">
+    <span class="eyebrow">Sin esperas</span>
+    <h2>Acceso instantáneo</h2>
+    <p class="lead">En minutos tus hijos ya pueden estar armando.</p>
+    <div class="acc">
+      <div class="st"><div class="ic"><div class="ico">💳<i>1</i></div></div><div><h3>Hacé el pago</h3><p>Pago único y seguro de {{price}} con tarjeta de débito, crédito o Mercado Pago.</p></div></div>
+      <div class="st"><div class="ic"><div class="ico c2">📧<i>2</i></div></div><div><h3>Te llega un correo automático</h3><p>Con el enlace de descarga, al instante.</p></div></div>
+      <div class="st"><div class="ic"><div class="ico c3">📲<i>3</i></div></div><div><h3>Descargá en cualquier dispositivo</h3><p>Celular, tablet o computadora.</p></div></div>
+      <div class="st"><div class="ic"><div class="ico c4">🖨️<i>4</i></div></div><div><h3>Imprimí y a crear</h3><p>Tu hijo ya puede empezar a armar.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEC 10 · OFERTA Y PAGO ============ -->
+<section id="oferta">
+  <div class="wrap">
+    <span class="eyebrow">Tu oferta</span>
+    <h2>Todo lo que incluye tu descarga</h2>
+    <div class="offer">
+      <div class="timer-wrap" id="timer-wrap">
+        <div style="font-weight:800;font-size:13px;color:var(--coral-deep);">El precio especial termina en</div>
+        <div class="timer"><div id="t-d">00<span>días</span></div><div id="t-h">00<span>horas</span></div><div id="t-m">00<span>min</span></div><div id="t-s">00<span>seg</span></div></div>
+      </div>
+      <figure class="ph r-1x1" data-label="IMAGEN · oferta completa: pack + 3 bonos (1:1)" style="margin-bottom:18px;"><img src="juguetes-de-papel/hero.jpg" width="1400" height="1400" alt="Pack de más de 2000 juguetes de papel y los 3 bonos" loading="lazy"></figure>
+      <div class="head">
+        <div class="was"><s>{{original_price}}</s></div>
+        <div class="now">{{price}}</div>
+        <span class="save">Ahorrás {{savings}} hoy · Acceso de por vida</span><br>
+        <span class="once box box-y">Pago único. Sin suscripciones ni cargos recurrentes.</span>
+      </div>
+      <ul>
+        <li>Más de 2000 plantillas de juguetes de papel para imprimir (animales, robots, autos, personajes, castillos, Navidad y modelos de ciencia)</li>
+        <li>Guías de corte y doblado con líneas punteadas en cada hoja</li>
+        <li>Diseños para colorear</li>
+        <li>Compatibles con A4 y Carta</li>
+        <li>Bono 1: más de 500 páginas para colorear</li>
+        <li>Bono 2: guía del taller creativo</li>
+        <li>Bono 3: mochila de actividades</li>
+        <li>Entrega automática e inmediata por correo</li>
+        <li>Garantía de devolución de 7 días</li>
+      </ul>
+      <div class="pay" aria-label="Medios de pago">
+        <span class="pm">💳 Tarjeta de débito</span>
+        <span class="pm">💳 Tarjeta de crédito</span>
+        <span class="pm">💙 Mercado Pago</span>
+      </div>
+      <a class="btn btn-block cta" href="/checkout">Quiero acceso inmediato<small>Pago único de {{price}}</small></a>
+      <div class="sec">🔒 Compra segura con tarjeta de débito, crédito o Mercado Pago</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEC 11 · GARANTÍA ============ -->
+<section style="background:var(--teal-bg);">
+  <div class="wrap">
+    <div class="guar" style="background:var(--white);border:3px solid #8fe0d6;">
+      <div class="big">🛡️</div>
+      <h2 style="margin-bottom:6px;">Garantía de 7 días</h2>
+      <span class="box box-t">Compra 100% sin riesgo</span>
+      <p>Si en 7 días sentís que el pack no era lo que necesitabas, escribinos a <span class="todo">[EMAIL DE SOPORTE]</span> y te devolvemos todo el dinero.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEC 12 · PREGUNTAS FRECUENTES ============ -->
+<section id="faq">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq">
+      <details><summary>¿Qué papel e impresora necesito?</summary><p>Una impresora común y hojas A4 o Carta. Sirve el papel de fotocopia (75–80 g) o, si querés más firmeza, cartulina liviana (120–180 g).</p></details>
+      <details><summary>¿Qué materiales necesito?</summary><p>Tijera de punta redonda, voligoma o plasticola en barra (o cinta de doble faz) y, si quieren, lápices de colores, fibras o crayones.</p></details>
+      <details><summary>¿Cómo y cuándo recibo los archivos?</summary><p>Apenas completás el pago de {{price}}, te llega un correo automático con los enlaces de descarga.</p></details>
+      <details><summary>¿Puedo imprimir más de una vez?</summary><p>¡Sí! Tenés acceso de por vida a los archivos, así que podés imprimir cada diseño las veces que quieras.</p></details>
+      <details><summary>¿Para qué edad es?</summary><p>De 4 a 6 años, con ayuda de un adulto. Desde los 7 años pueden armarlos solos.</p></details>
+      <details><summary>¿Qué temas incluye?</summary><p>Animales, robots, autos, personajes, casas, ciencia, tarjetas de emociones y páginas para colorear.</p></details>
+      <details><summary>¿El pago de {{price}} es único?</summary><p>Sí, es un pago único. No hay suscripciones ni cargos recurrentes.</p></details>
+      <details><summary>¿Cómo funciona el reembolso de 7 días?</summary><p>Si dentro de los 7 días no te convence, escribí a nuestro soporte y te devolvemos el dinero completo.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEC 13 · CTA FINAL ============ -->
+<section class="final">
+  <div class="wrap">
+    <span class="eyebrow" style="color:#ffc531;">Empezá hoy</span>
+    <h2>Regalales horas de diversión sin pantallas</h2>
+    <p>Más de 2000 juguetes de papel y 3 bonos, listos para imprimir y armar.</p>
+    <div class="price-line"><s>{{original_price}}</s><b>{{price}}</b></div>
+    <a class="btn cta" href="/checkout">Quiero acceso inmediato ahora<small>Pago único de {{price}}</small></a>
+    <div class="badges">Acceso inmediato por correo · Garantía de 7 días · Impresiones ilimitadas en casa</div>
+  </div>
+</section>
+
+<footer>
+  <p>© <span id="yr">2026</span> <span class="todo">[NOMBRE DE TU MARCA]</span>. Todos los derechos reservados.</p>
+  <p>Producto digital de descarga inmediata. Se necesita impresora común y materiales básicos del hogar para armarlo.</p>
+</footer>
+
+<!-- ============ BARRA FIJA INFERIOR (aparece recién al llegar a la oferta) ============ -->
+<div class="stk" id="stk">
+  <div class="info">Más de 2000 juguetes de papel + 3 bonos<b><s>{{original_price}}</s>{{price}}</b></div>
+  <a class="btn cta" href="/checkout">Lo quiero</a>
+</div>
+
+<script>
+(function(){
+  /* ===== CONFIGURACIÓN ===== */
+  var EDIT = false;      // true = muestra los espacios de foto y reseñas vacíos; poner false al publicar para ocultar los que sigan sin completar
+  var DEADLINE = "";    // [FECHA_CIERRE] fecha REAL de fin de la promo, ej. "2026-12-24T23:59:00-03:00". Vacío = no se muestra urgencia ni contador
+  var PROMO_HASTA = "2026-12-25T23:59:59-03:00"; // la imagen «Hasta el 25 de diciembre…» se oculta sola pasada esta fecha
+
+  /* promo de Navidad: solo hasta la fecha real */
+  var promo=document.getElementById('promo');
+  if(promo && Date.now()>new Date(PROMO_HASTA).getTime()){promo.remove();}
+
+  /* espacios de imagen: marcar los completos, ocultar vacíos si EDIT=false */
+  document.querySelectorAll('.ph').forEach(function(f){
+    var m=f.querySelector('img');
+    var ok=m && m.getAttribute('src');
+    if(ok){f.classList.add('filled');}
+    else if(!EDIT){f.remove();}
+  });
+  /* reseñas: sin texto real no se publican */
+  if(!EDIT){
+    document.querySelectorAll('#prueba .tc').forEach(function(c){ if(c.querySelector('.todo')) c.remove(); });
+    var pr=document.getElementById('prueba');
+    if(pr && !pr.querySelector('.tc')){pr.remove();}
+  }
+
+  /* flechas del carrusel */
+  var car=document.getElementById('car');
+  var step=function(dir){
+    var card=car.querySelector('.card-t');
+    var w=(card?card.offsetWidth:260)+14;
+    car.scrollBy({left:dir*w,behavior:'smooth'});
+  };
+  document.getElementById('car-prev').addEventListener('click',function(){step(-1);});
+  document.getElementById('car-next').addEventListener('click',function(){step(1);});
+
+  /* urgencia honesta: solo con fecha real */
+  if(DEADLINE){
+    var end=new Date(DEADLINE).getTime();
+    if(!isNaN(end) && end>Date.now()){
+      document.getElementById('urg').classList.add('on');
+      document.getElementById('timer-wrap').classList.add('on');
+      document.getElementById('urg-date').textContent=new Date(end).toLocaleDateString('es-AR',{day:'numeric',month:'long'});
+      var pad=function(n){return (n<10?'0':'')+n;};
+      var tick=function(){
+        var d=end-Date.now(); if(d<0)d=0;
+        var s=Math.floor(d/1000);
+        document.getElementById('t-d').firstChild.nodeValue=pad(Math.floor(s/86400));
+        document.getElementById('t-h').firstChild.nodeValue=pad(Math.floor(s%86400/3600));
+        document.getElementById('t-m').firstChild.nodeValue=pad(Math.floor(s%3600/60));
+        document.getElementById('t-s').firstChild.nodeValue=pad(s%60);
+      };
+      tick(); setInterval(tick,1000);
+    }
+  }
+
+  /* barra fija: aparece recién cuando se llega a la oferta (no hay botones de compra antes) */
+  var stk=document.getElementById('stk');
+  var oferta=document.getElementById('oferta');
+  var onScroll=function(){ stk.classList.toggle('on', oferta.getBoundingClientRect().top < window.innerHeight*0.85); };
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>

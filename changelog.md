@@ -1,5 +1,9 @@
 ## 2026-12-20
 **Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/2026-12-20-landing-juguetes-de-papel-v6-resenas-visibles.txt`: reseñas provisorias visibles, sin etiqueta «de prueba» y `EDIT=false`, por pedido del usuario, que las reemplaza a mano por reseñas reales. Pendiente (del usuario): cambiar las 6 reseñas antes de publicar o correr anuncios; completar `[EMAIL DE SOPORTE]` y `[NOMBRE DE TU MARCA]`.
+
+## 2026-12-20
+**Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/2026-12-20-landing-juguetes-de-papel-v5-tamano-img-y-hero-movil.txt`: `width` y `height` en las 21 imágenes (proporciones reales) y, en móvil (<720 px), la imagen principal del hero se ve justo debajo del título; en escritorio no cambia. También: anuncios de Meta H01–H07 en `CREATIVOS/entregas/2026-12-20/juguetes-de-papel/` (historial y ángulo `AUT` en la skill `ad-builder`). Pendiente: el usuario sube las imágenes en WebP al servidor y actualiza los `src`.
 
 ## 2026-12-20
