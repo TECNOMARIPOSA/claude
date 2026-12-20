@@ -1,5 +1,9 @@
 ## 2026-12-20
 **Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/2026-12-20-landing-juguetes-de-papel-v7-marca-mundo-papel.txt`: marca «Mundo Papel» en el pie. Pendiente: verificar dominio, redes e INPI; completar `[EMAIL DE SOPORTE]`.
+
+## 2026-12-20
+**Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/2026-12-20-landing-juguetes-de-papel-v6-resenas-visibles.txt`: reseñas provisorias visibles, sin etiqueta «de prueba» y `EDIT=false`, por pedido del usuario, que las reemplaza a mano por reseñas reales. Pendiente (del usuario): cambiar las 6 reseñas antes de publicar o correr anuncios; completar `[EMAIL DE SOPORTE]` y `[NOMBRE DE TU MARCA]`.
 
 ## 2026-12-20
