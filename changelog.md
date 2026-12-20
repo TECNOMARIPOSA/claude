@@ -1,5 +1,9 @@
 ## 2026-12-20
 **Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/2026-12-20-landing-juguetes-de-papel-v5-tamano-img-y-hero-movil.txt`: `width` y `height` en las 21 imágenes (proporciones reales) y, en móvil (<720 px), la imagen principal del hero se ve justo debajo del título; en escritorio no cambia. También: anuncios de Meta H01–H07 en `CREATIVOS/entregas/2026-12-20/juguetes-de-papel/` (historial y ángulo `AUT` en la skill `ad-builder`). Pendiente: el usuario sube las imágenes en WebP al servidor y actualiza los `src`.
+
+## 2026-12-20
+**Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/2026-12-20-landing-juguetes-de-papel-v4-resenas-de-prueba.txt`: 6 reseñas de prueba (inventadas, nombres argentinos) para completar la página, con `data-demo` y etiqueta «DE PRUEBA»; el script las elimina con EDIT=false. Precio pasa a 11.990 (configurar en Impultienda). Pendiente: reemplazar por reseñas reales antes de publicar.
 
 ## 2026-12-20
