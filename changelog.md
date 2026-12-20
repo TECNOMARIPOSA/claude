@@ -1,4 +1,8 @@
 ## 2026-12-20
+**Procesado:** ninguno de RAW/ (trabajo de producción)
+**Cambios:** bonos del usuario traducidos al español en OUTPUTS/juguetes-de-papel/bonos-es/ (Taller_creativo_bono_ES.pdf, Actividades_de_coordinacion_motora_ES.pdf). El usuario declara ser la autora; se eliminó la página «Sobre la autora» del segundo; BNCC adaptado a «currículo escolar»; firma «profesora Katiane» conservada traducida; texto portugués dentro de una imagen (p.12 del Taller) sin tocar.
+
+## 2026-12-20
 **Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/personajes/pirata-plantilla-higgsfield.png`: hoja con la plantilla plana del pirata generada con Higgsfield (gpt_image_2, calidad baja, 3:4, 880 × 1168 px, 0,5 créditos). Es un dibujo sin medidas reales; el molde medido sigue siendo `Pirata_molde.pdf`.
 
