@@ -1,4 +1,8 @@
 ## 2026-12-20
+**Procesado:** nada de RAW/. Cuatro PDF subidos por el usuario (Papá Noel, Árbol de Navidad, Adornos de Navidad, Polo Norte), plantillas de «PaperToys.com», que el usuario dice que es su sitio.
+**Cambios:** `OUTPUTS/juguetes-de-papel/pdfs-navidad/`: textos en español, sin web ni ©, Papá Noel y árbol coloreados, Polo Norte y adornos recoloreados (rojo→azul, verde→turquesa). Quedan en inglés las marcas grises «fold/roll» del Polo Norte (con leyenda en la hoja) y las fotos. Los PDF quedan como imagen (ya no vectorial). Pendiente: revisión del usuario.
+
+## 2026-12-20
 **Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/2026-12-20-landing-juguetes-de-papel-v9-sin-cupon.txt` (y `.html`): se quita el cartel de cupón de la v8 por pedido del usuario.
 
