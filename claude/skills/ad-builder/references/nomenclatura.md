@@ -51,6 +51,7 @@ Salen de `WIKI/angulos-publicitarios.md` y de los nichos que corre la operación
 | `DIR` | Venta directa / oferta | Precio, garantía, bonus. El 3er concepto típico de la CBO |
 | `REG` | Regalo / momento compartido | «Un regalo que no termine guardado en un cajón» |
 | `CAL` | Calma / bienestar emocional | «Dale un respiro a tu mente pintando» (sin promesa médica) |
+| `AUT` | Autonomía / orgullo del logro | «¡Lo armaron ellos solos!» — el chico crea sin ayuda |
 
 Un ángulo nuevo que no entre en la tabla **se agrega acá con su código** antes de producir, no
 después.

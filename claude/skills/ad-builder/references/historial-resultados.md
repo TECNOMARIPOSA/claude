@@ -199,3 +199,18 @@ Conclusión provisoria: el anuncio sí trae tráfico que llega al pago (6 inicio
 - 25/11: tres textos modelados desde el anuncio de video de CasaFeliz (punch needle, 64 s, ángulo ECO + SIM con historia de pedidos). Se tomó la estructura y se cambió ángulo, protagonista, prueba y cierre. Archivos en `CREATIVOS/entregas/2026-11-25/ARG-brillo-propio/`; audio transcripto en `CREATIVOS/swipe/`. Falta asignar IDs completos cuando haya creativo (imagen o video).
 
 **Sin atribuir:** —
+
+## (dashboard por definir) · Juguetes de papel 3D (2000+)
+
+- **Dashboard:** — · TZ —
+- **Ticket front:** 11.990 (ARS, plataforma Impultienda) · **AOV real (UTMify):** — · **CPA medio:** — · **CPA break-even:** —
+- **Idioma / mercado:** español rioplatense (Argentina)
+- **Compliance:** producto infantil. Sin precio en la imagen (pedido del usuario). Sin promesas médicas: los beneficios son de actividad («estimula», «mejora el enfoque») y conviene suavizarlos si Meta rechaza. Sin personajes ni marcas registradas en las figuras.
+
+| Fecha | ID | Ángulo | NC | Formato | Hook (resumen) | Spend | Ventas | CPA | ROAS | CTR | Hook rate | Veredicto |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 20/12 | AUT-N3_IMG_H01_v1 | Autonomía | N3 | IMG 4:5 | «¡Lo armaron ellos solos!» — niño con dragón de papel | — | — | — | — | — | — | ⏳ sin correr |
+| 20/12 | AUT-N3_IMG_H02_v1 | Autonomía | N3 | IMG 4:5 | Igual, versión niña | — | — | — | — | — | — | ⏳ sin correr |
+
+**Aprendido:**
+- 20/12: ambos desciende de un anuncio ganador de otra marca en inglés («They Built It Themselves!»), recreado desde cero (no editado) en español, con otra paleta, otros niños y otras figuras. Pendiente: no hay datos propios todavía; la fila queda ⏳. Defecto conocido: el botón «¡Lo quiero ahora!» cae en el ~84–90 % de altura, dentro de la zona insegura inferior de Meta (22 %). Si la plataforma lo tapa con su propio botón, subir el cartel.
