@@ -1,5 +1,9 @@
 ## 2026-12-20
 **Procesado:** nada de RAW/.
+**Cambios:** `Reno_molde_v2_base.pdf`: el dibujo «Así queda terminado» ahora está en vista 3/4 con el mismo encuadre que el de la base del usuario (cuerpo con manchas, cuello, cabeza, patas en V y pezuñas negras), con collar rojo, cascabel, astas y nariz roja propios.
+
+## 2026-12-20
+**Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/Reno_molde_v2_base.pdf` (A4, 1 pág.): mismo trazado, medidas, patas, envolvente y pestañas numeradas 1–12 de la base del usuario (`Personaje_Bambi.pdf`), redibujado en vectores; cara, orejas y título propios (no se copian el personaje ni la marca/web de la base); se agregan collar rojo con cascabel, astas y dibujo del terminado. Sustituye al `Reno_molde.pdf` anterior (geometría propia).
 
 ## 2026-12-20
