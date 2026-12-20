@@ -1,5 +1,9 @@
 ## 2026-12-20
 **Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/2026-12-20-landing-juguetes-de-papel-v9-sin-cupon.txt` (y `.html`): se quita el cartel de cupón de la v8 por pedido del usuario.
+
+## 2026-12-20
+**Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/2026-12-20-landing-juguetes-de-papel-v8-cupones-impultienda.txt` (y copia `.html`): cartel de cupón en la oferta (`data-cupon-show` / `data-cupon-code`), `{{currency}}` en el texto del paso de pago y comentario con la referencia de Impultienda (tokens, `/checkout`, `?cupon=`). Botones de compra ya apuntaban a `/checkout`.
 
 ## 2026-12-20
