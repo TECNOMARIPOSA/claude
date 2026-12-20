@@ -1,5 +1,9 @@
 ## 2026-12-20
 **Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/personajes/pirata-imagen-higgsfield.png`: imagen del pirata armado y su plantilla, generada con Higgsfield (nano_banana, 1 crédito, 1:1).
+
+## 2026-12-20
+**Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/personajes/`: 6 moldes de personajes de la imagen del usuario (Rey, Pirata, Hada, Niño, Niña, Caballero), 3 págs. cada uno (cabeza 5 cm, cuerpo 3,6 × 2,8 × 4,4, brazos, piernas y accesorios: corona, sombrero con calavera, corona de flores y alas, mochila, colitas, casco/escudo/espada/penacho) con dibujo «Así queda terminado». Construcción propia; no probados en papel.
 
 ## 2026-12-20
