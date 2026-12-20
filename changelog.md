@@ -1,3 +1,7 @@
+## 2026-12-20
+**Procesado:** nada de RAW/. Revisados los PDF de los bonos 2 y 3 (subidos por el usuario, en inglés).
+**Cambios:** `OUTPUTS/2026-12-20-landing-juguetes-de-papel-v3-imagenes-propias.txt` con todas las imágenes nuevas insertadas (generadas con Higgsfield; carpetas `juguetes-de-papel/tarjetas/`, `desafio/`, `bonos/`, más hero, promo y creaciones). Tarjeta 05 pasa a «Robots»; texto de Navidad ahora dentro de la imagen; bono 1 pasa a «páginas» (sin «libros»); bono 2 y 3 reescritos según los PDF. Pendientes: traducir los PDF de los bonos y confirmar licencia de reventa (autoras ajenas); tarjeta 10 con criatura amarilla parecida a un personaje registrado (aceptada por el usuario); subir imágenes a Impultienda y reemplazar rutas; reseñas reales, marca y soporte; precio original.
+
 ## 2026-12-19
 **Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/2026-12-19-landing-juguetes-de-papel-v2-rediseno.txt` (rediseño de la landing con los 9 cambios pedidos; 2000+ juguetes, $11.900, débito/crédito/Mercado Pago) e imagen promo de Navidad `OUTPUTS/juguetes-de-papel/promo-navidad.jpg` (original PNG incluido). Pendientes: reemplazar imágenes de la página modelo (el hero dice «150+»), reseñas reales, marca y soporte, precio original en Impultienda.
