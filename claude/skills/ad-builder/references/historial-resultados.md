@@ -220,6 +220,8 @@ Conclusión provisoria: el anuncio sí trae tráfico que llega al pago (6 inicio
 | 20/12 | PSL-N3_IMG_H06_v2 | Problema–solución | N3 | IMG 4:5 | Igual que v1 cambiando «STEM» por «Ciencia y construcción» | — | — | — | — | — | — | ⏳ sin correr |
 | 20/12 | PSL-N3_IMG_H07_v1 | Problema–solución | N3 | IMG 4:5 | Igual que H06 v2 con papá e hijo, figuras: auto, robot, cohete, castillo | — | — | — | — | — | — | ⏳ sin correr |
 | 20/12 | REG-N3_IMG_H08_v1 | Regalo / momento compartido | N3 | IMG 4:5 | «¡Un regalo que arman ellos solos!» — niño con Papá Noel de papel, vigente hasta el 25/12 | — | — | — | — | — | — | ⏳ sin correr |
+| 20/12 | AUT-N3_TUT_H09_v1 | Autonomía | N3 | TUT 4:5 | «¡Que construya su propio mundo!» — pasos 1-2-3 con hoja → dinosaurio | — | — | — | — | — | — | ⏳ sin correr |
+| 20/12 | REG-N3_IMG_H10_v1 | Regalo (económico) | N3 | IMG 4:5 | «El regalo de Navidad que no cuesta una fortuna» — niña con reno de papel | — | — | — | — | — | — | ⏳ sin correr |
 
 **Aprendido:**
 - 20/12: ambos desciende de un anuncio ganador de otra marca en inglés («They Built It Themselves!»), recreado desde cero (no editado) en español, con otra paleta, otros niños y otras figuras. Pendiente: no hay datos propios todavía; la fila queda ⏳. Defecto conocido: el botón «¡Lo quiero ahora!» cae en el ~84–90 % de altura, dentro de la zona insegura inferior de Meta (22 %). Si la plataforma lo tapa con su propio botón, subir el cartel.
