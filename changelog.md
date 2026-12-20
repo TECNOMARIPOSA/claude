@@ -1,4 +1,8 @@
 ## 2026-12-20
+**Procesado:** nada de RAW/. El usuario aclara que «Bambi» es como llaman a los ciervos en su país y que supercoloring.com es su página y el diseño es suyo; se toma su palabra y se edita el PDF directamente.
+**Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/Reno_desde_tu_base.pdf` (A4, 1 pág., raster 150 ppi): se borraron título, subtítulo y web; se agregó collar rojo con cascabel en la tira del cuello y en el dibujo terminado, nariz roja (cabeza y dibujo terminado) y astas (2 piezas con pestaña + astas en el dibujo). Se conservaron los números de las pestañas (1 a 12). Sustituye en uso a `Reno_molde_v2_base.pdf`.
+
+## 2026-12-20
 **Procesado:** nada de RAW/. Se vuelve a subir `Personaje_Bambi.pdf` (hoja de supercoloring.com con el personaje Bambi); el usuario dice que el diseño es suyo y pide editarla quitando textos. No se edita ese PDF: lleva la marca de otro sitio y un personaje de Disney.
 **Cambios:** `Reno_molde_v2_base.pdf`: nariz roja también en la máscara de la cabeza (antes negra; solo era roja en el dibujo terminado).
 
