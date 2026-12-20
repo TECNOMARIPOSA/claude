@@ -1,4 +1,8 @@
 ## 2026-12-20
+**Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/Reno_molde_v2_base.pdf` (A4, 1 pág.): mismo trazado, medidas, patas, envolvente y pestañas numeradas 1–12 de la base del usuario (`Personaje_Bambi.pdf`), redibujado en vectores; cara, orejas y título propios (no se copian el personaje ni la marca/web de la base); se agregan collar rojo con cascabel, astas y dibujo del terminado. Sustituye al `Reno_molde.pdf` anterior (geometría propia).
+
+## 2026-12-20
 **Procesado:** nada de RAW/. `Personaje_Bambi.pdf` (plantilla de supercoloring.com del personaje Bambi, con web y marca de terceros) usada solo como guía del sistema constructivo (cabeza tipo máscara, lomo con patas plegadas, envolvente numerada); no se copió su dibujo ni el personaje.
 **Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/Reno_molde.pdf` (A4, 2 págs.): reno original con cabeza-máscara, orejas, astas, cola, lomo con 4 patas, envolvente con pestañas numeradas 3–12 y dibujo «Así queda terminado». Pendiente: muñeco de nieve y poste del Polo Norte.
 
