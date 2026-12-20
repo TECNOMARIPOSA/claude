@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es" translate="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Invitación coquette 15 años · bola de boliche</title>
+<meta name="theme-color" content="#FFF7F4">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFF7F4;--bg2:#FBE3E9;--tinta:#4A2430;--suave:#7E5562;--rosa:#F3B6C6;--rosa2:#D9819B;--puro:#B5536E;--oscuro:#3A1C26;
+  --f-display:'Cormorant Garamond',Georgia,serif;--f-script:'Parisienne',cursive;--f-body:'Jost',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);--rebote:cubic-bezier(.34,1.56,.64,1);
+  --patron:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='70' height='70'%3E%3Cg fill='%23D9819B' opacity='.14'%3E%3Cpath d='M18 26c0 0-8-5-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 5-8 10-8 10z'/%3E%3Ccircle cx='52' cy='52' r='3'/%3E%3Ccircle cx='60' cy='46' r='2'/%3E%3Ccircle cx='44' cy='58' r='2'/%3E%3C/g%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--f-body);color:var(--tinta);background:var(--bg2) var(--patron);line-height:1.6;overflow-x:hidden;min-height:100vh}
+body.cerrado{overflow:hidden;height:100vh}
+button{font:inherit;color:inherit}
+
+/* ---------- PORTADA CON BOLA ---------- */
+#portada{position:fixed;inset:0;z-index:300;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:28px 20px;overflow:hidden;
+  background:var(--bg2) var(--patron);transition:opacity .9s var(--ease),visibility .9s}
+#portada::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(255,255,255,.4),transparent 60%),radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.2));pointer-events:none}
+#portada.fuera{opacity:0;visibility:hidden;pointer-events:none}
+.para{position:relative;text-align:center;margin-bottom:14px}
+.para small{display:block;font-size:.7rem;letter-spacing:.32em;text-transform:uppercase;color:var(--suave);font-weight:600}
+.para b{font-family:var(--f-script);font-weight:400;font-size:clamp(2.8rem,14vw,3.6rem);color:var(--puro);line-height:1.2}
+
+.pista{position:relative;margin-top:26px;letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;font-weight:600;color:var(--suave)}
+.escena{position:relative;width:min(64vw,250px);aspect-ratio:1;display:grid;place-items:center}
+.sombra{position:absolute;left:12%;right:12%;bottom:-6%;height:12%;border-radius:50%;background:radial-gradient(ellipse,rgba(58,28,38,.38),transparent 70%);transition:transform .5s var(--ease)}
+.bola{position:relative;width:100%;height:100%;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:50%;
+  animation:flota 3.2s ease-in-out infinite}
+@keyframes flota{50%{transform:translateY(-8px)}}
+.bola::after{content:'';position:absolute;inset:-12px;border-radius:50%;border:2px solid var(--puro);animation:latido 2.2s ease-out infinite;pointer-events:none}
+@keyframes latido{from{transform:scale(.88);opacity:.8}to{transform:scale(1.18);opacity:0}}
+.esfera{position:absolute;inset:0;border-radius:50%;overflow:hidden;
+  background:radial-gradient(circle at 50% 50%,#E58AA6 0,#C7456F 55%,#8E2447 100%);
+  box-shadow:0 26px 50px rgba(58,28,38,.35),inset -14px -18px 34px rgba(40,5,20,.55)}
+/* capa que gira (veteado + agujeros) */
+.giro{position:absolute;inset:-30%;transform:rotate(0deg);will-change:transform}
+.giro svg{width:100%;height:100%}
+/* luces fijas encima: dan volumen mientras la capa gira */
+.brillo{position:absolute;inset:0;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle at 32% 26%,rgba(255,255,255,.85) 0,rgba(255,255,255,.25) 12%,transparent 30%),
+             radial-gradient(circle at 70% 80%,rgba(255,200,220,.25),transparent 40%)}
+.bola.gira .giro{animation:girar 1.7s cubic-bezier(.25,.8,.25,1) forwards}
+.bola.gira{animation:rebota 1.7s ease-out forwards}
+.bola.gira::after{display:none}
+@keyframes girar{to{transform:rotate(1080deg)}}
+@keyframes rebota{0%{transform:scale(1) translateY(0)}18%{transform:scale(.94,.9) translateY(6px)}40%{transform:scale(1.05) translateY(-22px)}70%{transform:scale(1) translateY(0)}85%{transform:scale(1.02) translateY(-5px)}100%{transform:scale(1)}}
+#portada.abriendo .bola{animation:sale .9s .75s var(--ease) forwards}
+@keyframes sale{to{transform:scale(2.6);opacity:0}}
+
+/* ---------- INVITACIÓN ---------- */
+.lienzo{max-width:520px;margin:0 auto;background:var(--bg);box-shadow:0 0 60px rgba(0,0,0,.18)}
+.sec{padding:44px 24px;text-align:center;position:relative}
+[data-rev]{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s var(--ease);transition-delay:calc(var(--i,0)*100ms)}
+.visto [data-rev]{opacity:1;transform:none}
+.rot{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--puro);font-weight:600;margin-bottom:6px}
+.rot span{color:var(--rosa2)}
+.tit{font-family:var(--f-display);font-weight:600;font-size:clamp(1.9rem,8.6vw,2.4rem);line-height:1.15;margin-bottom:18px}
+.cabeza{padding-top:46px;background:linear-gradient(var(--bg2),var(--bg))}
+.dibujo-btn{display:block;width:100%;max-width:300px;margin:8px auto 0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.dibujo-btn.brinca svg{animation:brinca .8s var(--rebote)}
+.dibujo-btn svg{width:100%;height:auto;overflow:visible}
+@keyframes brinca{30%{transform:translateY(-16px) scale(1.04) rotate(-2deg)}60%{transform:translateY(2px) rotate(1deg)}}
+.pista-d{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--suave);margin-top:4px}
+.nombre{font-family:var(--f-script);font-weight:400;font-size:clamp(3.2rem,16vw,4.2rem);line-height:1.15;color:var(--puro);margin-top:10px}
+.edad{font-family:var(--f-display);font-size:1.6rem;font-weight:500}
+.txt{color:var(--suave);max-width:360px;margin:16px auto 0}
+.fecha{display:inline-flex;align-items:center;gap:14px;margin-top:22px;font-family:var(--f-display)}
+.fecha b{font-size:3.6rem;line-height:1;font-weight:600;color:var(--puro)}
+.fecha .l{font-family:var(--f-body);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;text-align:left;line-height:1.5}
+.hora{margin-top:8px;font-weight:600;letter-spacing:.2em;color:var(--suave)}
+.numg{position:absolute;right:16px;top:8px;font-family:var(--f-display);font-size:5.5rem;line-height:1;color:var(--rosa);opacity:.3;pointer-events:none}
+.cuenta{display:flex;justify-content:center;gap:10px}
+.cuenta div{flex:1;max-width:84px;padding:14px 4px;background:var(--bg2);border-radius:18px}
+.cuenta b{display:block;font-family:var(--f-display);font-size:2rem;line-height:1.1;color:var(--puro)}
+.cuenta small{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--suave)}
+.tarjetita{background:#fff;border-radius:22px;padding:24px 20px;box-shadow:0 10px 30px rgba(181,83,110,.12);margin:0 auto 16px;max-width:380px}
+.tarjetita h3{font-family:var(--f-display);font-size:1.5rem}
+.tarjetita .h{color:var(--puro);font-weight:600;margin:2px 0 6px}
+.tarjetita p{color:var(--suave);white-space:pre-line;font-size:.95rem}
+.ic{font-size:1.8rem;margin-bottom:4px}
+.btn{display:inline-block;margin-top:14px;padding:12px 26px;border-radius:99px;background:var(--tinta);color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;letter-spacing:.04em}
+.prog{list-style:none;position:relative;max-width:300px;margin:0 auto;text-align:left}
+.prog::before{content:'';position:absolute;left:11px;top:8px;bottom:8px;border-left:2px dashed var(--rosa)}
+.prog li{position:relative;padding:8px 0 8px 40px;opacity:0;transform:translateX(-10px);transition:.6s var(--ease)}
+.visto .prog li{opacity:1;transform:none}
+.prog li::before{content:'';position:absolute;left:3px;top:15px;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#F4EEE6 60%,#CFC3B5)}
+.prog .h{display:block;font-weight:600;color:var(--puro);font-size:.85rem;letter-spacing:.1em}
+.prog .q{font-family:var(--f-display);font-size:1.4rem}
+.familia{font-family:var(--f-script);font-size:2rem;color:var(--puro);white-space:pre-line;line-height:1.4}
+.rsvp{margin:0 20px;padding:36px 20px;background:var(--bg2);border-radius:28px;border:2px dashed var(--rosa2)}
+.nota{color:var(--suave);font-size:.92rem}
+.pie{padding:44px 24px 60px;text-align:center;color:var(--suave);white-space:pre-line}
+.pie .p{font-family:var(--f-script);font-size:1.5rem;color:var(--puro);white-space:pre-line;margin-top:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}[data-rev],.prog li{opacity:1;transform:none}}
+</style>
+</head>
+<body class="cerrado">
+
+<!-- ===== Defs compartidos (perla) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <radialGradient id="perla" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#F4EEE6"/><stop offset="1" stop-color="#CFC3B5"/></radialGradient>
+  <symbol id="mono" viewBox="0 0 220 120">
+    <path d="M104 46C96 74 84 96 76 114L90 110 96 122C102 99 108 74 112 48Z" fill="#D9819B" transform="translate(-0 -4)"/>
+    <path d="M116 46C124 74 136 96 144 114L130 110 124 122C118 99 112 74 108 48Z" fill="#D9819B" transform="translate(0 -4)"/>
+    <path d="M106 44C78 6 44 20 48 46 52 70 82 62 106 48Z" fill="#F3B6C6"/>
+    <path d="M114 44C142 6 176 20 172 46 168 70 138 62 114 48Z" fill="#F3B6C6"/>
+    <path d="M100 42C80 22 62 26 59 42M120 42C140 22 158 26 161 42" stroke="#FBDDE5" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="110" cy="46" rx="11" ry="13" fill="#D9819B"/><circle cx="110" cy="46" r="5.5" fill="url(#perla)"/>
+  </symbol>
+</defs></svg>
+
+<div id="portada">
+  <div class="para"><small>Una invitación muy especial para ti</small><b>Isabella</b></div>
+  <div class="escena">
+    <div class="sombra" id="sombra"></div>
+    <button class="bola" id="bola" aria-label="Toca la bola para abrir la invitación">
+      <div class="esfera">
+        <div class="giro">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <!-- veteado rosa -->
+            <path d="M0 70C50 40 90 110 200 60" stroke="#F3B6C6" stroke-opacity=".5" stroke-width="14" fill="none"/>
+            <path d="M0 140C60 100 120 180 200 120" stroke="#8E2447" stroke-opacity=".45" stroke-width="16" fill="none"/>
+            <path d="M20 0C60 60 30 120 80 200" stroke="#FBDDE5" stroke-opacity=".28" stroke-width="10" fill="none"/>
+            <!-- moñito grabado -->
+            <g transform="translate(138 52) scale(.34)" opacity=".9"><use href="#mono" x="-110" y="-60" width="220" height="120"/></g>
+            <!-- agujeros -->
+            <g fill="#2a0b17"><circle cx="82" cy="78" r="9"/><circle cx="108" cy="72" r="9"/><circle cx="96" cy="104" r="11"/></g>
+            <g fill="none" stroke="#000" stroke-opacity=".35" stroke-width="2"><circle cx="82" cy="78" r="9"/><circle cx="108" cy="72" r="9"/><circle cx="96" cy="104" r="11"/></g>
+            <g fill="#FBDDE5" opacity=".5"><circle cx="150" cy="130" r="2.4"/><circle cx="158" cy="122" r="1.8"/><circle cx="52" cy="140" r="2.2"/><circle cx="46" cy="52" r="1.8"/></g>
+          </svg>
+        </div>
+        <div class="brillo"></div>
+      </div>
+    </button>
+  </div>
+  <div class="pista">Toca la bola para abrir</div>
+</div>
+
+<div class="lienzo">
+  <header class="sec cabeza">
+    <div class="rot" data-rev style="--i:0">Te invito a celebrar</div>
+    <button class="dibujo-btn" id="tocaDibujo" data-rev style="--i:1" aria-label="Toca el moño">
+      <svg viewBox="0 0 320 240" aria-hidden="true">
+        <rect x="6" y="6" width="308" height="228" rx="26" fill="#FFF7F4" stroke="#FBDDE5" stroke-width="2"/>
+        <g fill="#FBDDE5"><circle cx="16" cy="20" r="12"/><circle cx="40" cy="14" r="12"/><circle cx="64" cy="12" r="12"/><circle cx="88" cy="12" r="12"/><circle cx="112" cy="12" r="12"/><circle cx="136" cy="12" r="12"/><circle cx="160" cy="12" r="12"/><circle cx="184" cy="12" r="12"/><circle cx="208" cy="12" r="12"/><circle cx="232" cy="12" r="12"/><circle cx="256" cy="12" r="12"/><circle cx="280" cy="14" r="12"/><circle cx="304" cy="20" r="12"/></g>
+        <path id="collar" d="M30 58Q160 158 290 58" fill="none"/>
+        <g id="perlas"></g>
+        <path d="M160 210C160 210 110 182 110 150C110 134 122 124 136 124C147 124 155 130 160 140C165 130 173 124 184 124C198 124 210 134 210 150C210 182 160 210 160 210Z" fill="#F3B6C6"/>
+        <path d="M160 202C160 202 120 180 120 152C120 140 129 132 139 132" stroke="#FBDDE5" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <g><path d="M46 172C52 150 64 140 78 136M62 176C64 156 70 146 78 136" stroke="#6E8B4E" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M78 136C86 128 96 130 98 136C90 140 84 140 78 136Z" fill="#6E8B4E"/><circle cx="44" cy="180" r="11" fill="#C7354F"/><circle cx="62" cy="184" r="11" fill="#C7354F"/><circle cx="40" cy="176" r="3" fill="#fff" opacity=".6"/><circle cx="58" cy="180" r="3" fill="#fff" opacity=".6"/></g>
+        <g fill="#D9819B"><path d="M262 174c0 0-14-8-14-17a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 9-14 17-14 17z"/><path d="M286 140c0 0-8-5-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 5-8 10-8 10z" opacity=".7"/></g>
+        <use href="#mono" x="50" y="82" width="220" height="120"/>
+      </svg>
+    </button>
+    <div class="pista-d" data-rev style="--i:1">Toca el moño</div>
+    <h1 class="nombre" data-rev style="--i:2">Isabella</h1>
+    <div class="edad" data-rev style="--i:3">Mis XV</div>
+    <p class="txt" data-rev style="--i:4">Moños, perlas y mucho rosa: quiero que estés conmigo en esta noche tan soñada.</p>
+    <div class="fecha" data-rev style="--i:5"><span class="l">Jueves</span><b>18</b><span class="l">Febrero<br>2027</span></div>
+    <div class="hora" data-rev style="--i:6">7:00 PM</div>
+  </header>
+
+  <section class="sec">
+    <span class="numg">01</span><div class="rot" data-rev><span>01</span> · Cuenta regresiva</div>
+    <h2 class="tit" data-rev style="--i:1">Falta muy poquito</h2>
+    <div class="cuenta" data-rev style="--i:2">
+      <div><b id="cd">00</b><small>días</small></div><div><b id="ch">00</b><small>horas</small></div>
+      <div><b id="cm">00</b><small>min</small></div><div><b id="cs">00</b><small>seg</small></div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:20px">
+    <span class="numg">02</span><div class="rot" data-rev><span>02</span> · Cuándo y dónde</div>
+    <h2 class="tit" data-rev style="--i:1">Te espero aquí</h2>
+    <div class="tarjetita" data-rev style="--i:2"><div class="ic">🎀</div><h3>La fiesta</h3><div class="h">7:00 PM</div>
+      <p>Salón Rosé
+Calle 93 # 11-40 · Bogotá</p>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n%20Ros%C3%A9%20Calle%2093%20%2311-40%20Bogot%C3%A1">Cómo llegar</a></div>
+  </section>
+
+  <section class="sec" style="padding-top:20px">
+    <span class="numg">03</span><div class="rot" data-rev><span>03</span> · Programa</div>
+    <h2 class="tit" data-rev style="--i:1">Así será mi noche</h2>
+    <ul class="prog">
+      <li><span class="h">7:00 PM</span><span class="q">Recepción</span></li>
+      <li style="transition-delay:.15s"><span class="h">8:00 PM</span><span class="q">Vals</span></li>
+      <li style="transition-delay:.3s"><span class="h">9:00 PM</span><span class="q">Cena</span></li>
+      <li style="transition-delay:.45s"><span class="h">10:00 PM</span><span class="q">¡A bailar!</span></li>
+    </ul>
+  </section>
+
+  <section class="sec" style="padding-top:20px">
+    <span class="numg">04</span><div class="rot" data-rev><span>04</span> · Con mis papás</div>
+    <p class="familia" data-rev style="--i:1">Carolina Gómez
+Andrés Ruiz</p>
+  </section>
+
+  <section class="sec" style="padding-top:20px">
+    <span class="numg">05</span><div class="rot" data-rev><span>05</span> · Para tener en cuenta</div>
+    <div class="tarjetita" data-rev style="--i:1"><div class="ic">👗</div><h3>Vestuario</h3><div class="h">Elegante · toques de rosa</div></div>
+    <div class="tarjetita" data-rev style="--i:2"><div class="ic">💌</div><h3>Regalos</h3><p>Lo más importante es tu presencia. Si deseas darme un detalle, lluvia de sobres.</p></div>
+  </section>
+
+  <section class="sec" style="padding:30px 0">
+    <div class="rsvp" data-rev>
+      <div class="rot">Confirma</div>
+      <h2 class="tit">¿Me acompañas?</h2>
+      <p class="nota">Por favor responde antes del 11 de febrero.</p>
+      <a class="btn" target="_blank" rel="noopener" href="https://wa.me/573000000000?text=%C2%A1Hola%21%20Confirmo%20mi%20asistencia%20a%20la%20celebraci%C3%B3n%20de%20Isabella">Confirmar asistencia</a>
+    </div>
+  </section>
+
+  <footer class="pie">
+    <svg width="90" height="50" viewBox="0 0 220 120" aria-hidden="true"><use href="#mono"/></svg>
+    <div class="p">Gracias por ser parte
+de mi noche más bonita.</div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  /* collar de perlas del dibujo */
+  var g=document.getElementById('perlas'),h='';
+  for(var i=0;i<24;i++){var t=i/23,x=30+260*t,y=58+(1-Math.pow(2*t-1,2))*50;h+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="5.2" fill="url(#perla)"/>';}
+  g.innerHTML=h;
+
+  /* portada: tocar la bola -> gira -> se abre la invitación */
+  var portada=document.getElementById('portada'),bola=document.getElementById('bola'),abierta=false;
+  function abrir(){
+    if(abierta)return; abierta=true;
+    bola.classList.add('gira');
+    document.getElementById('sombra').style.transform='scale(.7)';
+    setTimeout(function(){portada.classList.add('abriendo')},900);
+    setTimeout(function(){
+      portada.classList.add('fuera');document.body.classList.remove('cerrado');
+      document.querySelector('.lienzo').classList.add('visto');revelar();
+    },1800);
+  }
+  bola.addEventListener('click',abrir);
+
+  /* revelar al hacer scroll */
+  var obs=('IntersectionObserver' in window)&&new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visto');obs.unobserve(e.target)}})},{threshold:.15});
+  function revelar(){document.querySelectorAll('.sec').forEach(function(s){obs?obs.observe(s):s.classList.add('visto')})}
+  document.querySelectorAll('.sec').forEach(function(s){s.classList.add('visto-pend')});
+  /* .visto en la sección activa muestra sus [data-rev] */
+
+  /* moño que brinca */
+  var d=document.getElementById('tocaDibujo');
+  d.addEventListener('click',function(){d.classList.remove('brinca');void d.offsetWidth;d.classList.add('brinca')});
+
+  /* cuenta regresiva: 18 feb 2027, 7:00 PM hora local */
+  var objetivo=new Date(2027,1,18,19,0,0).getTime();
+  function pad(n){return String(n).padStart(2,'0')}
+  function tic(){
+    var f=objetivo-Date.now(),ids=['cd','ch','cm','cs'];
+    if(f<=0){ids.forEach(function(i){document.getElementById(i).textContent='00'});return}
+    var v=[Math.floor(f/864e5),Math.floor(f%864e5/36e5),Math.floor(f%36e5/6e4),Math.floor(f%6e4/1e3)];
+    ids.forEach(function(id,i){document.getElementById(id).textContent=pad(v[i])});
+  }
+  tic();setInterval(tic,1000);
+})();
+</script>
+</body>
+</html>
