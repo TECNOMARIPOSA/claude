@@ -1,5 +1,9 @@
 ## 2026-12-20
 **Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/Cajas_de_regalo_molde.pdf` (2 págs.): caja roja con cinta verde y caja verde con lunares blancos y cinta roja, cada una de 4,5 cm con lazo aparte y dibujo «Así queda terminado».
+
+## 2026-12-20
+**Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/juguetes-de-papel/moldes-navidad/Poste_Polo_Norte_molde.pdf` (2 págs.): poste 1,8 × 1,8 × 11 cm con rayas de bastón continuas, bolita dorada, base nevada 4,2 × 4,2 × 1,2 cm, cartel doble «POLO NORTE» con pestaña y dibujo «Así queda terminado». Con esto quedan los 5 moldes de Navidad (Papá Noel, árbol, reno, muñeco, poste). Pendiente: agregar el dibujo del terminado a Papá Noel y probar el armado en papel.
 
 ## 2026-12-20
