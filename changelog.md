@@ -1,4 +1,8 @@
 ## 2026-12-20
+**Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/2026-12-20-tarjeta-coquette-15-bola-de-boliche.html`: invitación digital estilo coquette (15 años, datos de ejemplo) recreada a partir de una muestra pública; la portada con sobre se cambió por una bola de boliche rosa que gira al tocarla y abre la invitación. Código propio, un solo archivo.
+
+## 2026-12-20
 **Procesado:** ninguno de RAW/ (trabajo de producción)
 **Cambios:** bonos del usuario traducidos al español en OUTPUTS/juguetes-de-papel/bonos-es/ (Taller_creativo_bono_ES.pdf, Actividades_de_coordinacion_motora_ES.pdf). El usuario declara ser la autora; se eliminó la página «Sobre la autora» del segundo; BNCC adaptado a «currículo escolar»; firma «profesora Katiane» conservada traducida; texto portugués dentro de una imagen (p.12 del Taller) sin tocar.
 
