@@ -1,3 +1,7 @@
+## 2026-12-21
+**Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/2026-12-21-landing-juguetes-de-papel-v10-liviana.html`: la landing publicada (imágenes WebP) con optimización tras PageSpeed móvil (rendimiento 89, SEO 58): precarga, `fetchpriority` y `preconnect` al CDN, fuentes con solo 5 pesos y sin bloquear el render, promo de Navidad en `lazy`, `decoding="async"`, barra fija con IntersectionObserver, `<main>`, contraste de botones, etiquetas y números. Sin cambios de texto ni de precios.
+
 ## 2026-12-20
 **Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/2026-12-20-tarjeta-coquette-15-bola-de-boliche.html`: invitación digital estilo coquette (15 años, datos de ejemplo) recreada a partir de una muestra pública; la portada con sobre se cambió por una bola de boliche rosa que gira al tocarla y abre la invitación. Código propio, un solo archivo.
