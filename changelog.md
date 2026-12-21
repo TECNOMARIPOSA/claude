@@ -1,6 +1,6 @@
 ## 2026-12-21
 **Procesado:** nada de RAW/.
-**Cambios:** `OUTPUTS/2026-12-21-landing-juguetes-de-papel-v10-liviana.html`: la landing publicada (imágenes WebP) con optimización tras PageSpeed móvil (rendimiento 89, SEO 58): precarga, `fetchpriority` y `preconnect` al CDN, fuentes con solo 5 pesos y sin bloquear el render, promo de Navidad en `lazy`, `decoding="async"`, barra fija con IntersectionObserver, `<main>`, contraste de botones, etiquetas y números. Sin cambios de texto ni de precios.
+**Cambios:** `OUTPUTS/2026-12-21-landing-juguetes-de-papel-v10-liviana.html`: la landing publicada (imágenes WebP) con optimización tras PageSpeed móvil (rendimiento 89, SEO 58): precarga, `fetchpriority` y `preconnect` al CDN, fuentes con solo 5 pesos y sin bloquear el render, promo de Navidad en `lazy`, `decoding="async"`, barra fija con IntersectionObserver, `<main>`, contraste de botones, etiquetas y números. Se devolvieron los colores originales (botones, etiquetas, números); correo de soporte completado; `hero-800.webp` (800×800, 120 KB) para reemplazar la imagen principal. Sin cambios de precios.
 
 ## 2026-12-20
 **Procesado:** nada de RAW/.

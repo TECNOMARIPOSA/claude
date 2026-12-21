@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;700;800&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;700;800&display=swap"></noscript>
 <style>
-:root{--kraft:#fffaf0;--kraft-2:#fff0c2;--pink-bg:#ffe6ee;--sun:#ffc531;--sun-deep:#f59e0b;--coral:#ff7a1a;--coral-deep:#e4560a;--pink:#ff5c8a;--pink-deep:#c2255c;--teal:#18b8aa;--teal-deep:#0a6b62;--teal-bg:#d9f6f2;--navy:#6b2d4d;--ink:#4a3038;--soft:#7a5d62;--line:#ffdcae;--red-bg:#ffe3df;--white:#fff;}
+:root{--kraft:#fffaf0;--kraft-2:#fff0c2;--pink-bg:#ffe6ee;--sun:#ffc531;--sun-deep:#f59e0b;--coral:#ff7a1a;--coral-deep:#e4560a;--pink:#ff5c8a;--pink-deep:#c2255c;--teal:#18b8aa;--teal-deep:#0b7f75;--teal-bg:#d9f6f2;--navy:#6b2d4d;--ink:#4a3038;--soft:#7a5d62;--line:#ffdcae;--red-bg:#ffe3df;--white:#fff;}
 *{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;}
 body{font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:var(--kraft);-webkit-font-smoothing:antialiased;line-height:1.6;padding-bottom:84px;}
@@ -44,9 +44,9 @@ h3{font-size:20px;}
 .urg{background:var(--sun);color:var(--navy);text-align:center;font-size:14px;padding:8px 12px;font-weight:800;display:none;}
 .urg.on{display:block;}
 /* botones (color más oscuro para que el texto blanco se lea bien) */
-.btn{display:inline-block;text-align:center;text-decoration:none;background:linear-gradient(135deg,#d9480f,#c2255c);color:#fff;font-family:'Fredoka',sans-serif;font-weight:700;font-size:19px;padding:15px 30px;border-radius:999px;box-shadow:0 8px 20px rgba(194,37,92,.35);text-shadow:0 1px 2px rgba(80,10,30,.3);transition:transform .15s;line-height:1.2;}
+.btn{display:inline-block;text-align:center;text-decoration:none;background:linear-gradient(135deg,#ff8a1f,#ff4d7a);color:#fff;font-family:'Fredoka',sans-serif;font-weight:700;font-size:19px;padding:15px 30px;border-radius:999px;box-shadow:0 8px 20px rgba(255,77,122,.35);text-shadow:0 1px 2px rgba(120,30,40,.25);transition:transform .15s;line-height:1.2;}
 .btn:hover{transform:translateY(-2px);}
-.btn small{display:block;font-family:'Nunito',sans-serif;font-size:12px;font-weight:700;opacity:1;margin-top:2px;text-shadow:none;}
+.btn small{display:block;font-family:'Nunito',sans-serif;font-size:12px;font-weight:700;opacity:.95;margin-top:2px;text-shadow:none;}
 .btn-block{display:block;width:100%;}
 /* placeholders de imagen */
 .ph{position:relative;border-radius:18px;overflow:hidden;background:repeating-linear-gradient(45deg,#fff1d6,#fff1d6 10px,#ffe2e9 10px,#ffe2e9 20px);border:2px dashed #f2b3c3;}
@@ -65,7 +65,7 @@ h3{font-size:20px;}
 .hero p.sub{margin:14px 0 18px;font-size:18px;}
 .hero ul{list-style:none;display:grid;gap:9px;margin-bottom:22px;}
 .hero li{padding-left:30px;position:relative;font-weight:700;}
-.hero li::before{content:"✓";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--teal-deep);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center;}
+.hero li::before{content:"✓";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--teal);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center;}
 .price-line{display:flex;align-items:baseline;gap:12px;justify-content:center;margin-bottom:12px;font-family:'Fredoka',sans-serif;}
 .price-line s{color:var(--soft);font-size:20px;}
 .price-line b{font-size:40px;color:var(--coral-deep);line-height:1;}
@@ -90,7 +90,7 @@ h3{font-size:20px;}
 .arr:hover{background:var(--pink-bg);}
 .arr.prev{left:-6px;}.arr.next{right:-6px;}
 .card-t{flex:0 0 74%;max-width:280px;scroll-snap-align:center;background:var(--white);border:2px solid var(--line);border-radius:20px;padding:12px;}
-.card-t .num{font-family:'Fredoka',sans-serif;font-weight:700;color:var(--pink-deep);font-size:15px;margin:10px 0 2px;}
+.card-t .num{font-family:'Fredoka',sans-serif;font-weight:700;color:var(--pink);font-size:15px;margin:10px 0 2px;}
 .card-t p{font-size:14px;color:var(--soft);margin-top:4px;}
 .card-t.more{background:var(--navy);border-color:var(--navy);display:flex;flex-direction:column;justify-content:center;text-align:center;}
 .card-t.more h3{color:#ffe9b0;font-size:26px;}.card-t.more p{color:#ffe3ec;}
@@ -118,11 +118,11 @@ h3{font-size:20px;}
 .st .n{flex:0 0 44px;height:44px;border-radius:50%;background:var(--sun);color:var(--navy);font-family:'Fredoka',sans-serif;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center;}
 .st p{color:var(--soft);font-size:15px;}
 .st .ic{position:relative;}
-.st .ic i{position:absolute;right:-6px;bottom:-6px;width:22px;height:22px;border-radius:50%;background:var(--pink-deep);color:#fff;font-style:normal;font-family:'Fredoka',sans-serif;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center;border:2px solid #fff;}
+.st .ic i{position:absolute;right:-6px;bottom:-6px;width:22px;height:22px;border-radius:50%;background:var(--pink);color:#fff;font-style:normal;font-family:'Fredoka',sans-serif;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center;border:2px solid #fff;}
 /* bonos */
 .bonuses{background:var(--pink-bg);}
 .bn{display:grid;gap:16px;background:var(--white);border:2px solid var(--line);border-radius:22px;padding:16px;margin-bottom:16px;}
-.bn .badge{display:inline-block;background:var(--pink-deep);color:#fff;font-weight:800;font-size:12px;border-radius:999px;padding:3px 12px;margin-bottom:6px;}
+.bn .badge{display:inline-block;background:var(--pink);color:#fff;font-weight:800;font-size:12px;border-radius:999px;padding:3px 12px;margin-bottom:6px;}
 .bn p{color:var(--soft);font-size:15px;margin-top:6px;}
 .bn .free{margin-top:10px;font-size:13px;padding:5px 12px;border-radius:999px;}
 /* reseñas */
@@ -162,7 +162,7 @@ h3{font-size:20px;}
 details{background:var(--white);border:2px solid var(--line);border-radius:16px;padding:14px 18px;}
 summary{cursor:pointer;font-weight:800;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:12px;}
 summary::-webkit-details-marker{display:none;}
-summary::after{content:"+";font-size:22px;line-height:1;color:var(--pink-deep);}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--pink);}
 details[open] summary::after{content:"–";}
 details p{margin-top:10px;color:var(--soft);font-size:15px;}
 /* final */
@@ -235,7 +235,7 @@ footer p+p{margin-top:6px;}
         </div>
       </div>
       <div>
-        <figure class="ph r-1x1" data-label="IMAGEN HERO · mockup del pack de juguetes de papel armados (1:1)"><img src="https://cdn.impultienda.ar/store-resources/dd16b5ff-f367-4b02-bdc1-09a1656c0ae3/1797740419539_imagen-hero.webp" width="1400" height="1400" alt="Juguetes de papel en 3D armados: animales, robots y autos" loading="eager" fetchpriority="high"></figure>
+        <figure class="ph r-1x1" data-label="IMAGEN HERO · mockup del pack de juguetes de papel armados (1:1)"><img src="https://cdn.impultienda.ar/store-resources/dd16b5ff-f367-4b02-bdc1-09a1656c0ae3/1797740419539_imagen-hero.webp" width="800" height="800" alt="Juguetes de papel en 3D armados: animales, robots y autos" loading="eager" fetchpriority="high"></figure>
         <!-- PROMO NAVIDAD: se oculta sola después del 25/12/2026 (ver script). v10: carga diferida porque no es lo primero que se ve -->
         <div class="promo" id="promo">
           <img src="https://sb.impultienda.ar/storage/v1/object/public/store-resources/dd16b5ff-f367-4b02-bdc1-09a1656c0ae3/inline/274ada17e005cd7ae084227083cfa786fb64789b5373bf918d6c7ed62e4fa7b0.jpg" width="1600" height="893" alt="Hasta el 25 de diciembre te llevas la colección de Navidad de regalo: Papá Noel, adornos y Polo Norte hechos con figuras de papel en 3D" loading="lazy" decoding="async">
@@ -408,7 +408,7 @@ footer p+p{margin-top:6px;}
         <div style="font-weight:800;font-size:13px;color:var(--coral-deep);">El precio especial termina en</div>
         <div class="timer"><div id="t-d">00<span>días</span></div><div id="t-h">00<span>horas</span></div><div id="t-m">00<span>min</span></div><div id="t-s">00<span>seg</span></div></div>
       </div>
-      <figure class="ph r-1x1" data-label="IMAGEN · oferta completa: pack + 3 bonos (1:1)" style="margin-bottom:18px;"><img src="https://cdn.impultienda.ar/store-resources/dd16b5ff-f367-4b02-bdc1-09a1656c0ae3/1797740419539_imagen-hero.webp" width="1400" height="1400" alt="Pack de más de 2000 juguetes de papel y los 3 bonos" loading="lazy" decoding="async"></figure>
+      <figure class="ph r-1x1" data-label="IMAGEN · oferta completa: pack + 3 bonos (1:1)" style="margin-bottom:18px;"><img src="https://cdn.impultienda.ar/store-resources/dd16b5ff-f367-4b02-bdc1-09a1656c0ae3/1797740419539_imagen-hero.webp" width="800" height="800" alt="Pack de más de 2000 juguetes de papel y los 3 bonos" loading="lazy" decoding="async"></figure>
       <div class="head">
         <div class="was"><s>$ 29.900</s></div>
         <div class="now">$ 11.990</div>
@@ -459,7 +459,7 @@ footer p+p{margin-top:6px;}
       <div class="big">🛡️</div>
       <h2 style="margin-bottom:6px;">Garantía de 7 días</h2>
       <span class="box box-t">Compra 100% sin riesgo</span>
-      <p>Si en 7 días sentís que el pack no era lo que necesitabas, escribinos a <span class="todo">[EMAIL DE SOPORTE]</span> y te devolvemos todo el dinero.</p>
+      <p>Si en 7 días sentís que el pack no era lo que necesitabas, escribinos a <a href="mailto:sistema.digital.app@gmail.com"><b>sistema.digital.app@gmail.com</b></a> y te devolvemos todo el dinero.</p>
     </div>
   </div>
 </section>
