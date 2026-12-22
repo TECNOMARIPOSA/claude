@@ -1,3 +1,7 @@
+## 2026-12-22
+**Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/2026-12-22-brief-order-bumps-juguetes-de-papel.md`: brief de order bumps con el CPA de equilibrio recalculado (dólar 1.900, venta neta $10.490 = 5,52 USD). Historial de la skill actualizado con ese equilibrio y con el resultado neto de la campaña del 19 al 22/12 (−1,26 USD, ROAS neto 0,95).
+
 ## 2026-12-21
 **Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/2026-12-21-landing-juguetes-de-papel-v10-liviana.html`: la landing publicada (imágenes WebP) con optimización tras PageSpeed móvil (rendimiento 89, SEO 58): precarga, `fetchpriority` y `preconnect` al CDN, fuentes con solo 5 pesos y sin bloquear el render, promo de Navidad en `lazy`, `decoding="async"`, barra fija con IntersectionObserver, `<main>`, contraste de botones, etiquetas y números. Se devolvieron los colores originales (botones, etiquetas, números); correo de soporte completado; `hero-800.webp` (800×800, 120 KB) para reemplazar la imagen principal. Sin cambios de precios.
