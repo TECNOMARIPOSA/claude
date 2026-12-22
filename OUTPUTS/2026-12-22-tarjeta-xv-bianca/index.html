@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#daa9a5">
+<title>Mis XV Bianca</title>
+<meta name="claude:search" content="Tarjeta digital de invitación a un cumpleaños de 15. Se abre un sobre plateado, se ingresa y se ven fecha, lugar, cuenta regresiva, regalos, trivia y confirmación de asistencia.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+:root{--rosa:#daa9a5;--rosa-osc:#b97f7b;--plata:#c4c6cb;--gris:#77777c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Montserrat,system-ui,sans-serif;background:#eee;color:var(--gris);text-align:center;text-transform:uppercase;font-size:14px;line-height:1.7}
+body.cerrado{overflow:hidden}
+h2{font-weight:400;font-size:21px;color:inherit;margin:8px 0}
+button,input,select{font:inherit;text-transform:inherit}
+
+/* ---------- SOBRE ---------- */
+#portada{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(#fff 45%,#f0eeee);transition:opacity .7s}
+#portada.fuera{opacity:0;pointer-events:none}
+.sobre{position:relative;width:min(320px,86vw);aspect-ratio:10/7;cursor:pointer;border:0;background:none;filter:drop-shadow(0 18px 22px #0003);transition:transform .8s}
+.abierto .sobre{transform:translateY(55px);cursor:default}
+.sobre>*{position:absolute}
+.fondo{inset:0;border-radius:8px;background:linear-gradient(150deg,#a9abb1,#d9dbe0 50%,#9d9fa6)}
+.solapa{left:0;right:0;top:0;height:58%;transform-origin:top;transition:transform .7s,z-index 0s .35s;z-index:5;background:linear-gradient(180deg,#e9ebee,#c3c5cb 55%,#94969e);clip-path:polygon(0 0,100% 0,50% 100%)}
+.abierto .solapa{transform:rotateX(180deg);z-index:1}
+.frente{inset:0;z-index:3;border-radius:8px;overflow:hidden}
+.frente i{position:absolute;inset:0}
+.frente i:nth-child(1){background:linear-gradient(90deg,#aeb0b6,#cfd1d6);clip-path:polygon(0 0,52% 52%,0 100%)}
+.frente i:nth-child(2){background:linear-gradient(270deg,#aeb0b6,#cfd1d6);clip-path:polygon(100% 0,48% 52%,100% 100%)}
+.frente i:nth-child(3){background:linear-gradient(0deg,#b7b9bf,#eceef1 60%,#c9cbd0);clip-path:polygon(0 100%,50% 44%,100% 100%)}
+.tarjeta{z-index:2;left:9%;right:9%;top:6%;height:84%;background:#fff;border-radius:4px;border:1px solid #e4e4e6;box-shadow:0 2px 10px #0002;display:flex;flex-direction:column;align-items:center;padding-top:7%;transition:transform 1s .6s}
+.abierto .tarjeta{transform:translateY(-68%)}
+.tarjeta small{letter-spacing:5px;font-size:15px;color:var(--rosa-osc)}
+.tarjeta b{font:400 46px/1.3 Parisienne,cursive;text-transform:none;color:var(--rosa-osc)}
+.sello{z-index:6;left:50%;top:58%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:47% 53% 50% 50%/52% 46% 54% 48%;background:radial-gradient(circle at 35% 30%,#efcbc8,var(--rosa) 55%,#c08b87);box-shadow:0 3px 7px #0004,inset 0 0 0 6px #ffffff30,inset 0 0 0 8px #0000000d;display:flex;align-items:center;justify-content:center;font:600 17px Montserrat,sans-serif;letter-spacing:1px;color:#fff;text-shadow:0 1px 2px #0004;transition:opacity .25s}
+.abierto .sello{opacity:0}
+.pie{height:96px;margin-top:26px;display:flex;flex-direction:column;align-items:center}
+.abierto .pie{margin-top:80px}
+.pie span{letter-spacing:2px;font-size:12px}
+#ingresar{display:none}
+.abierto .pie span{display:none}
+.abierto #ingresar{display:inline-block;animation:aparece .6s 1.3s both}
+@keyframes aparece{from{opacity:0;transform:translateY(8px)}}
+
+/* ---------- INVITACIÓN ---------- */
+main{max-width:430px;margin:0 auto;background:#fff;box-shadow:0 0 30px #0001}
+section{padding:58px 24px}
+.color{background:var(--rosa);color:#fff;margin:26px 0;text-shadow:0 0 1px #0002}
+main>.color:first-child{margin-top:0}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:var(--rosa) center/cover}
+.hero h1{font-weight:400;font-size:62px;line-height:1.15}
+.hero h1 b{font-weight:700}
+.hero h1 em{display:block;font:400 82px/1.1 Parisienne,cursive;text-transform:none}
+.reloj{display:flex;gap:14px;margin-top:30px}
+.reloj div{min-width:62px;font-size:10px}
+.reloj b{display:block;font-size:31px;font-weight:400}
+.foto{aspect-ratio:4/5;background:#f5e9e8 center/cover;display:flex;align-items:center;justify-content:center;color:var(--rosa-osc);margin:26px 0;font-size:12px;letter-spacing:2px}
+svg.ico{width:58px;height:58px;fill:none;stroke:currentColor;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
+section:not(.color) svg.ico,section:not(.color) h2{color:var(--rosa-osc)}
+.btn{display:inline-block;margin-top:14px;padding:11px 28px;border:1px solid var(--rosa);background:var(--rosa);color:#fff;border-radius:6px;cursor:pointer;text-decoration:none;font-size:13px}
+.color .btn{background:#fff;border-color:#fff;color:var(--rosa-osc);text-shadow:none}
+.btn.borde{background:none;color:var(--rosa-osc)}
+.linea{border-block:1px solid #fff;padding:30px 0;font-size:19px}
+hr{width:90px;margin:14px auto;border:0;border-top:1px solid var(--rosa)}
+.caja{background:#fff;color:var(--gris);border-radius:18px;padding:20px;margin-top:18px;text-shadow:none}
+.campo{display:block;text-align:left;font-weight:600;font-size:12px;margin-top:14px}
+.campo input,.campo select,.caja>input{width:100%;margin-top:4px;padding:11px;border:1px solid #ddd;border-radius:10px;background:#fff;color:#555;font-weight:400;text-transform:none}
+.caja .btn{width:100%;background:var(--rosa);border-color:var(--rosa);color:#fff}
+.oculto{display:none}
+.aviso{font-size:12px;margin-top:12px;text-transform:none}
+.opciones button{display:block;width:100%;margin-top:8px;padding:10px;border:1px solid var(--rosa);border-radius:10px;background:#fff;color:var(--gris);cursor:pointer}
+footer{padding:30px;background:var(--rosa);color:#fff;font-size:11px}
+dialog{margin:auto;border:0;border-radius:16px;padding:28px 24px;width:min(330px,90vw);text-align:center;font:inherit;text-transform:uppercase;color:var(--gris);line-height:1.8}
+dialog::backdrop{background:#0007}
+#musica{position:fixed;right:16px;bottom:16px;z-index:20;width:46px;height:46px;border-radius:50%;border:2px solid #fff;background:var(--rosa);color:#fff;font-size:18px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body class="cerrado">
+
+<div id="portada">
+  <div class="sobre" role="button" tabindex="0" aria-label="Abrir la invitación">
+    <span class="fondo"></span>
+    <span class="tarjeta"><small>MIS XV</small><b>Bianca</b></span>
+    <span class="frente"><i></i><i></i><i></i></span>
+    <span class="solapa"></span>
+    <span class="sello">XV</span>
+  </div>
+  <div class="pie"><span>Tocá el sobre para abrir</span><button class="btn" id="ingresar">Ingresar</button></div>
+</div>
+
+<main>
+  <section class="color hero" id="hero">
+    <h1>MIS <b>XV</b><em>Bianca</em></h1>
+    <div class="reloj"><div><b id="d">–</b>días</div><div><b id="h">–</b>horas</div><div><b id="m">–</b>minutos</div><div><b id="s">–</b>segundos</div></div>
+  </section>
+
+  <section><p>Recuerdá que la vida es un viaje, no un destino.<br>Disfrutá cada momento.</p></section>
+
+  <section class="color">
+    <svg class="ico" viewBox="0 0 48 48"><rect x="7" y="10" width="34" height="31" rx="3"/><path d="M7 19h34M15 6v8M33 6v8M24 36l-6-5c-3-3 2-8 6-3 4-5 9 0 6 3z"/></svg>
+    <h2>¿Cuándo?</h2><p>Sábado 30 de enero 2027<br>| 21:00 hs |</p>
+  </section>
+
+  <section>
+    <svg class="ico" viewBox="0 0 48 48"><path d="M24 4v10"/><circle cx="24" cy="29" r="15"/><path d="M9 29h30M11 21h26M11 37h26M24 14c-10 8-10 22 0 30 10-8 10-22 0-30"/></svg>
+    <h2>¿Dónde?</h2><p>Complejo La Delfina<br>Salón La Delfina</p>
+    <a class="btn borde" id="mapa" target="_blank" rel="noopener">Cómo llegar</a>
+  </section>
+
+  <div class="foto" data-foto="0">Foto de Bianca</div>
+
+  <section class="color"><div class="linea">Preparate para<br>una noche<br><b>¡inolvidable!</b></div></section>
+
+  <section>
+    <svg class="ico" viewBox="0 0 48 48"><path d="M13 10h22l9 11-20 21L4 21zM4 21h40M17 21l7 21 7-21-7-11z"/></svg>
+    <h2>Dress code</h2><p>Elegante</p><hr><p>El color rosa se reserva<br>para la quinceañera</p>
+  </section>
+
+  <section class="color">
+    <svg class="ico" viewBox="0 0 48 48"><path d="M19 34V10l20-4v24"/><ellipse cx="13" cy="35" rx="6" ry="5"/><ellipse cx="33" cy="31" rx="6" ry="5"/></svg>
+    <h2>Playlist de la fiesta</h2><p>¡Tu canción no puede faltar!</p>
+    <form class="caja" id="playlist">
+      <b>Sugerí tu canción</b>
+      <input name="tema" placeholder="Canción y artista" required>
+      <button class="btn">Agregar a la playlist</button>
+    </form>
+  </section>
+
+  <div class="foto" data-foto="1">Foto de Bianca</div>
+
+  <section>
+    <svg class="ico" viewBox="0 0 48 48"><rect x="5" y="13" width="38" height="28" rx="3"/><path d="M16 13l3-6h10l3 6"/><circle cx="24" cy="27" r="9"/></svg>
+    <h2>Quiero ver tus fotos</h2><p>Podés subir todas tus fotos del evento a mi álbum compartido</p>
+    <a class="btn" id="album" target="_blank" rel="noopener">Ir al álbum</a>
+  </section>
+
+  <section class="color">
+    <svg class="ico" viewBox="0 0 48 48"><path d="M7 20h34v22H7zM4 13h40v7H4zM24 13v29M24 13c-4-11-17-7-9 0M24 13c4-11 17-7 9 0"/></svg>
+    <h2>Regalos</h2><p>Tu presencia será mi mejor regalo, pero si querés sumar tu toque especial te dejo mi cuenta</p>
+    <button class="btn" data-abre="cuenta">Ver cuenta</button>
+  </section>
+
+  <section id="trivia">
+    <svg class="ico" viewBox="0 0 48 48"><path d="M5 7h38v28H24l-11 8v-8H5zM24 12l3 6 6 1-4 4 1 6-6-3-6 3 1-6-4-4 6-1z"/></svg>
+    <h2>¿Cuánto me conocés?</h2><p id="pregunta">Juguemos un poco</p>
+    <div class="opciones" id="opciones"></div>
+    <button class="btn" id="jugar">Comenzar trivia</button>
+  </section>
+
+  <section class="color">
+    <svg class="ico" viewBox="0 0 48 48"><path d="M5 11h38v27H5zM5 13l19 14 19-14"/></svg>
+    <h2>Confirmá tu asistencia</h2><p id="limite"></p>
+    <button class="btn" data-abre="valor">Ver valor tarjeta</button>
+    <form class="caja" id="rsvp">
+      <label class="campo">Nombre y apellido *<input name="nombre" required></label>
+      <label class="campo">Cantidad de personas<select name="cantidad"></select></label>
+      <label class="campo">¿Venís?<select name="asiste"><option>¡Confirmo!</option><option>No podré asistir</option></select></label>
+      <label class="campo">Requerimiento de alimentación<select name="menu"><option>Ninguno</option><option>Vegetariano</option><option>Vegano</option><option>Celíaco</option><option>Otro</option></select></label>
+      <label class="campo">Tus buenos deseos<input name="deseos"></label>
+      <button class="btn">Confirmar</button>
+    </form>
+  </section>
+
+  <section class="color hero" style="min-height:240px;margin-bottom:0"><h1><em>Te espero</em></h1></section>
+  <footer>Mis XV Bianca · 30.01.2027</footer>
+</main>
+
+<dialog id="cuenta"><h2>Regalos</h2><p id="datosCuenta"></p><button class="btn" onclick="this.closest('dialog').close()">Cerrar</button></dialog>
+<dialog id="valor"><h2>Valor tarjeta</h2><p id="datosValor"></p><button class="btn" onclick="this.closest('dialog').close()">Cerrar</button></dialog>
+<dialog id="info"><p id="textoInfo"></p><button class="btn" onclick="this.closest('dialog').close()">Cerrar</button></dialog>
+<button id="musica" class="oculto" aria-label="Música">♪</button>
+
+<script>
+/* ====== DATOS PARA COMPLETAR ====== */
+const DATOS = {
+  fecha: "2027-01-30T21:00:00-03:00",
+  mapa: "Complejo La Delfina salón de eventos",  // agregar dirección y ciudad
+  whatsapp: "",          // ej. "5493510000000": recibe confirmaciones y canciones
+  album: "",             // link del álbum compartido
+  alias: "",             // alias para regalos
+  adultos: "", menores: "",   // valor de la tarjeta, ej. "$30.000"
+  limite: "",            // fecha límite para confirmar, ej. "10 de enero"
+  musica: "",            // archivo de audio, ej. "cancion.mp3"
+  portada: "",           // foto de fondo de la primera pantalla
+  fotos: ["", ""],
+  // [pregunta, [opciones], posición de la correcta empezando en 0]
+  trivia: [
+    ["¿Qué día festejo mis XV?", ["23 de enero", "30 de enero", "6 de febrero"], 1],
+    ["¿Dónde es la fiesta?", ["La Delfina", "En mi casa", "En la playa"], 0]
+  ]
+};
+/* ================================== */
+const $ = q => document.querySelector(q);
+const info = t => { $('#textoInfo').textContent = t; $('#info').showModal(); };
+const audio = DATOS.musica ? new Audio(DATOS.musica) : null;
+if (audio) { audio.loop = true; $('#musica').classList.remove('oculto'); $('#musica').onclick = () => audio.paused ? audio.play() : audio.pause(); }
+
+const portada = $('#portada');
+const abrir = () => { portada.classList.add('abierto'); audio?.play().catch(()=>{}); };
+$('.sobre').onclick = abrir;
+$('.sobre').onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrir(); } };
+$('#ingresar').onclick = () => { scrollTo(0,0); portada.classList.add('fuera'); document.body.classList.remove('cerrado'); setTimeout(()=>portada.remove(), 800); };
+
+const tic = () => {
+  let t = Math.max(0, (new Date(DATOS.fecha) - Date.now()) / 1000);
+  [['d',86400],['h',3600],['m',60],['s',1]].forEach(([id,n]) => { $('#'+id).textContent = Math.floor(t/n); t %= n; });
+};
+tic(); setInterval(tic, 1000);
+
+$('#mapa').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(DATOS.mapa);
+if (DATOS.album) $('#album').href = DATOS.album;
+else $('#album').onclick = () => info('El álbum estará disponible pronto.');
+$('#datosCuenta').textContent = DATOS.alias ? 'Alias: ' + DATOS.alias : 'Alias a confirmar';
+$('#datosValor').textContent = DATOS.adultos ? `Adultos: ${DATOS.adultos} · Menores: ${DATOS.menores}` : 'Valor a confirmar';
+$('#limite').textContent = DATOS.limite ? 'Antes del ' + DATOS.limite : '';
+document.querySelectorAll('[data-abre]').forEach(b => b.onclick = () => $('#'+b.dataset.abre).showModal());
+if (DATOS.portada) $('#hero').style.backgroundImage = `linear-gradient(#0004,#0004),url("${DATOS.portada}")`;
+document.querySelectorAll('[data-foto]').forEach(e => { const u = DATOS.fotos[e.dataset.foto]; if (u) { e.style.backgroundImage = `url("${u}")`; e.textContent = ''; } });
+
+$('[name=cantidad]').innerHTML = [...Array(10)].map((_,i) => `<option>${i+1}</option>`).join('');
+const enviar = texto => DATOS.whatsapp
+  ? Object.assign(document.createElement('a'), {href: `https://wa.me/${DATOS.whatsapp}?text=${encodeURIComponent(texto)}`, target: '_blank', rel: 'noopener'}).click()
+  : info('Todavía no está cargado el WhatsApp para recibir respuestas.');
+$('#playlist').onsubmit = e => { e.preventDefault(); enviar('Canción para los XV de Bianca: ' + e.target.tema.value); };
+$('#rsvp').onsubmit = e => {
+  e.preventDefault(); const f = e.target.elements;
+  enviar(`XV de Bianca\n${f.asiste.value}\nNombre: ${f.nombre.value}\nPersonas: ${f.cantidad.value}\nAlimentación: ${f.menu.value}\nMensaje: ${f.deseos.value}`);
+};
+
+let n = 0, ok = 0;
+const jugar = () => {
+  const op = $('#opciones'); op.innerHTML = '';
+  if (n === DATOS.trivia.length) { $('#pregunta').textContent = `¡Gracias por participar! Acertaste ${ok} de ${n}`; return; }
+  const [p, opciones, correcta] = DATOS.trivia[n];
+  $('#pregunta').textContent = p;
+  opciones.forEach((t,i) => { const b = document.createElement('button'); b.textContent = t; b.onclick = () => { ok += i === correcta; n++; jugar(); }; op.append(b); });
+};
+$('#jugar').onclick = e => { e.target.classList.add('oculto'); jugar(); };
+</script>
+</body>
+</html>
