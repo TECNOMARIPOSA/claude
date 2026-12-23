@@ -1,0 +1,39 @@
+---
+fecha: 2026-12-23
+pregunta: "Para los anuncios, voy a mostrarte un anunciante de Brasil con 58 anuncios activos (juguetes de papel)"
+fuentes: [CREATIVOS/swipe/2026-12-23-info-cursos-brasil/biblioteca-58-anuncios-activos.webp, WIKI/funnel-hacking.md, WIKI/aumento-de-aov.md, WIKI/angulos-publicitarios.md]
+---
+
+# Competidor en Brasil: Info Cursos Brasil — «+150 Brinquedos de Papel»
+
+Fuente: captura de la Biblioteca de Anuncios de Meta (búsqueda por `infocursosbrasil.com.br/brinquedos-de-papel`, estado «anuncios activos», ~58 resultados). Lo que sigue es lo que se lee en la captura; lo marcado como *hipótesis* no está confirmado.
+
+## Qué se ve
+- **Oferta:** «+150 Brinquedos de Papel – Aprender, Criar e Brincar». Kit digital para imprimir, recortar y armar. Precio en el anuncio: **de R$87 por R$5,90, «SOMENTE HOJE!»**, link a una sola página (`/brinquedos-de-papel`).
+- **Antigüedad:** anuncios en circulación desde el **7/9**, el **21/9** y el **25/9/2026**, es decir más de 3 meses. Varios nuevos con «número de impresiones bajo» (100–999): siguen lanzando creativos.
+- **Volumen:** ~58 anuncios, muchos con el mismo texto («2 anuncios usan este contenido y texto») y distintas imágenes → pocas copias y mucha variación visual.
+- **Ubicaciones:** Facebook, Instagram, Audience Network y Messenger.
+- **Texto principal:** «Um super kit educativo com mais de 150 brinquedos de papel, prontos para imprimir, recortar e brincar! Perfeito para divertir, ensinar e estimular…». La versión larga agrega: desarrollo «de forma criativa e **longe das telas**», lista «O que vem no kit» con emojis y temas, precio tachado y CTA «Clique em SAIBA MAIS».
+- **Temas de la lista:** Minecraft, Heróis, Princesas, Peppa Pig, Sonic, Roblox, Pokémon, Naruto, Star Wars, Animais, temas escolares. **Son personajes con derechos de autor.**
+- **Creativos:** imágenes con numeral enorme «+150 BRINQUEDOS DE PAPEL», franja de precio «De R$87 por R$5,90», y dos familias de imagen: (a) figuras en estilo bloques/píxeles; (b) madre o niña mostrando los juguetes armados. Una variante dice «+3 BÔNUS».
+
+## Qué indica
+1. **Hay demanda y hace dinero a ticket muy bajo** (≈ 1 USD): un anunciante no sostiene 58 anuncios 3 meses si pierde. *Hipótesis:* se sostiene con backend (bumps y OTOs); la wiki lo dice así y el CPA de un ticket de R$5,90 no cierra sin backend. Para confirmarlo hay que comprar la oferta y ver qué ofrece después.
+2. **Su ángulo principal es oferta + personajes (DIR / IDE),** y las «pantallas» aparecen solo en el texto largo. El anuncio gana por precio y por reconocer personajes, no por el problema.
+3. **Su fuerza visual es el numeral grande y el precio.** Nuestros creativos son más suaves: un animal y un título.
+4. **Escala por volumen de variantes,** como pide la wiki: cambiar el visual y conservar el texto.
+
+## Qué tomar y qué no
+**Tomar:** el numeral grande («+2000») como protagonista de la imagen; la lista «qué trae el kit» con emojis; fotos de madre o chico con el juguete ya armado; muchas variantes visuales con pocos textos.
+**No copiar:**
+- **Personajes con derechos (Minecraft, Pokémon, Roblox, Mario, Sonic, Naruto, Star Wars, Peppa Pig):** riesgo de rechazo de Meta y de cierre de cuenta (`WIKI/contingencia-de-cuentas.md`). Alternativa legal: «personajes estilo bloques y píxeles» y «héroes» genéricos.
+- **Urgencia falsa («SOMENTE HOJE»):** además de arriesgada, rompe la regla que usaste en tu landing de mostrar urgencia solo con fecha real.
+
+## Ventaja de tu oferta
+Con +2000 diseños por $11.990 ARS (≈ 6,3 USD) tenés **13 veces más contenido** y bonos. Su precio por diseño es R$0,04; el tuyo, unos US$0,003. Eso alimenta el ángulo de **comparación de valor** (el tercero de tu lista).
+
+## Próximos pasos sugeridos
+1. **Comprar su kit (R$5,90 ≈ US$1)** y registrar: bumps, OTOs, precios, tono, entrega. Es la forma de ver el backend (`WIKI/aumento-de-aov.md`).
+2. Abrir la página `infocursosbrasil.com.br/brinquedos-de-papel` y guardar capturas completas.
+3. Entrar a «Ver detalles del resumen» de 4–5 anuncios con más antigüedad y anotar texto, fecha y variantes.
+4. Probar un anuncio nuestro con **+2000** como protagonista gráfico y sin personajes con derechos.

@@ -1,3 +1,7 @@
+## 2026-12-23
+**Procesado:** nada de RAW/.
+**Cambios:** `OUTPUTS/2026-12-23-analisis-competidor-info-cursos-brasil.md` (análisis de un anunciante de Brasil con ~58 anuncios activos; captura guardada en `CREATIVOS/swipe/2026-12-23-info-cursos-brasil/`). También: brief del ángulo CUL, textos y variantes de gancho del video H14, y resultados de la campaña 19–23/12 en el historial de la skill.
+
 ## 2026-12-22
 **Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/2026-12-22-brief-order-bumps-juguetes-de-papel.md`: brief de order bumps con el CPA de equilibrio recalculado (dólar 1.900, venta neta $10.490 = 5,52 USD). Historial de la skill actualizado con ese equilibrio y con el resultado neto de la campaña del 19 al 22/12 (−1,26 USD, ROAS neto 0,95).
