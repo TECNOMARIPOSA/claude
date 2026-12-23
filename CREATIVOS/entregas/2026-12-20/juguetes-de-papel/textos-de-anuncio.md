@@ -93,3 +93,30 @@ Notas
 - «Más de dos mil» = «+2000» del producto. Sin precio ni plazos.
 - Si Meta rechaza algo, quitar «¿Mucha pantalla?» del audio y dejarlo solo en texto.
 - Música suave de fondo, a bajo volumen; la voz debe quedar clara en celular sin sonido alto.
+
+## `PSL-N3_VID_H14` V1–V5 — textos del anuncio (variantes de gancho)
+
+Reglas: sin promesas de salud ni de desarrollo, sin precio, sin marcas ni personajes registrados («Pokemones» se reemplaza por «Monstruitos y criaturas»). «10 minutos» es aproximado y depende del modelo.
+
+**Cuerpo común (va después de la apertura de cada variante)**
+✂️ Más de 2000 juguetes de papel en 3D para imprimir en casa:
+🐼 Animales
+🦸 Personajes de dibujos animados
+👾 Monstruitos y criaturas
+🏴‍☠️ Piratas · 🧚 Hadas · 👸 Princesas
+🤖 Robots · 🚗 Autos
+🏰 Castillos y casas
+🚀 Cohetes espaciales
+✨ ¡Y mucho más!
+
+🎁 Con 3 bonos gratis. Llegan al instante a tu correo y los imprimís las veces que quieras. Garantía de 7 días. 👇
+
+**Descripción (igual en todas):** +2000 juguetes de papel para imprimir y armar · **Botón:** Comprar ahora
+
+| Variante | Apertura del texto (primeras 2 líneas) | Titular |
+|---|---|---|
+| V1 · texto directo | «Tu hijo no pide la tablet si tiene esto en la mesa 📱✂️ Una hoja, una tijera y unos 10 minutos: elige, colorea, corta y arma su propio juguete.» | Menos pantalla, más manos creativas |
+| V2 · antes y después | «Esto era una hoja. 📄➡️🐯 Imprimís, cortás, doblás… y lo arma él solo.» | De una hoja a un tigre en 3D |
+| V3 · probá esto | «Probá esto hoy con tu hijo: una hoja, una tijera y unos 10 minutos. ✂️ Mirá qué pasa cuando la pantalla se apaga.» | Probalo hoy con tu hijo |
+| V4 · chico aburrido | «¿Se aburre apenas apagás la tablet? 😴 Dale algo para armar con sus propias manos y que juegue con lo que hizo.» | Cuando se apaga la pantalla, que arme |
+| V5 · manos y papel | «Una hoja. Tijera. Voligoma. 🖐️ En unos 10 minutos, un juguete 3D hecho por ellos.» | Un juguete 3D hecho por ellos |
