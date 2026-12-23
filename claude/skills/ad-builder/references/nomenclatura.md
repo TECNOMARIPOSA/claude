@@ -53,6 +53,10 @@ Salen de `WIKI/angulos-publicitarios.md` y de los nichos que corre la operación
 | `CAL` | Calma / bienestar emocional | «Dale un respiro a tu mente pintando» (sin promesa médica) |
 | `AUT` | Autonomía / orgullo del logro | «¡Lo armaron ellos solos!» — el chico crea sin ayuda |
 | `VAC` | Vacaciones / situación de uso | «Dos meses de vacaciones: un plan para las tardes de calor, el auto y la playa» — el producto resuelve un momento concreto y estacional |
+| `VAL` | Comparación de valor | «Un juguete de plástico dura una semana; acá tenés 2000 por el precio de uno» — contrasta cantidad y precio con las alternativas |
+| `CAT` | Catálogo / cantidad | Numeral grande («+2000») y variedad visible de modelos; muestra lo que hay adentro |
+| `TRD` | Tradición / fechas | Pesebre, Reyes Magos, Navidad: el producto acompaña una celebración concreta y su vigencia es la fecha |
+| `APR` | Aprendizaje / educativo | «Aprender, crear y jugar»: actividad escolar y de motricidad, sin promesas de desarrollo |
 
 Un ángulo nuevo que no entre en la tabla **se agrega acá con su código** antes de producir, no
 después.
