@@ -32,3 +32,25 @@ Fecha: 23/12/2026. Fuentes: ángulos propuestos en la sesión + análisis del an
 
 ## Regla de prueba
 Un ángulo por anuncio, mismo conjunto de prueba (≈ $5 por anuncio), lectura a 1.000–2.000 impresiones. Variar un solo elemento por vez: ángulo, luego hook, luego texto.
+
+---
+
+## Encaje con el método V3 (campaña CBO activa, un conjunto por tanda, 5–10 anuncios, mínimo de gasto 30 %)
+
+- **Una tanda = un conjunto** (`WIKI/metodo-v3.md`): una tanda por ángulo, nombrada por fecha (por ejemplo `24-12`), con 5 anuncios y no 10 mientras el presupuesto sea chico.
+- **No abrir campañas ni conjuntos de prueba aparte** (cambia lo que sugerí antes con «ABO a $5»): las renovaciones entran como conjunto nuevo dentro de la campaña activa.
+- **Mínimo del 30 % por conjunto:** la suma de mínimos no puede pasar de 100 %. Un solo conjunto nuevo por vez con 30 %, y el que mejor rinde (T-1) protegido con su propio mínimo.
+- **Lectura a nivel campaña.** Anuncio suelto: cortar al llegar al CPA de equilibrio (5,52 USD) sin ventas, o con CTR < 0,8 % tras 1.500 impresiones.
+- **Título y botón de V3:** botón «Más información»; título con prueba social solo si es real (no inventar «4,9/5»).
+
+| Tanda | Ángulo | Composición propuesta (5 anuncios) | Créditos Higgsfield (est.) |
+|---|---|---|---|
+| 1 | CUL | 3 imágenes (H17–H19) + 2 videos (gancho nuevo + cuerpo H14) | ~26 |
+| 2 | VAC | 3 imágenes + 2 videos de verano | ~26 |
+| 3 | VAL + CAT | 4 imágenes con «+2000» y comparación | ~8 |
+
+Impresiones por anuncio y por día con 30 % del presupuesto (CPM ≈ 3,5):
+| Presupuesto diario | 5 anuncios | 8 anuncios | 10 anuncios |
+|---|---|---|---|
+| 15 USD | 257 (≈ 4 días hasta 1.000) | 160 (≈ 6) | 129 (≈ 8) |
+| 30 USD | 514 (≈ 2 días) | 321 (≈ 3) | 257 (≈ 4) |
