@@ -7,7 +7,7 @@ Diseños originales. Las caras fueron ilustradas con IA y los moldes se generaro
 |---|---|
 | `1-CAT02-24-personajes/` | `MOLDES-CAT02.pdf`: los 24 personajes del mosaico CAT_02 (49 páginas A4: portada + 2 hojas por personaje). También `VISTA-MOLDES.jpg` y el anuncio `CAT_02_mosaico-2000_4x5.jpg`. |
 | `2-REC-VAL-39-personajes/` | `MOLDES-REC-VAL.pdf`: los 39 personajes de REC_02, REC_04 y VAL_01 (79 páginas A4: portada + 2 hojas por personaje). También `VISTA-MOLDES-REC-VAL.jpg`. |
-| `caras-originales/` | Las 63 caras en PNG 1024×1024, por si querés usarlas sueltas o regenerar alguna. |
+| `caras-originales/` | Las 63 caras en JPG 1024×1024, por si querés usarlas sueltas o regenerar alguna. |
 | `fuente-generadores/` | Los scripts que arman los PDF (Python + reportlab), por si hay que cambiar medidas o colores. |
 
 ## Cómo se arma cada personaje
