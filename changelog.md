@@ -1,3 +1,7 @@
+## 2026-12-24
+**Procesado:** nada de RAW/ (trabajo de producción)
+**Cambios:** CREATIVOS/entregas/2026-12-24/juguetes-de-papel/PACK-ANUNCIOS: 12 imágenes restyleadas (textos estilo referencia sin panel + colores vibrantes), versiones 4x5 y 9x16; historial del ad-builder actualizado.
+
 ## 2026-12-23
 **Procesado:** nada de RAW/.
 **Cambios:** `OUTPUTS/2026-12-23-analisis-competidor-info-cursos-brasil.md` (análisis de un anunciante de Brasil con ~58 anuncios activos; captura guardada en `CREATIVOS/swipe/2026-12-23-info-cursos-brasil/`). También: brief del ángulo CUL, textos y variantes de gancho del video H14, y resultados de la campaña 19–23/12 en el historial de la skill.
