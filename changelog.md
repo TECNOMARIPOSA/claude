@@ -1,3 +1,7 @@
+## 2026-12-24 (checkout del order bump)
+**Procesado:** nada de RAW/
+**Cambios:** OUTPUTS/2026-12-24-descripcion-checkout-order-bump-tiendita.md guardado y enlazado en WIKI/index.md; portada 1080×1080 del bump en ORDER-BUMP-TIENDA/portada/.
+
 ## 2026-12-24 (order bump tiendita)
 **Procesado:** nada de RAW/ (producción)
 **Cambios:** CREATIVOS/entregas/2026-12-24/juguetes-de-papel/ORDER-BUMP-TIENDA-ENTREGA: 36 moldes de frutas, verduras y comidas (+ dinero, etiquetas y carteles), con las 5 comidas del usuario traducidas y corregidas.
