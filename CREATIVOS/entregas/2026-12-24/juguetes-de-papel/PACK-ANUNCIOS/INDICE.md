@@ -16,7 +16,7 @@ Todas las piezas en dos formatos: **4:5** (1080×1350, feed) y **9:16** (1080×1
 | 3-VAC | VAC_02 | Vacaciones | Nena en el auto | Para el auto, la playa y el hotel |
 | 3-VAC | VAC_03 (video) | Vacaciones | Gancho de siesta de calor + tigre | 60 días de vacaciones… / Las vacaciones, resueltas. |
 | 4-VAL-CAT | VAL_01 | Comparación de valor | Un juguete de plástico roto vs. mesa llena | Un juguete dura una semana. Esto, mil tardes. |
-| 4-VAL-CAT | CAT_02 | Catálogo | Mosaico de 24 muñecos | Más de 2000 Juguetes de Papel |
+| 4-VAL-CAT | CAT_02 | Catálogo | Mosaico de 23 muñecos y un castillo de papel | Más de 2000 Juguetes de Papel |
 | 4-VAL-CAT | VAL_03 | Comparación de valor | Nena y la impresora | ¿Cuántos juguetes caben en una impresora? |
 
 Cada carpeta trae su archivo `TEXTOS_*.md` con el texto principal, el titular y el cuerpo con la lista de categorías con íconos.

@@ -307,7 +307,7 @@ def sides_ears(col, inner):
 RED = C('E5484D'); BLUE = C('2F6FD6'); YEL = C('FFD23F'); GREEN = C('3DAA55'); ORG = C('F28B30'); BRN = C('7A4B2A'); GRY = C('9AA5B5'); PUR = C('7A4CC2'); PINK = C('F77FB5')
 
 CH = [
- ('León', 'león', S(head=C('F6B72E'), cover=(C('D9701C'), 'hair'), front=f_lion, torso=C('F6B72E'), torso_front=belly(C('FFE9B8')), legs=C('F6B72E'), arm=C('F6B72E'), arm_tip=C('7A4B2A'), leg=C('F6B72E'), leg_tip=C('7A4B2A'))),
+ ('León', 'leon', S(head=C('F6B72E'), cover=(C('D9701C'), 'hair'), front=f_lion, torso=C('F6B72E'), torso_front=belly(C('FFE9B8')), legs=C('F6B72E'), arm=C('F6B72E'), arm_tip=C('7A4B2A'), leg=C('F6B72E'), leg_tip=C('7A4B2A'))),
  ('Panda', 'panda', S(head=WHITE, front=f_panda, side_fn=sides_ears(BLACK, BLACK), torso=WHITE, torso_front=belly(C('EEEEEE')), arm=BLACK, arm_tip=BLACK, leg=BLACK, leg_tip=BLACK)),
  ('Tigre', 'tigre', S(head=ORG, front=f_tiger, side_fn=sides_ears(ORG, C('FFE0C0')), torso=ORG, torso_front=both(belly(C('FFE9D0')), lambda c, r: stripes(c, r, BLACK, (.08, .2, .84, .94), .06)), arm=ORG, arm_tip=WHITE, leg=ORG, leg_tip=WHITE)),
  ('Elefante', 'elefante', S(head=C('A8B3C2'), front=f_ele, side_fn=lambda c, r, w: (ell(c, r[0] + r[2]*.5, r[1] + r[3]*.5, r[2]*.42, r[3]*.42, C('8D99AB')), ell(c, r[0] + r[2]*.5, r[1] + r[3]*.5, r[2]*.28, r[3]*.28, C('F0B5C0'))), torso=C('A8B3C2'), torso_front=belly(C('C9D1DC')), arm=C('A8B3C2'), arm_tip=C('8D99AB'), leg=C('A8B3C2'), leg_tip=C('6E7A8C'))),
@@ -333,39 +333,16 @@ CH = [
  ('Perro', 'perro', S(head=WHITE, front=f_dog, side_fn=sides_ears(C('9A6A3C'), C('B58555')), torso=WHITE, torso_front=lambda c, r: ell(c, r[0] + r[2]*.7, r[1] + r[3]*.4, r[2]*.2, r[2]*.2, C('9A6A3C')), arm=WHITE, arm_tip=C('9A6A3C'), leg=WHITE, leg_tip=C('9A6A3C'))),
 ]
 
-def page_for(c, name, slug, spec, n):
-    c.saveState(); c.translate(0, PH*mm); c.scale(mm, -mm)
-    hs = 42
-    hw, hh = head(c, 14, 12, hs, spec)
-    # torso debajo de la cabeza
-    tw, td, th = 32, 18, 34
-    torso(c, 14 + (hs*2 + hs - (tw + 2*td))/2*0 + 8, 12 + hh + 10, tw, td, th, spec)
-    # extremidades a la derecha
-    ax = 14 + 3*hs + 12 if False else 150
-    ox = 148
-    limb(c, ox - 0, 18, 11, 30, spec.get('arm', WHITE), spec.get('arm_tip', SKIN), .28)
-    limb(c, ox - 0, 62, 11, 30, spec.get('arm', WHITE), spec.get('arm_tip', SKIN), .28)
-    limb(c, ox - 0, 108, 11, 26, spec.get('leg', WHITE), spec.get('leg_tip', BLACK), .3)
-    limb(c, ox - 0, 148, 11, 26, spec.get('leg', WHITE), spec.get('leg_tip', BLACK), .3)
-    c.restoreState()
-    c.setFillColorRGB(.1, .1, .1); c.setFont('Helvetica-Bold', 16)
-    c.drawString(148*mm - 2*mm, (PH - 196)*mm, name)
-    c.setFont('Helvetica', 7.5)
-    for i, t in enumerate(['Molde original · Mundo Papel', 'Línea negra continua: cortar.', 'Línea punteada: doblar hacia adentro.', 'Solapas grises: llevan el pegamento.', 'Cabeza: 1 · Torso: 1 · Brazos: 2 · Piernas: 2', 'Papel ilustración 150–200 g, sin escalar.']):
-        c.drawString(148*mm - 2*mm, (PH - 203 - i*4.4)*mm, t)
-    c.setFont('Helvetica-Bold', 8); c.drawRightString(200*mm, 10*mm, f'{n:02d} / {len(CH)}')
-    c.showPage()
-
 def cover_page(c):
     c.setFont('Helvetica-Bold', 24); c.drawString(20*mm, (PH - 30)*mm, 'Moldes de papel · 24 personajes')
     c.setFont('Helvetica', 11)
-    lines = ['Colección Mundo Papel · diseños originales.',
+    lines = ['Colección Mundo Papel · diseños originales (caras ilustradas con IA).',
              '',
-             'Cada personaje tiene una hoja A4: cabeza, torso, 2 brazos y 2 piernas.',
+             'Cada personaje tiene 2 hojas A4: (1) cuerpo y (2) accesorios y sombrero.',
              'Imprimí al 100% (sin ajustar a la página), en papel de 150 a 200 g.',
              'Cortá por la línea negra, doblá por las punteadas y pegá las solapas grises.',
              'Armá primero la cabeza, después el torso, y por último brazos y piernas.',
-             'Pegá la cabeza sobre el torso, y los brazos y las piernas a los costados.',
+             'Pegá la cabeza sobre el torso, los brazos y las piernas a los costados, y los accesorios por sus solapas.',
              '', 'Personajes:']
     for i, l in enumerate(lines): c.drawString(20*mm, (PH - 45 - i*6.5)*mm, l)
     c.setFont('Helvetica', 11)
@@ -374,12 +351,325 @@ def cover_page(c):
         c.drawString((24 + col*80)*mm, (PH - 112 - row*7)*mm, f'{i+1:02d}  {n}')
     c.showPage()
 
-def build(path):
+
+# ===================== v2: caras con IA, accesorios planos con solapa y sombreros 3D =====================
+import os
+from PIL import Image
+from reportlab.lib.utils import ImageReader
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+FACES = os.path.join(HERE, 'caras', 'listas')
+GREYTAB = C('D9D9D9')
+SKIN_CHARS = {'pirata', 'vaquero', 'explorador', 'mago', 'superheroe', 'princesa', 'hada', 'caballero', 'astronauta'}
+
+def border_color(slug):
+    im = Image.open(os.path.join(FACES, slug + '.png')).convert('RGB').resize((64, 64))
+    px = []
+    for i in range(64):
+        for j in (0, 1, 62, 63): px += [im.getpixel((i, j)), im.getpixel((j, i))]
+    n = len(px); return tuple(sum(p[k] for p in px) / n / 255 for k in range(3))
+
+FACE_CACHE = {}
+def face_img(slug):
+    if slug not in FACE_CACHE:
+        FACE_CACHE[slug] = ImageReader(os.path.join(FACES, slug + '.png'))
+    return FACE_CACHE[slug]
+
+def draw_img(c, img, r):
+    """imagen dentro del sistema invertido (y hacia abajo)"""
+    x, y, w, h = r
+    c.saveState(); c.translate(x, y + h); c.scale(1, -1)
+    c.drawImage(img, 0, 0, w, h, mask=None); c.restoreState()
+
+def caption(c, x, y, text, size=3.2, bold=False):
+    c.saveState(); c.translate(x, y); c.scale(1, -1)
+    c.setFillColorRGB(.15, .15, .15); c.setFont('Helvetica-Bold' if bold else 'Helvetica', size)
+    c.drawString(0, 0, text); c.restoreState()
+
+def stroke_poly(c, pts, w=.35):
+    c.setStrokeColorRGB(0, 0, 0); c.setLineWidth(w)
+    p = c.beginPath(); p.moveTo(*pts[0]); [p.lineTo(*q) for q in pts[1:]]; p.close(); c.drawPath(p, stroke=1, fill=0)
+
+def U(ox, oy, w, h, pts): return [(ox + w*x, oy + h*y) for x, y in pts]
+def half_ellipse(n=20):
+    return [(.5 + .5*math.cos(math.pi*k/n), 1 - math.sin(math.pi*k/n)) for k in range(n + 1)]
+def ellipse_pts(cx, cy, rx, ry, n=28):
+    return [(cx + rx*math.cos(2*math.pi*k/n), cy + ry*math.sin(2*math.pi*k/n)) for k in range(n)]
+
+def flat(c, ox, oy, w, h, shape, col, col2=None, tabside='bottom', tabh=7):
+    """pieza plana con solapa de pegado. Devuelve (ancho, alto) totales."""
+    col2 = col2 or col
+    ty = oy + h if tabside == 'bottom' else oy - tabh
+    if tabside == 'top': oy_shape = oy
+    # solapa
+    tw = w*.6; tx = ox + w*.2
+    if tabside == 'bottom':
+        tab(c, tx, oy + h, tx + tw, oy + h, 0, 1, tabh)
+        fold(c, ox + w*.1, oy + h, ox + w*.9, oy + h)
+    else:
+        tab(c, tx, oy, tx + tw, oy, 0, -1, tabh)
+        fold(c, ox + w*.1, oy, ox + w*.9, oy)
+    P = lambda pts: U(ox, oy, w, h, pts)
+    if shape in ('ear', 'ear_big'):
+        pts = P(half_ellipse()); poly(c, pts, col); stroke_poly(c, pts)
+        poly(c, U(ox + w*.2, oy + h*.35, w*.6, h*.65, half_ellipse()), col2)
+    elif shape == 'ear_dog':
+        pts = P([(.25, 0), (.8, 0), (1, .35), (.9, 1), (.1, 1), (0, .35)]); poly(c, pts, col); stroke_poly(c, pts)
+    elif shape == 'antenna':
+        pts = P([(.42, .3), (.58, .3), (.58, 1), (.42, 1)]); poly(c, pts, GRY); stroke_poly(c, pts)
+        e = U(ox, oy, w, h, ellipse_pts(.5, .16, .24*1.0, .15)); poly(c, e, col); stroke_poly(c, e)
+    elif shape == 'wing':
+        pts = P([(.5, 1), (0, .62), (.04, .15), (.5, 0), (.95, .22), (1, .62)]); poly(c, pts, col); stroke_poly(c, pts)
+        poly(c, P([(.5, .9), (.2, .62), (.24, .28), (.5, .16), (.76, .3), (.8, .62)]), col2)
+    elif shape == 'fin':
+        pts = P([(0, 1), (1, 1), (.15, 0)]); poly(c, pts, col); stroke_poly(c, pts)
+    elif shape == 'tail':
+        pts = P([(.4, 1), (.6, 1), (.65, .6), (.9, .3), (.8, .05), (.55, .1), (.55, .35), (.35, .65)]); poly(c, pts, col); stroke_poly(c, pts)
+        poly(c, U(ox, oy, w, h, ellipse_pts(.68, .12, .14, .1)), col2)
+    elif shape == 'flame':
+        pts = P([(.1, 1), (0, .55), (.2, .3), (.3, .45), (.4, 0), (.6, .3), (.7, .15), (.9, .5), (1, 1)]); poly(c, pts, col); stroke_poly(c, pts)
+        poly(c, P([(.3, 1), (.3, .65), (.5, .4), (.7, .65), (.7, 1)]), col2)
+    elif shape == 'spike':
+        pts = P([(0, 1), (1, 1), (.5, 0)]); poly(c, pts, col); stroke_poly(c, pts)
+    elif shape == 'cape':
+        pts = P([(.25, 0), (.75, 0), (1, 1), (0, 1)]); poly(c, pts, col); stroke_poly(c, pts)
+        poly(c, P([(.4, 0), (.6, 0), (.7, .85), (.3, .85)]), col2)
+    elif shape == 'plume':
+        pts = P(ellipse_pts(.5, .5, .38, .5)); poly(c, pts, col); stroke_poly(c, pts)
+    elif shape == 'flag':
+        pts = P([(.1, 1), (.18, 1), (.18, 0), (.1, 0)]); poly(c, pts, BRN); stroke_poly(c, pts)
+        pts = P([(.18, .05), (1, .25), (.18, .45)]); poly(c, pts, col); stroke_poly(c, pts)
+    elif shape == 'shield':
+        pts = P([(0, 0), (1, 0), (1, .55), (.5, 1), (0, .55)]); poly(c, pts, WHITE); stroke_poly(c, pts)
+        poly(c, P([(0, 0), (.5, 0), (.5, .5), (0, .5), (0, .55), (.5, .78), (.5, .5)][:4]), col)
+        poly(c, P([(.5, .5), (1, .5), (1, .55), (.5, 1)]), col)
+    elif shape == 'wheel':
+        pts = U(ox, oy, w, h, ellipse_pts(.5, .5, .5, .5)); poly(c, pts, col); stroke_poly(c, pts)
+        poly(c, U(ox, oy, w, h, ellipse_pts(.5, .5, .24, .24)), col2)
+    elif shape == 'star_wand':
+        pts = P([(.46, .35), (.54, .35), (.54, 1), (.46, 1)]); poly(c, pts, BRN); stroke_poly(c, pts)
+        star = []
+        for k in range(10):
+            a = -math.pi/2 + k*math.pi/5; r = .5 if k % 2 == 0 else .2
+            star.append((ox + w*(.5 + r*math.cos(a)*1.0), oy + h*(.22 + r*math.sin(a)*.7)))
+        poly(c, star, col); stroke_poly(c, star)
+    elif shape == 'sword':
+        pts = P([(.4, 0), (.6, 0), (.6, .7), (.4, .7)]); poly(c, pts, C('C9D2DE')); stroke_poly(c, pts)
+        pts = P([(.15, .7), (.85, .7), (.85, .78), (.15, .78)]); poly(c, pts, YEL); stroke_poly(c, pts)
+        pts = P([(.44, .78), (.56, .78), (.56, 1), (.44, 1)]); poly(c, pts, BRN)
+    elif shape == 'knob':
+        e = U(ox, oy, w, h, ellipse_pts(.5, .5, .5, .5)); poly(c, e, col); stroke_poly(c, e)
+    return w, h + tabh
+
+def crown_tube(c, ox, oy, w, h, teeth, tooth_h, col, col2, tri=True):
+    """tubo con puntas (corona o almenas). 4 caras de ancho w"""
+    for i in range(4):
+        x = ox + i*w
+        tab(c, x, oy + tooth_h + h, x + w, oy + tooth_h + h, 0, 1, 4)
+    tab(c, ox + 4*w, oy + tooth_h, ox + 4*w, oy + tooth_h + h, 1, 0, 4)
+    for i in range(4):
+        x = ox + i*w
+        poly(c, [(x, oy + tooth_h), (x + w, oy + tooth_h), (x + w, oy + tooth_h + h), (x, oy + tooth_h + h)], col)
+        step = w / teeth
+        for k in range(teeth):
+            if tri: pts = [(x + k*step, oy + tooth_h), (x + (k + .5)*step, oy), (x + (k + 1)*step, oy + tooth_h)]
+            else: pts = [(x + k*step + step*.15, oy + tooth_h), (x + k*step + step*.15, oy), (x + (k + 1)*step - step*.15, oy), (x + (k + 1)*step - step*.15, oy + tooth_h)] if k % 1 == 0 else []
+            poly(c, pts, col); stroke_poly(c, pts)
+        outline(c, (x, oy + tooth_h, w, h))
+        if i: fold(c, x, oy + tooth_h, x, oy + tooth_h + h)
+        if col2: ell(c, x + w*.5, oy + tooth_h + h*.5, 1.4, 1.4, col2)
+    return 4*w + 4, tooth_h + h + 4
+
+def lid(c, ox, oy, size, hh, col_top, col_side, deco=None, tabw=4):
+    """tapa-sombrero: cuadrado superior + 4 solapas laterales (cae sobre la cabeza)"""
+    x0, y0 = ox + hh, oy + hh
+    # solapas de pegado en los 4 lados verticales de E y O
+    for xs, sgn in ((x0, -1), (x0 + size, 1)):
+        for yy in (y0 - hh, y0 + size):
+            tab(c, xs, yy, xs, yy + hh, sgn, 0, 4) if False else None
+    cells = {'top': (x0, y0, size, size), 'n': (x0, oy, size, hh), 's': (x0, y0 + size, size, hh),
+             'w': (ox, y0, hh, size), 'e': (x0 + size, y0, hh, size)}
+    # solapas: borde exterior de N y S hacia los lados
+    tab(c, x0, oy, x0, oy + hh, -1, 0, 4); tab(c, x0 + size, oy, x0 + size, oy + hh, 1, 0, 4)
+    tab(c, x0, y0 + size, x0, y0 + size + hh, -1, 0, 4); tab(c, x0 + size, y0 + size, x0 + size, y0 + size + hh, 1, 0, 4)
+    for k, r in cells.items():
+        rect(c, *r, col_top if k == 'top' else col_side); outline(c, r)
+    if deco: deco(c, cells)
+    for a, b, d, e in ((x0, y0, x0 + size, y0), (x0, y0 + size, x0 + size, y0 + size), (x0, y0, x0, y0 + size), (x0 + size, y0, x0 + size, y0 + size)):
+        fold(c, a, b, d, e)
+    return size + 2*hh + 8, size + 2*hh
+
+def brim(c, ox, oy, outer, hole, col, col2=None):
+    rect(c, ox, oy, outer, outer, col); outline(c, (ox, oy, outer, outer))
+    m = (outer - hole)/2
+    rect(c, ox + m, oy + m, hole, hole, WHITE)
+    c.setStrokeColorRGB(0, 0, 0); c.setLineWidth(.35); c.rect(ox + m, oy + m, hole, hole, stroke=1, fill=0)
+    if col2: rect(c, ox + m*.45, oy + m*.45, outer - m*.9, m*.18, col2)
+    caption(c, ox + 3, oy + outer + 4, 'Recortá el cuadro interior (queda el ala)', 2.8)
+    return outer, outer + 5
+
+def cone(c, ox, oy, R, circ, col, col2=None, stars=False):
+    ang = circ / R
+    n = 40
+    pts = [(ox + R, oy + R)] + [(ox + R + R*math.cos(math.pi/2 - ang/2 + ang*k/n + math.pi), oy + R + R*math.sin(math.pi/2 - ang/2 + ang*k/n + math.pi)) for k in range(n + 1)]
+    # centrado hacia arriba: reorientar el sector con el vértice abajo
+    cx, cy = ox + R, oy + 2*R*0 + 2
+    pts = [(cx, cy)] + [(cx + R*math.sin(-ang/2 + ang*k/n), cy + R*math.cos(-ang/2 + ang*k/n)) for k in range(n + 1)]
+    poly(c, pts, col); stroke_poly(c, pts)
+    # solapa lateral
+    a = ang/2
+    tx, ty = pts[-1]
+    tab(c, cx, cy, tx, ty, 1, 0, 5)
+    if stars:
+        for (fx, fy) in ((.35, .45), (.65, .6), (.45, .8), (.6, .3), (.3, .7)):
+            sx, sy = cx + R*fy*math.sin((fx - .5)*ang), cy + R*fy*math.cos((fx - .5)*ang)
+            star = []
+            for k in range(10):
+                aa = -math.pi/2 + k*math.pi/5; r = 2.6 if k % 2 == 0 else 1.1
+                star.append((sx + r*math.cos(aa), sy + r*math.sin(aa)))
+            poly(c, star, YEL)
+    caption(c, ox + 4, oy + R + 6, 'Doblar en cono y pegar la solapa', 2.8)
+    return 2*R*math.sin(ang/2) + 8, R + 8
+
+BRN = C('7A4B2A')
+
+# ----- datos de accesorios por personaje -----
+def acc_for(slug, spec):
+    A = []          # (titulo, ancho, alto, shape, col, col2, cantidad, tabside)
+    body = spec.get('arm', WHITE)
+    hc = spec.get('head', WHITE)
+    if slug == 'leon': A += [('Orejas', 14, 11, 'ear', C('F6B72E'), C('D9701C'), 2), ('Cola', 12, 32, 'tail', C('F6B72E'), C('D9701C'), 1)]
+    elif slug == 'panda': A += [('Orejas', 15, 12, 'ear', BLACK, BLACK, 2), ('Colita', 10, 10, 'knob', WHITE, WHITE, 1)]
+    elif slug == 'tigre': A += [('Orejas', 14, 11, 'ear', ORG, C('FFE0C0'), 2), ('Cola', 12, 32, 'tail', ORG, BLACK, 1)]
+    elif slug == 'elefante': A += [('Orejas grandes', 28, 30, 'ear_big', C('8D99AB'), C('F0B5C0'), 2), ('Colita', 8, 18, 'tail', C('A8B3C2'), C('6E7A8C'), 1)]
+    elif slug == 'pirata': A += [('Espada', 12, 36, 'sword', GRY, GRY, 1), ('Parche (decoración)', 9, 9, 'knob', BLACK, BLACK, 1)]
+    elif slug == 'robot': A += [('Antena', 12, 24, 'antenna', RED, RED, 1), ('Tornillos laterales', 9, 9, 'knob', C('C3CDD8'), C('8A94A6'), 2)]
+    elif slug == 'princesa': A += [('Varita', 18, 30, 'star_wand', YEL, YEL, 1)]
+    elif slug == 'hada': A += [('Alas', 30, 34, 'wing', C('BFE6FF'), C('E6F5FF'), 2), ('Varita', 18, 30, 'star_wand', YEL, YEL, 1)]
+    elif slug == 'caballero': A += [('Penacho', 12, 26, 'plume', RED, RED, 1), ('Escudo', 24, 28, 'shield', RED, RED, 1)]
+    elif slug == 'cohete': A += [('Aletas', 22, 30, 'fin', RED, RED, 3), ('Punta del cohete', 16, 20, 'spike', RED, RED, 1)]
+    elif slug == 'auto': A += [('Ruedas', 16, 16, 'wheel', C('2A2F3A'), C('B8C2CF'), 4)]
+    elif slug == 'oso': A += [('Orejas', 14, 12, 'ear', C('9A5B34'), C('D9A066'), 2), ('Colita', 10, 10, 'knob', C('9A5B34'), C('9A5B34'), 1)]
+    elif slug == 'alien': A += [('Antenas', 10, 28, 'antenna', C('B79BEB'), C('B79BEB'), 2)]
+    elif slug == 'vaquero': A += [('Estrella de sheriff', 14, 14, 'star_wand', YEL, YEL, 1)]
+    elif slug == 'dino': A += [('Cresta', 12, 14, 'spike', C('2A7A3E'), C('2A7A3E'), 4), ('Cola', 14, 40, 'tail', GREEN, C('2A7A3E'), 1)]
+    elif slug == 'mago': A += [('Varita', 18, 30, 'star_wand', YEL, YEL, 1)]
+    elif slug == 'superheroe': A += [('Capa', 36, 46, 'cape', PUR, C('B79BEB'), 1, 'top')]
+    elif slug == 'astronauta': A += [('Antena', 10, 22, 'antenna', RED, RED, 1)]
+    elif slug == 'explorador': A += [('Binoculares (decoración)', 16, 10, 'knob', BLACK, BLACK, 1)]
+    elif slug == 'mono': A += [('Orejas', 14, 14, 'ear', C('8B5A2B'), C('F2D3AE'), 2), ('Cola larga', 12, 46, 'tail', C('8B5A2B'), C('F2D3AE'), 1)]
+    elif slug == 'fuego': A += [('Llamas', 16, 24, 'flame', RED, YEL, 3)]
+    elif slug == 'barco': A += [('Mástil con bandera', 26, 44, 'flag', RED, RED, 1), ('Bandera chica', 20, 24, 'flag', YEL, YEL, 1)]
+    elif slug == 'perro': A += [('Orejas caídas', 14, 22, 'ear_dog', C('9A6A3C'), C('9A6A3C'), 2), ('Cola', 12, 28, 'tail', WHITE, C('9A6A3C'), 1)]
+    elif slug == 'castillo': A += [('Banderines', 18, 26, 'flag', RED, RED, 2)]
+    return A
+
+def hat_pieces(c, slug, spec):
+    """devuelve lista de piezas (titulo, ancho, alto, fn(ox,oy))"""
+    P = []
+    def add(title, wh, fn): P.append((title, wh[0], wh[1], fn))
+    if slug == 'vaquero':
+        col = C('8B5A2B'); band = YEL
+        add('Sombrero · copa', (66, 66), lambda ox, oy: lid(c, ox, oy, 43, 12, col, col, lambda c_, cl: rect(c_, cl['n'][0], cl['n'][1] + cl['n'][3] - 3, cl['n'][2], 3, band)))
+        add('Sombrero · ala (recortar el centro)', (68, 74), lambda ox, oy: brim(c, ox, oy, 66, 43, col, band))
+    elif slug == 'explorador':
+        col = C('C9B27A'); band = BRN
+        add('Sombrero · copa', (66, 66), lambda ox, oy: lid(c, ox, oy, 43, 12, col, col, lambda c_, cl: rect(c_, cl['n'][0], cl['n'][1] + cl['n'][3] - 3, cl['n'][2], 3, band)))
+        add('Sombrero · ala', (68, 74), lambda ox, oy: brim(c, ox, oy, 64, 43, col, band))
+    elif slug == 'pirata':
+        add('Pañuelo pirata', (66, 66), lambda ox, oy: lid(c, ox, oy, 43, 12, RED, RED, lambda c_, cl: [ell(c_, cl['top'][0] + cl['top'][2]*fx, cl['top'][1] + cl['top'][3]*fy, 1.8, 1.8, WHITE) for fx, fy in ((.2, .2), (.5, .3), (.8, .2), (.3, .6), (.7, .6), (.5, .85), (.15, .85), (.85, .85))]))
+        add('Nudo (pegar atrás)', (20, 12), lambda ox, oy: flat(c, ox, oy, 16, 10, 'spike', RED, RED))
+    elif slug == 'mago':
+        add('Sombrero · cono', (126, 70), lambda ox, oy: cone(c, ox, oy, 62, 172, BLUE, YEL, True))
+        add('Sombrero · ala (recortar el centro)', (68, 74), lambda ox, oy: brim(c, ox, oy, 64, 43, BLUE, YEL))
+    elif slug == 'caballero':
+        add('Casco · tapa', (66, 66), lambda ox, oy: lid(c, ox, oy, 43, 12, C('9AA5B5'), C('B8C2CF')))
+    elif slug == 'princesa':
+        add('Corona', (176, 30), lambda ox, oy: crown_tube(c, ox, oy, 42, 8, 3, 8, YEL, RED))
+    elif slug == 'castillo':
+        add('Almenas (se pegan arriba)', (176, 30), lambda ox, oy: crown_tube(c, ox, oy, 42, 8, 3, 8, C('A9B1BC'), None, tri=False))
+    elif slug == 'astronauta':
+        def pack(ox, oy):
+            def paint(k, r):
+                rect(c, *r, C('D5DCE6'))
+                if k == 'front': rect(c, r[0] + r[2]*.2, r[1] + r[3]*.2, r[2]*.6, r[3]*.3, C('9AA5B5')); ell(c, r[0] + r[2]*.35, r[1] + r[3]*.7, 1.4, 1.4, RED); ell(c, r[0] + r[2]*.65, r[1] + r[3]*.7, 1.4, 1.4, BLUE)
+            return cross(c, ox, oy, 22, 10, 28, paint)
+        add('Mochila espacial (caja)', (42, 76), pack)
+    elif slug == 'superheroe':
+        pass
+    return P
+
+def pack_pieces(c, pieces, x0=14, y0=24, xmax=196, ymax=282, gap=8):
+    """acomoda piezas en filas"""
+    x, y, rowh = x0, y0, 0
+    for title, w, h, fn in pieces:
+        if x + w > xmax and x > x0: x = x0; y += rowh + gap; rowh = 0
+        fn(x, y)
+        caption(c, x, y - 3, title, 3.2, True)
+        x += w + gap; rowh = max(rowh, h + 4)
+    return y + rowh
+
+def page_body(c, name, slug, spec, n, total):
+    """hoja A: cabeza (con cara IA), torso y extremidades"""
+    c.saveState(); c.translate(0, PH*mm); c.scale(mm, -mm)
+    hs = 42
+    def hp(k, r):
+        draw_face_cell(c, spec, k, r)
+        if k == 'front': draw_img(c, face_img(slug), r)
+    hw, hh = cross(c, 14, 12, hs, hs, hs, hp)
+    long_rocket = slug == 'cohete'
+    th = 68 if long_rocket else 34
+    if not long_rocket:
+        torso(c, 22, 12 + hh + 10, 32, 18, th, spec)
+    ox = 148
+    limb(c, ox, 18, 11, 30, spec.get('arm', WHITE), spec.get('arm_tip', SKIN), .28)
+    limb(c, ox, 62, 11, 30, spec.get('arm', WHITE), spec.get('arm_tip', SKIN), .28)
+    limb(c, ox, 108, 11, 26, spec.get('leg', WHITE), spec.get('leg_tip', BLACK), .3)
+    limb(c, ox, 148, 11, 26, spec.get('leg', WHITE), spec.get('leg_tip', BLACK), .3)
+    c.restoreState()
+    c.setFillColorRGB(.1, .1, .1); c.setFont('Helvetica-Bold', 16); c.drawString(104*mm, (PH - 232)*mm, name)
+    c.setFont('Helvetica', 7.5)
+    lines = ['Hoja 1 de 2: cuerpo.', 'Línea negra continua: cortar.', 'Línea punteada: doblar hacia adentro.', 'Solapas grises: llevan el pegamento.', 'Cabeza: 1 · Torso: 1 · Brazos: 2 · Piernas: 2', 'Papel ilustración 150–200 g, sin escalar.']
+    if long_rocket: lines.insert(1, 'El torso largo del cohete está en la hoja 2.')
+    for i, t in enumerate(lines): c.drawString(104*mm, (PH - 239 - i*4.4)*mm, t)
+    c.setFont('Helvetica-Bold', 8); c.drawRightString(200*mm, 10*mm, f'{n:02d} / {total}')
+    c.showPage()
+
+def page_acc(c, name, slug, spec, n, total):
+    """hoja B: accesorios planos con solapa, sombrero 3D y piezas extra"""
+    c.saveState(); c.translate(0, PH*mm); c.scale(mm, -mm)
+    pieces = []
+    if slug == 'cohete':
+        pieces.append(('Torso largo (doble)', 18*2 + 32, 18*2 + 68*2, lambda ox, oy: torso(c, ox, oy, 32, 18, 68, spec)))
+    pieces += hat_pieces(c, slug, spec)
+    for A in acc_for(slug, spec):
+        title, w, h, shape, col, col2, cnt = A[:7]; side = A[7] if len(A) > 7 else 'bottom'
+        for k in range(cnt):
+            t = f'{title}' + (f' ({k+1}/{cnt})' if cnt > 1 else '')
+            pieces.append((t, max(w, 18) + 4, h + 12, (lambda ox, oy, w=w, h=h, shape=shape, col=col, col2=col2, side=side: flat(c, ox, oy + (7 if side == 'top' else 0), w, h, shape, col, col2, side))))
+    pack_pieces(c, pieces)
+    c.restoreState()
+    c.setFillColorRGB(.1, .1, .1); c.setFont('Helvetica-Bold', 14); c.drawString(14*mm, (PH - 12)*mm, f'{name} · accesorios')
+    c.setFont('Helvetica', 7.5)
+    c.drawString(14*mm, 10*mm, 'Hoja 2 de 2: piezas con solapa gris. Pegá cada pieza por su solapa (línea punteada = doblez).')
+    c.setFont('Helvetica-Bold', 8); c.drawRightString(200*mm, 10*mm, f'{n:02d} / {total}')
+    c.showPage()
+
+def build_v2(path):
     c = canvas.Canvas(path, pagesize=(PW*mm, PH*mm))
     c.setTitle('Moldes de papel — 24 personajes'); c.setAuthor('Mundo Papel')
     cover_page(c)
-    for i, (name, slug, spec) in enumerate(CH, 1): page_for(c, name, slug, spec, i)
+    for i, (name, slug, spec) in enumerate(CH, 1):
+        spec = Spec(spec)
+        for k in ('front', 'front_pre', 'side_fn', 'back_fn'): spec.pop(k, None)
+        if slug not in SKIN_CHARS and slug in [f[:-4] for f in os.listdir(FACES)]:
+            spec['head'] = border_color(slug)
+        if slug in ('pirata', 'vaquero', 'explorador', 'mago'):
+            spec['cover'] = ({'pirata': C('5A3418'), 'vaquero': C('5A3418'), 'explorador': C('5A3418'), 'mago': WHITE}[slug], 'hair')
+        if slug == 'castillo': spec['cover'] = None; spec.pop('cover')
+        page_body(c, name, slug, spec, i, len(CH))
+        page_acc(c, name, slug, spec, i, len(CH))
     c.save()
 
 if __name__ == '__main__':
-    import sys; build(sys.argv[1] if len(sys.argv) > 1 else 'MOLDES-CAT02.pdf')
+    import sys; build_v2(sys.argv[1] if len(sys.argv) > 1 else 'MOLDES-CAT02.pdf')
