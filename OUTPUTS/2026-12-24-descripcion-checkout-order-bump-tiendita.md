@@ -34,7 +34,17 @@ Reglas (`WIKI/aumento-de-aov.md` y el brief): descripción que convierte (no sol
 > ¿Ya armaron sus juguetes? Ahora pueden **venderlos**. La tiendita viene con frutas, verduras y comidas de papel para armar, billetes y monedas de juguete, etiquetas de precio y carteles. Una tarde entera de «¿cuánto sale?» y «¡pase, pase!» sin pantallas.
 > 36 moldes · instrucciones en español · imprimís las veces que quieras. Se entrega en tu correo con el pedido.
 
-## Imagen
+## Versión para el checkout de Impultienda (entra en las 3-4 líneas del recuadro)
+
+**Descripción (148 caracteres):**
+> Jugá al súper y a la comidita con 36 moldes para imprimir y armar: frutas, verduras y comidas de papel, más billetes, monedas, etiquetas y carteles.
+
+Motivo: el recuadro del bump corta el texto a las 4 líneas, así que lo importante (los 36 moldes y el dinero de juguete) tiene que ir al principio y en pocas palabras. La versión larga queda para la página de ventas.
+
+## Portadas (miden unos 60 px en el checkout)
+`CREATIVOS/entregas/2026-12-24/juguetes-de-papel/ORDER-BUMP-TIENDA/portada/`: `PORTADA-principal-1080.jpg` («+2000 Juguetes de papel») y `PORTADA-bump-1080.jpg` («Tiendita de papel · +36 piezas»). Un motivo grande y pocas palabras, para que se lean pequeñas.
+
+## Imagen (primera versión, reemplazada por las portadas de arriba)
 `CREATIVOS/entregas/2026-12-24/juguetes-de-papel/ORDER-BUMP-TIENDA/portada/PORTADA-order-bump-1080x1080.jpg` (no lleva precio).
 
 ## Antes de publicar
