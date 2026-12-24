@@ -171,6 +171,96 @@ def pieza_sandia(c):
     instructions(c, 214, 22, 70, 'sandia', ['Imprimí esta hoja al 100% en papel de 150 g.', 'Cortá por la línea continua exterior, con tijera.', 'Doblá hacia adentro todas las líneas punteadas.', 'Pegá las 4 solapas largas por dentro, a los lados de los triángulos.', 'Pegá la solapa del extremo para cerrar. ¡Ya tenés tu rodaja de sandía!'])
     return 'Sandía', f'Prisma triangular: lados de {L:.0f} mm, base de {b:.0f} mm, espesor {d:.0f} mm'
 
+
+# ======= FORMA 2 (versión del ejemplo): PRISMA TRIANGULAR con la disposición «en abanico» =======
+def pieza_sandia_ejemplo(c):
+    col = rgb(border_rgb('sandia'))
+    art0 = Image.open(os.path.join(ART, 'sandia.png')).convert('RGB'); W0 = art0.width
+    crop = art0.crop((int(W0*.2), int(W0*.2), int(W0*.8), int(W0*.8))).resize((480, 480), Image.LANCZOS).convert('RGBA')
+    m_ = Image.new('L', (480, 480), 0); ImageDraw.Draw(m_).ellipse((38, 38, 442, 442), fill=255)
+    crop.putalpha(m_.filter(ImageFilter.GaussianBlur(38))); tmpf = os.path.join(ART, '_sandia_tmp.png'); crop.save(tmpf); fimg = ImageReader(tmpf)
+    # proporciones medidas del ejemplo: base 312, lados 380, profundidad 145 (px) -> escala a mm
+    s_ = 80.0; b = s_*312/380; d = s_*145/380; ht = math.sqrt(s_*s_ - (b/2)**2)
+    C0 = (0.0, 0.0); B = (0.0, b); A = (ht, b/2)
+    n1 = (b/2/s_, -ht/s_); n2 = (b/2/s_, ht/s_)
+    add = lambda p, n, k=1: (p[0] + n[0]*d*k, p[1] + n[1]*d*k)
+    M = [C0, A, add(A, n1), add(C0, n1)]
+    Q = [B, A, add(A, n2), add(B, n2)]
+    v = (A[0]/s_, A[1]/s_); t = B[0]*v[0] + B[1]*v[1]; pr = (t*v[0], t*v[1])
+    Bm = (2*pr[0] - B[0], 2*pr[1] - B[1])
+    F1 = [add(C0, n1), add(A, n1), add(Bm, n1)]
+    T = [C0, B, A]
+    R = [(-d, 0), (0, 0), (0, b), (-d, b)]
+    allp = [p for f in (M, Q, F1, T, R) for p in f]
+    minx = min(p[0] for p in allp) - 12; maxx = max(p[0] for p in allp) + 12; miny = min(p[1] for p in allp) - 12; maxy = max(p[1] for p in allp) + 12
+    sc = min(1.0, 178/(maxx - minx), 188/(maxy - miny))
+    ox, oy = 10 - minx*sc, 10 - miny*sc
+    X = lambda p: (ox + p[0]*sc, oy + p[1]*sc)
+    P = lambda f: [X(p) for p in f]
+    rnd = random.Random(11)
+    rind = (.3, .62, .3); rindd = (.1, .4, .18); cream = (.98, .96, .86); lgreen = (.62, .8, .5)
+    # --- solapas (5): arriba y abajo de la cáscara, extremo de M/Q, y dos en el segundo triángulo
+    def edge_out(p, q, ref):
+        mx, my = (p[0] + q[0])/2, (p[1] + q[1])/2; vx, vy = q[0]-p[0], q[1]-p[1]; L = math.hypot(vx, vy); nx, ny = vy/L, -vx/L
+        if (ref[0]-mx)*nx + (ref[1]-my)*ny > 0: nx, ny = -nx, -ny
+        return (nx, ny)
+    cen = lambda f: (sum(p[0] for p in f)/len(f), sum(p[1] for p in f)/len(f))
+    Rp, Mp, Qp, F1p, Tp = P(R), P(M), P(Q), P(F1), P(T)
+    for (p, q, ref) in ((Rp[0], Rp[1], cen(Rp)), (Rp[3], Rp[2], cen(Rp)), (Mp[1], Mp[2], cen(Mp)), (F1p[0], F1p[2], cen(F1p)), (F1p[1], F1p[2], cen(F1p))):
+        hatch_tab(c, p, q, edge_out(p, q, ref), 8)
+    def band(face, edge, wgreen=3.8, wwhite=7.0):
+        c.saveState(); c.clipPath(path_of(c, face), stroke=0, fill=0)
+        c.setLineCap(0); c.setStrokeColorRGB(*cream); c.setLineWidth(2*wwhite*sc); c.line(edge[0][0], edge[0][1], edge[1][0], edge[1][1])
+        c.setStrokeColorRGB(*rind); c.setLineWidth(2*wgreen*sc); c.line(edge[0][0], edge[0][1], edge[1][0], edge[1][1]); c.restoreState()
+    def flesh(face, edge, nseeds, face_art=False):
+        c.setFillColorRGB(*col); c.drawPath(path_of(c, face), stroke=0, fill=1)
+        band(face, edge)
+        c.saveState(); c.clipPath(path_of(c, face), stroke=0, fill=0)
+        xs = [p[0] for p in face]; ys = [p[1] for p in face]; placed = 0; tries = 0
+        while placed < nseeds and tries < 400:
+            tries += 1; sx = rnd.uniform(min(xs), max(xs)); sy = rnd.uniform(min(ys), max(ys))
+            cx_, cy_ = cen(face)
+            # semillas lejos de la franja verde y entre sí
+            if not point_in(face, (sx, sy), 9*sc): continue
+            if dist_to_edge((sx, sy), edge) < 10*sc: continue
+            seed(c, sx, sy, 2.1*sc, rnd.uniform(-35, 35)); placed += 1
+        if face_art:
+            cx_, cy_ = cen(face); fw = 40*sc; image_in(c, fimg, cx_ - fw/2 + 4*sc, cy_ - fw/2, fw, fw)
+        c.restoreState()
+        c.setStrokeColorRGB(0, 0, 0); c.setLineWidth(.35); c.drawPath(path_of(c, face), stroke=1, fill=0)
+    def point_in(face, pt, margin=0):
+        x, y = pt; ins = False; n = len(face)
+        for i in range(n):
+            x1, y1 = face[i]; x2, y2 = face[(i+1) % n]
+            if (y1 > y) != (y2 > y) and x < (x2-x1)*(y-y1)/(y2-y1) + x1: ins = not ins
+        if not ins: return False
+        for i in range(n):
+            if dist_seg(pt, face[i], face[(i+1) % n]) < margin: return False
+        return True
+    def dist_seg(pt, a, b_):
+        ax_, ay_ = a; bx_, by_ = b_; px, py = pt; dx, dy = bx_-ax_, by_-ay_; L2 = dx*dx + dy*dy
+        t = max(0, min(1, ((px-ax_)*dx + (py-ay_)*dy)/L2)) if L2 else 0
+        return math.hypot(px-(ax_+t*dx), py-(ay_+t*dy))
+    def dist_to_edge(pt, edge): return dist_seg(pt, edge[0], edge[1])
+    # caras de pulpa: la franja verde va del lado de la cáscara
+    flesh(Mp, (Mp[0], Mp[3]), 3)                 # lado corto pegado a la cáscara (C0 -> C0+d*n)
+    flesh(Qp, (Qp[0], Qp[3]), 3)
+    flesh(Tp, (Tp[0], Tp[1]), 0, face_art=True)  # base del triángulo (junto a la cáscara)
+    flesh(F1p, (F1p[0], F1p[2]), 3)              # el lado de longitud b del segundo triángulo
+    # cáscara
+    c.setFillColorRGB(*rind); c.drawPath(path_of(c, Rp), stroke=0, fill=1)
+    c.setStrokeColorRGB(*rindd); c.setLineWidth(1.2)
+    for k in range(1, 4):
+        xx = Rp[0][0] + (Rp[1][0] - Rp[0][0])*k/4; p = c.beginPath(); p.moveTo(xx, Rp[0][1])
+        for tt in range(1, 21): p.lineTo(xx + 1.5*math.sin(tt*1.1 + k*2), Rp[0][1] + (Rp[3][1] - Rp[0][1])*tt/20)
+        c.drawPath(p, stroke=1, fill=0)
+    c.setStrokeColorRGB(0, 0, 0); c.setLineWidth(.35); c.drawPath(path_of(c, Rp), stroke=1, fill=0)
+    # pliegues
+    for a, b_ in ((Tp[0], Tp[1]), (Tp[0], Tp[2]), (Tp[1], Tp[2]), (Mp[3], Mp[2])): dashed(c, a, b_)
+    # etiquetas de las solapas de ejemplo
+    instructions(c, 196, 150 if False else 130, 90, 'sandia', ['Imprimí esta hoja al 100% en papel de 150 g.', 'Cortá por la línea continua exterior, con tijera.', 'Doblá hacia adentro todas las líneas punteadas.', 'Pegá las 5 solapas rayadas por dentro, cada una en el borde que le toca.', '¡Ya tenés tu rodaja de sandía!'])
+    return 'Sandía', f'Prisma triangular (base {b*sc:.0f} mm, lados {s_*sc:.0f} mm, espesor {d*sc:.0f} mm) · armado en abanico como el ejemplo'
+
 # =============================== FORMA 3: CONO (zanahoria) ===============================
 def pieza_zanahoria(c):
     base = border_rgb('zanahoria'); col = rgb(base); img0 = Image.open(os.path.join(ART, 'zanahoria.png')).convert('RGB')
@@ -224,7 +314,7 @@ def pieza_zanahoria(c):
 
 def build(path):
     c = canvas.Canvas(path, pagesize=(LW*mm, LH*mm)); c.setTitle('Frutas, verduras y comidas de papel — piezas de prueba'); c.setAuthor('Mundo Papel')
-    for fn in (pieza_tomate, pieza_sandia, pieza_zanahoria):
+    for fn in (pieza_tomate, pieza_sandia_ejemplo, pieza_zanahoria):
         c.saveState(); c.translate(0, LH*mm); c.scale(mm, -mm)
         name, desc = fn(c)
         c.restoreState()
