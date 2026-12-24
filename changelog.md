@@ -1,3 +1,7 @@
+## 2026-12-24 (order bump tiendita)
+**Procesado:** nada de RAW/ (producción)
+**Cambios:** CREATIVOS/entregas/2026-12-24/juguetes-de-papel/ORDER-BUMP-TIENDA-ENTREGA: 36 moldes de frutas, verduras y comidas (+ dinero, etiquetas y carteles), con las 5 comidas del usuario traducidas y corregidas.
+
 ## 2026-12-24
 **Procesado:** nada de RAW/ (trabajo de producción)
 **Cambios:** CREATIVOS/entregas/2026-12-24/juguetes-de-papel/PACK-ANUNCIOS: 12 imágenes restyleadas (textos estilo referencia sin panel + colores vibrantes), versiones 4x5 y 9x16; historial del ad-builder actualizado.
