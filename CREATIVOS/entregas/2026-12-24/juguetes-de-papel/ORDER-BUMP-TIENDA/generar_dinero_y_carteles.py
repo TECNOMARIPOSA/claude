@@ -166,28 +166,42 @@ def page_tags(c):
         text(c, PW/2, 10, 'Cortá por el contorno, doblá por la línea punteada del medio y apoyalo sobre sus dos bordes: se lee de los dos lados.', 7.8, INK, 'Helvetica')
         c.showPage()
 
-def sign(c, x, y, w, h, label, col, sub=None):
-    rr(c, x, y, w, h, 4, col, mix(col, INK, .4), .7)
-    rr(c, x + 2.5, y + 2.5, w - 5, h - 5, 3, None, WHITE, .6)
-    text(c, x + w/2, y + h/2 - (1 if sub else 3.2), label, 22 if len(label) <= 9 else 17, WHITE)
-    if sub: text(c, x + w/2, y + 5.5, sub, 7, WHITE, 'Helvetica')
+def tent_sign(c, x, y, w, h, label, col):
+    """cartel plegable al medio (w x h, mitad = h/2). La mitad de arriba va girada 180° para leerse derecha al pararlo."""
+    half = h/2; dark = mix(col, INK, .45)
+    rr(c, x, y, w, h, 4, col, None)
+    for yy, rot in ((y + half, True), (y, False)):
+        c.saveState(); c.translate((x + w/2)*mm, (yy + half/2)*mm)
+        if rot: c.rotate(180)
+        rr(c, -w/2 + 3, -half/2 + 3, w - 6, half - 6, 3, None, WHITE, .7)
+        size = 46
+        from reportlab.pdfbase.pdfmetrics import stringWidth
+        while stringWidth(label, 'Helvetica-Bold', size) > (w - 18)*mm and size > 8: size -= 1
+        fill(c, WHITE); c.setFont('Helvetica-Bold', size); c.drawCentredString(0, (-size*.13 + 1.2)*mm, label)
+        fill(c, mix(col, WHITE, .65)); c.setFont('Helvetica', 6); c.drawCentredString(0, (-half/2 + 6)*mm, 'MUNDO PAPEL')
+        c.restoreState()
+    rr(c, x, y, w, h, 4, None, mix(col, INK, .5), .7)
+    stroke(c, (.9, .9, .9), .35); c.setDash(1.4*mm, 1.2*mm); c.line(x*mm, (y + half)*mm, (x + w)*mm, (y + half)*mm); c.setDash()
+
 def page_signs(c):
     labels = [('FRUTAS', C('E5484D')), ('VERDURAS', C('3DAA55')), ('PANADERÍA', C('D9894E')), ('HELADERÍA', C('F77FB5')),
               ('SUPERMERCADO', C('2F6FD6')), ('CAJA', C('7A4CC2')), ('ABIERTO', C('3DAA55')), ('CERRADO', C('E5484D')),
-              ('COMIDITA', C('F28B30')), ('OFERTAS', C('F2A33A'))]
-    sw, sh = 95, 40; gx, gy = 5, 6
-    x0 = (PW - (2*sw + gx))/2; y0 = PH - 26 - sh
-    for i, (lab, col) in enumerate(labels):
-        sign(c, x0 + (i % 2)*(sw + gx), y0 - (i // 2)*(sh + gy), sw, sh, lab, col, 'Mundo Papel')
-    text(c, PW/2, PH - 12, 'CARTELES PARA LA TIENDA', 14, INK)
-    text(c, PW/2, 10, 'Pegá cada cartel en un cartón o doblalo por la mitad para que se pare solo.', 8, INK, 'Helvetica')
-    c.showPage()
+              ('COMIDITA', C('F28B30')), ('OFERTAS', C('F2A33A')), ('BIENVENIDOS', C('1FA79B')), ('¡GRACIAS!', C('E8508F'))]
+    sw, sh = 95, 74; gx, gy = 5, 6
+    x0 = (PW - (2*sw + gx))/2; y0 = PH - 30 - sh
+    for pi in range(2):
+        for i, (lab, col) in enumerate(labels[pi*6:(pi + 1)*6]):
+            tent_sign(c, x0 + (i % 2)*(sw + gx), y0 - (i // 2)*(sh + gy), sw, sh, lab, col)
+        text(c, PW/2, PH - 12, f'CARTELES PARA LA TIENDA · hoja {pi + 1} de 2', 14, INK)
+        text(c, PW/2, PH - 18.5, 'Carteles plegables: se paran solos sobre la mesa', 8.5, INK, 'Helvetica')
+        text(c, PW/2, 10, 'Cortá por el contorno, doblá por la línea punteada del medio y apoyalo sobre sus dos bordes: se lee de los dos lados.', 7.8, INK, 'Helvetica')
+        c.showPage()
 
 def cover(c):
     text(c, PW/2, PH - 40, 'TIENDITA DE PAPEL', 28, INK)
     text(c, PW/2, PH - 52, 'Dinero, etiquetas y carteles para jugar al súper, a la tienda y a la comidita', 11, INK, 'Helvetica')
     ys = PH - 80
-    for l in ['Contenido:', '· 3 hojas de billetes ($1, $5, $10, $20, $50 y $100) — 5 de cada uno', '· 1 hoja de monedas ($1, $5 y $10) — 11 de cada una', '· 2 hojas con 40 cartelitos de precio plegables (se paran solos)', '· 1 hoja con 10 carteles para la tienda', '',
+    for l in ['Contenido:', '· 3 hojas de billetes ($1, $5, $10, $20, $50 y $100) — 5 de cada uno', '· 1 hoja de monedas ($1, $5 y $10) — 11 de cada una', '· 2 hojas con 40 cartelitos de precio plegables (se paran solos)', '· 2 hojas con 12 carteles de tienda plegables (se paran solos)', '',
               'Imprimí al 100% (sin ajustar a la página), en papel común o de 90–120 g.', 'Los pesitos son dinero de juguete y no se parecen a ninguna moneda real.', 'Las frutas, verduras y comidas de papel vienen en otro archivo.']:
         text(c, 25, ys, l, 11 if l != 'Contenido:' else 13, INK, 'Helvetica' if l != 'Contenido:' else 'Helvetica-Bold', 'l'); ys -= 8
     c.showPage()
