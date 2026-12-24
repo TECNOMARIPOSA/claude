@@ -127,23 +127,44 @@ def page_coins(c):
     text(c, PW/2, PH - 12, 'MONEDAS DE JUGUETE', 14, INK)
     c.showPage()
 
-# ---------- etiquetas de precio y carteles ----------
-def price_tag(c, x, y, w, h, label, col):
-    rr(c, x, y, w, h, 2.5, col, mix(col, INK, .4), .5)
-    circ(c, x + 4.5, y + h/2, 1.7, WHITE, mix(col, INK, .4), .3)
-    rr(c, x + 8.5, y + 2.2, w - 11, h - 4.4, 1.5, WHITE, None)
-    text(c, x + 8.5 + (w - 11)/2, y + h/2 - 2.4, label, 11 if len(label) <= 4 else 8.5, mix(col, INK, .35))
+# ---------- etiquetas de precio: cartelitos plegables al medio (se paran solos) ----------
+def tent_tag(c, x, y, w, h, label, sub, col):
+    """w x h mm; se dobla por la mitad. La mitad de arriba va girada 180° para que ambas caras se lean derechas al pararlo."""
+    half = h/2; tint = mix(col, WHITE, .78); dark = mix(col, INK, .4)
+    for k, (yy, rot) in enumerate(((y + half, True), (y, False))):        # panel superior (y+half) girado, inferior derecho
+        rr(c, x, yy, w, half, 0, tint, None)
+        cx, cy = x + w/2, yy + half/2
+        c.saveState(); c.translate(cx*mm, cy*mm)
+        if rot: c.rotate(180)
+        # franja de color junto al borde libre (la base al pararlo) y carita de precio
+        fill(c, col); c.rect(-w/2*mm, (-half/2)*mm, w*mm, 4.2*mm, stroke=0, fill=1)
+        text(c, 0, -half/2 + 1.2, 'MUNDO PAPEL', 3.4, WHITE)
+        rr(c, -w/2 + 3, -half/2 + 6.5, w - 6, half - 10.5, 2.5, WHITE, col, .5)
+        size = (15 if sub else 18) if len(label) <= 3 else 15 if len(label) <= 4 else 10.5
+        text(c, 0, -half/2 + 6.5 + (half - 10.5)/2 - size*.13 + (2.0 if sub else 0), label, size, dark)
+        if sub: text(c, 0, -half/2 + 8.6, sub, 7.5, dark, 'Helvetica')
+        c.restoreState()
+    # contorno de corte y pliegue al medio
+    rr(c, x, y, w, h, 2.2, None, INK, .45)
+    stroke(c, (.35, .35, .35), .3); c.setDash(1.4*mm, 1.2*mm); c.line(x*mm, (y + half)*mm, (x + w)*mm, (y + half)*mm); c.setDash()
+
 def page_tags(c):
-    tw, th = 38, 20; cols = 5; gx, gy = 3, 3
-    x0 = (PW - (cols*tw + (cols - 1)*gx))/2; y0 = PH - 22 - th
-    labels = ['$1', '$2', '$3', '$5', '$8', '$10', '$12', '$15', '$20', '$25', '$30', '$40', '$50', '$60', '$80', '$100', 'OFERTA', '2x1', 'NUEVO', 'FRESCO']
-    pal = [C('F7D23F'), C('9ED86A'), C('7FC3F2'), C('F77FB5'), C('F2A33A')]
-    items = labels*2 + ['$1', '$2', '$5', '$10', '$20', '$50', '$3', '$8', '$15', '$30']
-    for i, lab in enumerate(items[:50]):
-        price_tag(c, x0 + (i % cols)*(tw + gx), y0 - (i // cols)*(th + gy), tw, th, lab, pal[i % 5])
-    text(c, PW/2, PH - 12, 'ETIQUETAS DE PRECIO', 14, INK)
-    text(c, PW/2, 10, 'Cortá cada etiqueta, pegala en el producto o colgala con un hilito del agujero.', 8, INK, 'Helvetica')
-    c.showPage()
+    tw, th = 38, 48; cols = 4; gx, gy = 4, 3.5
+    x0 = (PW - (cols*tw + (cols - 1)*gx))/2; y0 = PH - 26 - th
+    pal = [C('F7B731'), C('5CB85C'), C('3B8EDB'), C('E8508F'), C('F28B30')]
+    pages = [
+        [('$1', ''), ('$2', ''), ('$3', ''), ('$5', ''), ('$8', ''), ('$10', ''), ('$12', ''), ('$15', ''), ('$20', ''), ('$25', ''),
+         ('$30', ''), ('$40', ''), ('$50', ''), ('$60', ''), ('$80', ''), ('$100', ''), ('OFERTA', ''), ('2x1', ''), ('NUEVO', ''), ('FRESCO', '')],
+        [('$1', 'c/u'), ('$2', 'c/u'), ('$3', 'c/u'), ('$5', 'c/u'), ('$10', 'c/u'), ('$15', 'c/u'), ('$20', 'c/u'), ('$30', 'c/u'),
+         ('$5', 'el kilo'), ('$10', 'el kilo'), ('$15', 'el kilo'), ('$20', 'el kilo'), ('$25', 'el kilo'), ('$30', 'el kilo'), ('$40', 'el kilo'), ('$50', 'el kilo'),
+         ('$1', ''), ('$2', ''), ('$5', ''), ('$10', '')]]
+    for pi, items in enumerate(pages, 1):
+        for i, (lab, sub) in enumerate(items):
+            tent_tag(c, x0 + (i % cols)*(tw + gx), y0 - (i // cols)*(th + gy*1), tw, th, lab, sub, pal[i % 5])
+        text(c, PW/2, PH - 12, f'ETIQUETAS DE PRECIO · hoja {pi} de {len(pages)}', 14, INK)
+        text(c, PW/2, PH - 18.5, 'Cartelitos plegables: se paran solos sobre la mesa', 8.5, INK, 'Helvetica')
+        text(c, PW/2, 10, 'Cortá por el contorno, doblá por la línea punteada del medio y apoyalo sobre sus dos bordes: se lee de los dos lados.', 7.8, INK, 'Helvetica')
+        c.showPage()
 
 def sign(c, x, y, w, h, label, col, sub=None):
     rr(c, x, y, w, h, 4, col, mix(col, INK, .4), .7)
@@ -166,7 +187,7 @@ def cover(c):
     text(c, PW/2, PH - 40, 'TIENDITA DE PAPEL', 28, INK)
     text(c, PW/2, PH - 52, 'Dinero, etiquetas y carteles para jugar al súper, a la tienda y a la comidita', 11, INK, 'Helvetica')
     ys = PH - 80
-    for l in ['Contenido:', '· 3 hojas de billetes ($1, $5, $10, $20, $50 y $100) — 5 de cada uno', '· 1 hoja de monedas ($1, $5 y $10) — 11 de cada una', '· 1 hoja con 50 etiquetas de precio', '· 1 hoja con 10 carteles para la tienda', '',
+    for l in ['Contenido:', '· 3 hojas de billetes ($1, $5, $10, $20, $50 y $100) — 5 de cada uno', '· 1 hoja de monedas ($1, $5 y $10) — 11 de cada una', '· 2 hojas con 40 cartelitos de precio plegables (se paran solos)', '· 1 hoja con 10 carteles para la tienda', '',
               'Imprimí al 100% (sin ajustar a la página), en papel común o de 90–120 g.', 'Los pesitos son dinero de juguete y no se parecen a ninguna moneda real.', 'Las frutas, verduras y comidas de papel vienen en otro archivo.']:
         text(c, 25, ys, l, 11 if l != 'Contenido:' else 13, INK, 'Helvetica' if l != 'Contenido:' else 'Helvetica-Bold', 'l'); ys -= 8
     c.showPage()
