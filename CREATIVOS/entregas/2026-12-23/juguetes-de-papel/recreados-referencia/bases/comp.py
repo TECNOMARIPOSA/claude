@@ -72,7 +72,7 @@ navy_banner(im,(60,60,1020,290),[([('+2000',YEL),('JUGUETES',WH)],104),([('DE',C
 seal(im,(540,470),150,[('+3 BONOS',60,WH),('GRATIS',60,YEL)])
 save(im,'out1.png')
 # ---- 2
-im=load('n2_fix.png')
+im=load('v2.png')
 outline_text(im,540,150,'+2000',230,(255,150,20),stroke=18)
 outline_text(im,540,310,'Juguetes de Papel',100,WH,stroke=14,outline=(20,70,160))
 seal(im,(190,530),130,[('PARA',44,WH),('IMPRIMIR',44,YEL),('EN CASA',44,WH)])
@@ -85,7 +85,7 @@ rbox(im,(190,300,890,430),[('+3 BONOS GRATIS',68,YEL)],fill=PINK)
 rbox(im,(260,480,820,600),[('IMPRIMÍ · CORTÁ · ARMÁ',50,WH)],fill=GRN)
 save(im,'out3.png')
 # ---- 4
-im=load('n4_fix.png')
+im=load('v4.png')
 outline_text(im,540,130,'+2000',210,(255,150,20),stroke=18)
 outline_text(im,540,262,'Juguetes de Papel',96,WH,stroke=13,outline=(20,70,160))
 ribbon(im,(120,330,700,430),'PARA IMPRIMIR EN CASA',PINK,50)
