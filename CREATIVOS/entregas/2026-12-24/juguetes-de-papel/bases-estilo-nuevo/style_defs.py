@@ -64,15 +64,3 @@ def title_block(im,l1,parts2,sub,y=40):
     tline(im,425,y+162,parts2,110,stroke=9,outline=WH,maxw=720,shadow=True)
     brush(im,(120,y+235,790,y+312),(255,190,215),seed=5,amp=7)
     tline(im,455,y+274,[(sub,(60,25,45))],44,maxw=620)
-# ---- dos muestras con el estilo del ejemplo
-BURST=[('+3',66,RED,6),('BONOS',42,BLK,0),('GRATIS',42,BLK,0)]
-im=load('../rec/n1.png')
-title_block(im,'Más de 2000',[('Juguetes',RED),('de Papel',(30,90,230))],'Imprimí · Cortá · Doblá · Jugá')
-starburst(im,(945,165),125,BURST)
-strip_and_button(im)
-save(im,'estilo_A_REC01.png')
-im=load('val1.png')
-title_block(im,'Un juguete dura una semana.',[('Esto,',RED),('mil tardes.',(30,90,230))],'+2000 juguetes de papel para imprimir')
-starburst(im,(945,165),125,BURST)
-strip_and_button(im)
-save(im,'estilo_B_VAL01.png')
