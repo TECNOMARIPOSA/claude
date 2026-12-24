@@ -1,3 +1,7 @@
+## 2026-12-24 (plan V3)
+**Procesado:** nada de RAW/
+**Cambios:** CREATIVOS/entregas/2026-12-24/juguetes-de-papel/PLAN-ESCALADO-Y-TANDAS-V3.md (semáforo de escalado con equilibrio 5,52, tanda de vacaciones lista para cargar y cola de 5 tandas).
+
 ## 2026-12-24 (métricas)
 **Procesado:** métricas de Meta 23–24/12 (CSV del usuario); nada de RAW/
 **Cambios:** historial de resultados del ad-builder actualizado con el análisis (CTR vs conversión, CTR de equilibrio ~1,05 %, ventas reales 5 contra 2 atribuidas).
