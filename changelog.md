@@ -1,3 +1,7 @@
+## 2026-12-24 (métricas)
+**Procesado:** métricas de Meta 23–24/12 (CSV del usuario); nada de RAW/
+**Cambios:** historial de resultados del ad-builder actualizado con el análisis (CTR vs conversión, CTR de equilibrio ~1,05 %, ventas reales 5 contra 2 atribuidas).
+
 ## 2026-12-24 (checkout del order bump)
 **Procesado:** nada de RAW/
 **Cambios:** OUTPUTS/2026-12-24-descripcion-checkout-order-bump-tiendita.md guardado y enlazado en WIKI/index.md; portada 1080×1080 del bump en ORDER-BUMP-TIENDA/portada/.
