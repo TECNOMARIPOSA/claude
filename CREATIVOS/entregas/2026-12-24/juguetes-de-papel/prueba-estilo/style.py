@@ -33,9 +33,9 @@ def starburst(base,c,r,lines,fill=(255,224,40)):
         a=k*2*math.pi/60;rr=r if k%2==0 else r*0.9;pts.append((cx+rr*math.cos(a),cy+rr*math.sin(a)))
     sh=Image.new('RGBA',base.size,(0,0,0,0));ImageDraw.Draw(sh).polygon([(x+5,y+9) for x,y in pts],fill=(0,0,0,100));base.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)))
     d.polygon(pts,fill=fill,outline=WH,width=8)
-    n=len(lines)
+    offs=[-0.42,0.08,0.46]
     for i,(t,size,col,st) in enumerate(lines):
-        yy=cy-r*0.36+(r*0.92/n)*(i+0.5)
+        yy=cy+r*offs[i]
         chord=2*math.sqrt(max(r*r*0.8-(yy-cy)**2,1))
         while d.textlength(t,font=f(size))>chord*0.92: size-=2
         d.text((cx,yy),t,font=f(size),fill=col,anchor='mm',stroke_width=st,stroke_fill=WH)
