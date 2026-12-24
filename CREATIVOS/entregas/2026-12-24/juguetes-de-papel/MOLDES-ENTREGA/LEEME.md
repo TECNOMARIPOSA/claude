@@ -5,15 +5,15 @@ Diseños originales. Las caras fueron ilustradas con IA y los moldes se generaro
 ## Contenido
 | Carpeta | Qué trae |
 |---|---|
-| `1-CAT02-24-personajes/` | `MOLDES-CAT02.pdf`: los 24 personajes del mosaico CAT_02 (73 páginas A4 apaisadas: portada + 3 hojas por personaje). También `VISTA-MOLDES.jpg` y el anuncio `CAT_02_mosaico-2000_4x5.jpg`. |
-| `2-REC-VAL-39-personajes/` | `MOLDES-REC-VAL.pdf`: los 39 personajes de REC_02, REC_04 y VAL_01 (118 páginas A4 apaisadas: portada + 3 hojas por personaje). También `VISTA-MOLDES-REC-VAL.jpg`. |
+| `1-CAT02-24-personajes/` | `MOLDES-CAT02.pdf`: los 24 personajes del mosaico CAT_02 (55 páginas A4 apaisadas: portada + 2 o 3 hojas por personaje). También `VISTA-MOLDES.jpg` y el anuncio `CAT_02_mosaico-2000_4x5.jpg`. |
+| `2-REC-VAL-39-personajes/` | `MOLDES-REC-VAL.pdf`: los 39 personajes de REC_02, REC_04 y VAL_01 (82 páginas A4 apaisadas: portada + 2 o 3 hojas por personaje). También `VISTA-MOLDES-REC-VAL.jpg`. |
 | `caras-originales/` | Las 63 caras en JPG 1024×1024, por si querés usarlas sueltas o regenerar alguna. |
 | `fuente-generadores/` | Los scripts que arman los PDF (Python + reportlab). Se corren desde la carpeta `MOLDES-CAT02/` del repo (necesitan `caras/` y `caras2/`): `python3 generar_moldes_v3.py <carpeta>`. |
 
-## Cómo se arma cada personaje (3 hojas A4 apaisadas)
+## Cómo se arma cada personaje (2 hojas A4 apaisadas; 3 si lleva sombrero)
 - **Hoja 1:** cabeza (cubo de 42 mm con la cara en el frente) y 2 brazos.
-- **Hoja 2:** torso y 2 piernas. En los cohetes el torso es el doble de largo.
-- **Hoja 3:** piezas planas con solapa (orejas, colas, alas, antenas, aletas, banderines…) y sombreros o coronas en 3D donde corresponde.
+- **Hoja 2:** torso, 2 piernas y las piezas planas con solapa (orejas, colas, alas, antenas, aletas, banderines…) en los huecos libres. En los cohetes el torso es el doble de largo.
+- **Hoja 3 (solo 9 personajes):** los sombreros 3D grandes y lo que no entró en las hojas anteriores. Son Astronauta, Caballero, Explorador, Mago, Pirata y Vaquero (CAT_02), y Caballera, Capitán pirata y Pirata de parche derecho (REC/VAL).
 - Cada pieza es una tira de 4 caras con tapas arriba y abajo, como el molde de ejemplo. Solapas grises: pegamento. Línea continua: cortar. Línea punteada: doblar.
 - Imprimir al 100% (sin ajustar a la página) en papel de 150 a 200 g.
 
