@@ -1,3 +1,7 @@
+## 2026-12-26
+**Procesado:** nada de RAW/
+**Cambios:** OUTPUTS/2026-12-26-order-bump-2-diagnostico-y-propuesta.md guardado y enlazado en WIKI/index.md.
+
 ## 2026-12-24 (plan V3)
 **Procesado:** nada de RAW/
 **Cambios:** CREATIVOS/entregas/2026-12-24/juguetes-de-papel/PLAN-ESCALADO-Y-TANDAS-V3.md (semáforo de escalado con equilibrio 5,52, tanda de vacaciones lista para cargar y cola de 5 tandas).
