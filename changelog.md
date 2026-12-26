@@ -1,3 +1,7 @@
+## 2026-12-26 (métricas día por día)
+**Procesado:** 7 CSV de Meta (20–26/12) y presupuestos por día (usuario); nada de RAW/
+**Cambios:** historial con tabla diaria, neto ≈ +41 USD, atribución al día del clic y límites de gasto por conjunto desde el 26/12.
+
 ## 2026-12-26 (métricas del día)
 **Procesado:** CSV de Meta del 26/12 (usuario); nada de RAW/
 **Cambios:** historial con 26/12 (0 compras, CPM bajo, pagos por visita a la mitad) y corrección del cálculo 25–26/12.
