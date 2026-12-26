@@ -83,3 +83,12 @@ Cortes dentro de una tanda (regla de `WIKI/testeo-de-creativos.md`): apagar un a
 
 ## 6. Registro
 Después de cada tanda anotar en `claude/skills/ad-builder/references/historial-resultados.md`: gasto, CTR, CPC, carga, pagos iniciados, compras y CPA por anuncio.
+
+## 7. Actualización 26/12: tanda T3 (repetición de T2) programada
+El usuario programó un conjunto **T3** con tigre, zorro y nene de la tanda 2, que no recibieron gasto (1Tigre 0,35 USD, 3Nene 0,13, 5Zorro 1,79 con una sola compra anómala).
+- Son anuncios **sin testear** (menos de 200 impresiones salvo el zorro), así que repetirlos en un conjunto propio es válido (`WIKI/testeo-de-creativos.md`: no matar anuncios con potencial solo porque gastaron poco).
+- **Gasto mínimo del conjunto: 30 %** de la campaña; es la razón por la que no entregaron en T2.
+- Nombre del anuncio con la fecha original y `#2` (ej. `21/12 - 3 #2`); un conjunto no puede llevar dos fechas.
+- **Solo una tanda nueva por vez:** la tanda de vacaciones espera a que T3 gaste 11–16 USD.
+- Verificar el estado real al activarla (V3). Versiones listas para todas las ubicaciones en `PACK-UBICACIONES-PANTALLAS/`.
+- Zorro: vigilar la tasa de carga (36 % en la primera pasada); si sigue bajo 50 %, es tráfico de baja calidad.
