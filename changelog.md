@@ -1,3 +1,7 @@
+## 2026-12-26 (métricas 20–26/12)
+**Procesado:** CSV de Meta 20–26/12 (usuario); nada de RAW/
+**Cambios:** historial de resultados del ad-builder con el análisis (20 compras, CPA 3,09, Panda y Gato = 81 % del gasto).
+
 ## 2026-12-26 (bump 2 producido)
 **Procesado:** nada de RAW/
 **Cambios:** CREATIVOS/entregas/2026-12-24/juguetes-de-papel/ORDER-BUMP-2-VACACIONES/ (PDF de 14 páginas, portada 4:5, textos de checkout).
