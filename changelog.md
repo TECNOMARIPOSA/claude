@@ -1,3 +1,7 @@
+## 2026-12-26 (métricas del día)
+**Procesado:** CSV de Meta del 26/12 (usuario); nada de RAW/
+**Cambios:** historial con 26/12 (0 compras, CPM bajo, pagos por visita a la mitad) y corrección del cálculo 25–26/12.
+
 ## 2026-12-26 (métricas 20–26/12)
 **Procesado:** CSV de Meta 20–26/12 (usuario); nada de RAW/
 **Cambios:** historial de resultados del ad-builder con el análisis (20 compras, CPA 3,09, Panda y Gato = 81 % del gasto).
