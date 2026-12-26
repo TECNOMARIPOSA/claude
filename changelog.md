@@ -1,3 +1,7 @@
+## 2026-12-26 (bump 2 producido)
+**Procesado:** nada de RAW/
+**Cambios:** CREATIVOS/entregas/2026-12-24/juguetes-de-papel/ORDER-BUMP-2-VACACIONES/ (PDF de 14 páginas, portada 4:5, textos de checkout).
+
 ## 2026-12-26
 **Procesado:** nada de RAW/
 **Cambios:** OUTPUTS/2026-12-26-order-bump-2-diagnostico-y-propuesta.md guardado y enlazado en WIKI/index.md.
