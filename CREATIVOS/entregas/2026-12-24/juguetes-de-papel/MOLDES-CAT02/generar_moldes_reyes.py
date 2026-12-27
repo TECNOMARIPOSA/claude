@@ -19,9 +19,10 @@ def trim(deco_col, belt=True):
     def f(c, r):
         x, y, w, h = r
         rect(c, x + w*.42, y, w*.16, h, deco_col)                 # franja central
-        rect(c, x, y, w, h*.07, deco_col)                         # cuello
-        if belt: rect(c, x, y + h*.6, w, h*.1, deco_col)          # cinturón
-        for i in range(5): ell(c, x + w*.5, y + h*(.12 + i*.15), w*.035, w*.035, WHITE)
+        rect(c, x, y, w, h*.045, deco_col)                        # cuello
+        if belt: rect(c, x, y + h*.36, w, h*.07, deco_col)        # cinturón a la altura de la cintura
+        rect(c, x, y + h*.94, w, h*.06, deco_col)                 # ribete del ruedo
+        for i in range(6): ell(c, x + w*.5, y + h*(.1 + i*.14), w*.03, w*.03, WHITE)
     return f
 
 KINGS = [
@@ -45,35 +46,96 @@ def beard_piece(c, k):
         c.setStrokeColorRGB(*k['beard_edge']); c.setLineWidth(.3)
         for fx in (.2, .35, .5, .65, .8):
             p = c.beginPath(); p.moveTo(ox + w*fx, oy + h*.18); p.curveTo(ox + w*(fx - .06), oy + h*.4, ox + w*(fx + .06), oy + h*.6, ox + w*fx, oy + h*.82); c.drawPath(p, stroke=1, fill=0)
-    return ('Barba (se pega bajo el mentón)', w + 4, h + 14, fn)
-
-def chest_piece(c, k):
-    side = 16; hh = 12
-    def fn(ox, oy):
-        def paint(i, r):
-            x, y, w_, h_ = r
-            rect(c, *r, k['box'])
-            if i in (0, 1, 2, 3):
-                rect(c, x, y, w_, h_*.35, GOLD2 if k['box'] != GOLD else C('F7DA85'))
-                rect(c, x + w_*.42, y, w_*.16, h_, k['box2'])
-                ell(c, x + w_*.5, y + h_*.5, 1.4, 1.4, k['box2'])
-            else:
-                rect(c, x + w_*.4, y, w_*.2, h_, k['box2']); rect(c, x, y + h_*.4, w_, h_*.2, k['box2'])
-                ell(c, x + w_*.5, y + h_*.5, 2.4, 2.4, GOLD2, BLACK)
-        M.box_net(c, ox, oy, side, side, hh, paint, td=4)
-    return (k['box_name'] + ' (se arma)', 4*16 + 10, 2*16 + 12 + 10, fn)
+    return ('Barba (bajo el mentón)', w + 4, h + 14, fn)
 
 def crown_piece(c, k):
-    return ('Corona 3D (se pega alrededor de la cabeza)', 176, 30, lambda ox, oy: crown_tube(c, ox, oy, 42, 8, 3, 8, GOLD, k['gem']))
+    return ('Corona 3D (alrededor de la cabeza)', 176, 30, lambda ox, oy: crown_tube(c, ox, oy, 42, 8, 3, 8, GOLD, k['gem']))
+
+TUN = V.TH + V.LGH          # túnica = torso + piernas (66,1 mm)
+
+def shoes_piece(c, k):
+    def fn(ox, oy):
+        M.box_net(c, ox, oy, 12, 9, 6, lambda i, r: rect(c, *r, k['shoes']), td=3)
+    return ('Zapatos (x2)', 4*(12+9)//2 + 26, 2*9 + 6 + 8, fn)
+
+def render_king(c, name, k, spec, face_path, accs, hat_list, n, total):
+    img = ImageReader(face_path)
+    sub = 'Proporciones del cuerpo del molde de ejemplo; túnica = torso + piernas. Imprimir al 100% en A4 apaisado, papel 150–200 g. Línea continua: cortar · punteada: doblar · solapa gris: pegamento.'
+    th = TUN
+    pieces = list(hat_list)
+    for A in accs:
+        t, w, h, shape, col, col2, cnt = A[:7]; side = A[7] if len(A) > 7 else 'bottom'
+        for j in range(cnt):
+            pieces.append((t, max(w, 18) + 4, h + 12, (lambda ox, oy, w=w, h=h, shape=shape, col=col, col2=col2, side=side: flat(c, ox, oy + (7 if side == 'top' else 0), w, h, shape, col, col2, side))))
+    occ2 = [(10, 8, 4*V.TW + 8, 2*V.TD + th + 8)]
+    placed, left = V.place(pieces, occ2)
+    occ1 = [(10, 8, 4*V.HS + 8, 3*V.HS + 8), (212, 8, 4*V.AW + 8, 2*V.AW + V.AH + 8), (212, 76, 4*V.AW + 8, 2*V.AW + V.AH + 8)]
+    placed1, left = V.place(left, occ1) if left else ([], [])
+    NP = 2 if not left else 3
+    c.saveState(); c.translate(0, LH*mm); c.scale(mm, -mm)
+    M.box_net(c, 10, 14, V.HS, V.HS, V.HS, M.paint_head(c, spec, img))
+    def arm(ox, oy):
+        M.box_net(c, ox, oy, V.AW, V.AW, V.AH, lambda kk, r: (rect(c, *r, spec['arm']), rect(c, r[0], r[1] + r[3]*.7, r[2], r[3]*.3, spec['arm_tip']) if kk not in ('top', 'bottom') else None), td=4)
+    arm(212, 16); arm(212, 84)
+    caption(c, 10, 11, 'Cabeza', 3.2, True); caption(c, 212, 13, 'Brazo (x2)', 3.2, True)
+    for (t_, w_, h_, fn_), x_, y_ in placed1:
+        fn_(x_, y_); caption(c, x_, y_ - 3, t_, 3.0, True)
+    c.restoreState()
+    V.title(c, f'{name} · hoja 1 de {NP} · cabeza y brazos' + (' y accesorios' if placed1 else ''), sub); c.setFont('Helvetica-Bold', 8); c.drawRightString(287*mm, 8*mm, f'{n:02d} / {total}')
+    c.showPage()
+    c.saveState(); c.translate(0, LH*mm); c.scale(mm, -mm)
+    def tpaint(kk, r):
+        rect(c, *r, spec['torso'])
+        if kk == 2 and spec.get('torso_front'): spec['torso_front'](c, r)
+        if kk == 0: rect(c, r[0] + r[2]*.42, r[1], r[2]*.16, r[3], GOLD)
+        if kk in (0, 1, 2, 3): rect(c, r[0], r[1] + r[3]*.94, r[2], r[3]*.06, GOLD)
+    M.box_net(c, 10, 14, V.TW, V.TD, th, tpaint)
+    caption(c, 10, 11, 'Túnica (torso + piernas)', 3.2, True)
+    for (t_, w_, h_, fn_), x_, y_ in placed:
+        fn_(x_, y_); caption(c, x_, y_ - 3, t_, 3.0, True)
+    c.restoreState()
+    V.title(c, f'{name} · hoja 2 de {NP} · túnica y accesorios' if not left else f'{name} · hoja 2 de {NP} · túnica', sub); c.setFont('Helvetica-Bold', 8); c.drawRightString(287*mm, 8*mm, f'{n:02d} / {total}')
+    c.showPage()
+    if left:
+        c.saveState(); c.translate(0, LH*mm); c.scale(mm, -mm)
+        pack_pieces(c, left, x0=14, y0=24, xmax=283, ymax=195)
+        c.restoreState(); V.title(c, f'{name} · hoja 3 de 3 · accesorios', 'Pegá cada pieza por su solapa gris (línea punteada = doblez).')
+        c.setFont('Helvetica-Bold', 8); c.drawRightString(287*mm, 8*mm, f'{n:02d} / {total}'); c.showPage()
+    return NP
 
 def build_king(c, k, n, total):
     spec = spec_for(k)
     spec['cover'] = (k['hair'], 'hair')
-    face = ImageReader(os.path.join(FACES3, k['slug'] + '.png'))
-    # faces: V.render espera una ruta; usa ImageReader(path)
-    accs = [('Manto', 32, 40, 'cape', k['robe'], GOLD, 1, 'top')]
-    hats = [crown_piece(c, k), beard_piece(c, k), chest_piece(c, k)]
-    return V.render(c, k['name'] + ' · Rey Mago', k['slug'], spec, os.path.join(FACES3, k['slug'] + '.png'), accs, hats, False, n, total)
+    accs = [('Manto', 32, 52, 'cape', k['robe'], GOLD, 1, 'top')]
+    hats = [crown_piece(c, k), beard_piece(c, k), shoes_piece(c, k)]
+    return render_king(c, k['name'] + ' · Rey Mago', k, spec, os.path.join(FACES3, k['slug'] + '.png'), accs, hats, n, total)
+
+# ---------- cofres (hoja aparte, grandes) ----------
+def big_chest(c, k, ox, oy):
+    w, d, h = 34, 22, 20
+    def paint(i, r):
+        x, y, w_, h_ = r
+        rect(c, *r, k['box'])
+        if i in (0, 1, 2, 3):
+            rect(c, x, y, w_, h_*.4, GOLD2 if k['box'] != GOLD else C('F7DA85'))               # tapa
+            rect(c, x + w_*.44, y, w_*.12, h_, k['box2'])                                      # cinta
+            rect(c, x, y + h_*.4 - .5, w_, 1.0, k['box2'])
+            if i == 2:
+                rect(c, x + w_*.22, y + h_*.5, w_*.56, h_*.34, C('FFF6DA')); caption(c, x + w_*.27, y + h_*.74, k['box_name'].replace('Cofre de ', '').upper(), 3.6, True)
+            ell(c, x + w_*.5, y + h_*.4, 1.8, 1.8, k['box2'], BLACK)
+        elif i == 'top':
+            rect(c, x + w_*.44, y, w_*.12, h_, k['box2']); rect(c, x, y + h_*.44, w_, h_*.12, k['box2'])
+            ell(c, x + w_*.5, y + h_*.5, 3.4, 3.4, k['gem'], BLACK)
+    M.box_net(c, ox, oy, w, d, h, paint, td=7)
+
+def build_chests(c, n, total):
+    c.saveState(); c.translate(0, LH*mm); c.scale(mm, -mm)
+    pos = [(14, 16), (150, 16), (82, 106)]
+    for k, (x, y) in zip(KINGS, pos):
+        big_chest(c, k, x, y); caption(c, x, y - 3, k['box_name'] + ' (se arma como una caja)', 3.0, True)
+    c.restoreState()
+    V.title(c, 'Cofres de regalo · hoja única', 'Un cofre para cada Rey Mago: oro, incienso y mirra. Se arman como una caja y se ponen en sus manos. Imprimir al 100% en A4 apaisado.')
+    c.setFont('Helvetica-Bold', 8); c.drawRightString(287*mm, 8*mm, f'{n:02d} / {total}'); c.showPage()
 
 # ---------- estrella de Belén ----------
 def star_pts(cx, cy, R1, R2, n=8, rot=-math.pi/2):
@@ -156,27 +218,49 @@ def build_camel(c, n, total):
     c.setFont('Helvetica-Bold', 8); c.drawRightString(287*mm, 8*mm, f'{n:02d} / {total}')
     c.showPage()
 
+def build_camel(c, n, total):
+    """Camello sobre la construcción de la base del usuario (cabeza, cuello, cuerpo con 4 patas, cola, orejas); arte propio.
+    Hoja 1 (vertical): plantilla editada. Hoja 2: jorobas."""
+    c.setPageSize((PW*mm, PH*mm))
+    c.drawImage(os.path.join(HERE, 'camello', 'camello_base_editada.png'), 0, 0, PW*mm, PH*mm)
+    c.setFillColorRGB(.1, .1, .1); c.setFont('Helvetica-Bold', 13); c.drawString(150*mm, (PH - 128)*mm, 'Camello · hoja 1 de 2')
+    c.setFont('Helvetica', 7.2)
+    for i, t in enumerate(['Cuerpo, cabeza, cuello (tira de arriba),', 'orejas y cola. Armá siguiendo los números', 'de las solapas. Las jorobas (hoja 2) van', 'en los cuadros J1 y J2 del lomo.', 'Línea continua: cortar · punteada: doblar', 'Solapa blanca: pegamento.']):
+        c.drawString(150*mm, (PH - 134 - i*4.2)*mm, t)
+    c.setFont('Helvetica-Bold', 8); c.drawRightString(200*mm, 10*mm, f'{n:02d} / {total}')
+    c.showPage()
+    c.setPageSize((LW*mm, LH*mm))
+    c.saveState(); c.translate(0, LH*mm); c.scale(mm, -mm)
+    def hump(ox, oy):
+        M.box_net(c, ox, oy, 16, 15, 11, lambda k, r: (rect(c, *r, CAM), rect(c, r[0], r[1] + r[3]*.8, r[2], r[3]*.2, CAM3) if k not in ('top', 'bottom') else None), td=4)
+    pcs = [('Joroba J1', 4*16 + 10, 2*15 + 11 + 12, hump), ('Joroba J2', 4*16 + 10, 2*15 + 11 + 12, hump)]
+    pack_pieces(c, pcs, x0=14, y0=24, xmax=283, ymax=195)
+    c.restoreState()
+    V.title(c, 'Camello · hoja 2 de 2 · jorobas', 'Se arman como cajitas y se pegan en los cuadros J1 y J2 del lomo, sobre la base del camello. Imprimir al 100% en A4.')
+    c.setFont('Helvetica-Bold', 8); c.drawRightString(287*mm, 8*mm, f'{n:02d} / {total}')
+    c.showPage()
+
 def cover(c):
     c.setFont('Helvetica-Bold', 24); c.drawString(20*mm, (LH - 28)*mm, 'Colección Reyes Magos · moldes de papel')
     c.setFont('Helvetica', 11)
     lines = ['Colección Mundo Papel · diseños originales (caras ilustradas con IA).',
              'Incluye: Melchor, Gaspar y Baltasar (cabeza cúbica, cuerpo con las proporciones del molde de ejemplo), corona 3D, barba para pegar,',
-             'manto, cofre de regalo, estrella de Belén con su base y camello.',
+             'manto, zapatos, 3 cofres de regalo grandes en hoja aparte, estrella de Belén con su base y camello.',
              '',
-             'Cada Rey Mago: 2 o 3 hojas A4 apaisadas · 1) cabeza y brazos · 2) torso, piernas y accesorios · 3) si algo no entra, accesorios.',
+             'Cada Rey Mago: 2 o 3 hojas A4 apaisadas · 1) cabeza y brazos · 2) túnica (torso y piernas en una sola pieza) y accesorios · 3) si algo no entra, accesorios.',
              'Imprimir al 100% (sin ajustar a la página), en papel de 150 a 200 g.',
              'Cortá por la línea negra, doblá por las punteadas y pegá las solapas grises.',
-             'Armado: cuerpo → cabeza → barba bajo el mentón → corona alrededor de la cabeza → manto en la espalda → cofre en las manos.']
+             'Armado: cuerpo → cabeza → barba bajo el mentón → corona alrededor de la cabeza → manto en la espalda → cofre en las manos (hoja aparte).']
     for i, l in enumerate(lines): c.drawString(20*mm, (LH - 42 - i*7)*mm, l)
     c.setFont('Helvetica-Bold', 11)
-    for i, t in enumerate(['01  Melchor', '02  Gaspar', '03  Baltasar', '04  Estrella de Belén', '05  Camello']): c.drawString(22*mm, (LH - 110 - i*7)*mm, t)
+    for i, t in enumerate(['01  Melchor', '02  Gaspar', '03  Baltasar', '04  Cofres de regalo (hoja aparte)', '05  Estrella de Belén', '06  Camello']): c.drawString(22*mm, (LH - 110 - i*7)*mm, t)
     c.showPage()
 
 def build(path):
     c = canvas.Canvas(path, pagesize=(LW*mm, LH*mm)); c.setTitle('Colección Reyes Magos — moldes de papel'); c.setAuthor('Mundo Papel')
     cover(c)
-    for i, k in enumerate(KINGS, 1): build_king(c, k, i, 5)
-    build_star(c, 4, 5); build_camel(c, 5, 5)
+    for i, k in enumerate(KINGS, 1): build_king(c, k, i, 6)
+    build_chests(c, 4, 6); build_star(c, 5, 6); build_camel(c, 6, 6)
     c.save()
 
 if __name__ == '__main__':

@@ -1,8 +1,9 @@
 # Colección Reyes Magos · moldes (regalo hasta el 6 de enero)
-`MOLDES-REYES-MAGOS.pdf` · 10 páginas A4 apaisadas · imprimir al 100 %, papel 150–200 g.
+`MOLDES-REYES-MAGOS.pdf` · 11 páginas A4 · imprimir al 100 %, papel 150–200 g.
 - Portada con instrucciones y orden de armado.
-- Melchor, Gaspar y Baltasar (2 hojas cada uno): cabeza cúbica con cara ilustrada con IA, cuerpo con las proporciones del molde de ejemplo, **corona 3D**, **barba para pegar bajo el mentón**, **manto** para la espalda y **cofre de regalo** (oro, incienso y mirra).
+- Melchor, Gaspar y Baltasar (2 hojas cada uno): cabeza cúbica con cara ilustrada con IA, **túnica larga = torso + piernas en una sola pieza** (66 mm), brazos, **corona 3D**, **barba para pegar bajo el mentón**, **manto** y **zapatos**.
+- **Cofres de regalo en hoja aparte**, más grandes (34 × 22 × 20 mm): oro, incienso y mirra.
 - Estrella de Belén (2 piezas espalda con espalda) con su base.
-- Camello (2 hojas): cuerpo con manta, cuello, cabeza, 4 patas, 2 jorobas, cola y orejas.
-Fuente: `../MOLDES-CAT02/generar_moldes_reyes.py` y caras en `../MOLDES-CAT02/caras3/` (3 caras IA: 6 créditos).
-Sin probar impreso en papel: armar al menos un Rey antes de publicarlo.
+- Camello (vertical + jorobas): construcción de la plantilla base del usuario (cabeza con orejas, cuello, cuerpo con 4 patas, cola) con arte propio: color de camello, cara nueva, cuello más largo y dos jorobas aparte para pegar en J1 y J2.
+Fuente: `../MOLDES-CAT02/generar_moldes_reyes.py`, caras en `caras3/`, camello en `camello/`.
+Sin probar impreso en papel: armar al menos un Rey y el camello antes de publicarlo.

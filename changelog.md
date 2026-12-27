@@ -1,3 +1,7 @@
+## 2026-12-27 (Reyes Magos v2)
+**Procesado:** nada de RAW/
+**Cambios:** moldes de Reyes: túnica larga (torso+piernas), zapatos, cofres grandes en hoja aparte y camello sobre la base del usuario con arte propio (REYES-MAGOS-ENTREGA/, MOLDES-CAT02/camello/).
+
 ## 2026-12-27 (moldes Reyes Magos)
 **Procesado:** nada de RAW/
 **Cambios:** CREATIVOS/entregas/2026-12-24/juguetes-de-papel/REYES-MAGOS-ENTREGA/ (PDF de 10 páginas: 3 Reyes con corona 3D, barba, manto y cofre; estrella de Belén; camello). Caras IA en MOLDES-CAT02/caras3 (6 créditos).
