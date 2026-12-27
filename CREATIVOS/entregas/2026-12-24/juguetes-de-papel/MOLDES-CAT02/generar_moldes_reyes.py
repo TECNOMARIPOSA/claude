@@ -179,54 +179,86 @@ def camel_face(c, r):
     for s in (-1, 1): ell(c, x + w*(.5 + s*.1), y + h*.72, w*.035, w*.05, CAM3)
     arc_smile(c, x + w/2, y + h*.84, w*.12, CAM3, .5)
 
-def build_camel(c, n, total):
-    BW, BD, BH = 44, 20, 22
-    # hoja A: cuerpo + cuello + cabeza
-    c.saveState(); c.translate(0, LH*mm); c.scale(mm, -mm)
-    def body(k, r):
-        rect(c, *r, CAM2 if k == 'bottom' else CAM)
-        if k in (1, 3): rect(c, r[0] + r[2]*.15, r[1] + r[3]*.45, r[2]*.7, r[3]*.1, CAM2)
-        if k in (0, 2):                                     # manta decorativa
-            rect(c, r[0] + r[2]*.1, r[1] + r[3]*.15, r[2]*.8, r[3]*.55, C('E5484D')); rect(c, r[0] + r[2]*.1, r[1] + r[3]*.55, r[2]*.8, r[3]*.1, GOLD)
-    M.box_net(c, 10, 14, BW, BD, BH, body)
-    caption(c, 10, 11, 'Cuerpo', 3.2, True)
-    def neck(k, r): rect(c, *r, CAM2 if k in ('top', 'bottom') else CAM)
-    M.box_net(c, 150, 14, 10, 10, 26, neck, td=4); caption(c, 150, 11, 'Cuello', 3.2, True)
-    def headp(k, r):
-        rect(c, *r, CAM)
-        if k == 2: camel_face(c, r)
-        if k in ('top', 'bottom'): rect(c, *r, CAM2 if k == 'bottom' else CAM)
-    M.box_net(c, 150, 78, 16, 14, 15, headp, td=4); caption(c, 150, 75, 'Cabeza (la cara va al frente)', 3.2, True)
+PROF = [(0, 8), (8, 5.5), (20, 2.2), (33, 0), (42, 1), (44, 4), (44, 22), (32, 24), (16, 22.5), (5, 20.5), (0, 17), (-1.2, 12.5)]
+TOPP = [(0, 8), (8, 5.5), (20, 2.2), (33, 0), (42, 1), (44, 4)]
+BOTP = [(0, 17), (5, 20.5), (16, 22.5), (32, 24), (44, 22)]
+HT = 16     # grosor de la cabeza
+
+def seglen(pts): return [math.hypot(b[0]-a[0], b[1]-a[1]) for a, b in zip(pts, pts[1:])]
+
+def camel_profile(c, ox, oy, mirror=False):
+    X = (lambda x: 44 - x) if mirror else (lambda x: x)
+    P = lambda pts: [(ox + X(x), oy + y) for x, y in pts]
+    pts = P(PROF)
+    # solapas (arriba, abajo y atrás)
+    sgn = -1 if mirror else 1
+    for a, b in zip(P(TOPP), P(TOPP)[1:]):
+        tab(c, a[0], a[1], b[0], b[1], 0, -1, 4)
+    for a, b in zip(P(BOTP), P(BOTP)[1:]):
+        tab(c, a[0], a[1], b[0], b[1], 0, 1, 4)
+    tab(c, ox + X(44), oy + 4, ox + X(44), oy + 22, -sgn*-1 if False else (1 if not mirror else -1), 0, 5)
+    poly(c, pts, CAM); stroke_poly(c, pts, .5)
+    c.saveState(); p = c.beginPath(); p.moveTo(*pts[0])
+    for q in pts[1:]: p.lineTo(*q)
+    p.close(); c.clipPath(p, stroke=0, fill=0)
+    poly(c, P([(-2, 4), (12, 3), (13, 26), (-2, 26)]), CAM2)                    # hocico claro
+    poly(c, P([(8, 19.5), (44, 19.5), (44, 26), (8, 26)]), CAM3)                  # mandíbula más oscura
     c.restoreState()
-    V.title(c, 'Camello · hoja 1 de 2 · cuerpo, cuello y cabeza', 'Pegá el cuello sobre el cuerpo, adelante, y la cabeza arriba del cuello. Imprimir al 100% en A4 apaisado.')
-    c.setFont('Helvetica-Bold', 8); c.drawRightString(287*mm, 8*mm, f'{n:02d} / {total}')
-    c.showPage()
-    # hoja B: patas x4, jorobas x2, cola, orejas
-    c.saveState(); c.translate(0, LH*mm); c.scale(mm, -mm)
-    def leg(ox, oy):
-        M.box_net(c, ox, oy, 9, 9, 22, lambda k, r: (rect(c, *r, CAM), rect(c, r[0], r[1] + r[3]*.82, r[2], r[3]*.18, CAM3) if k not in ('top', 'bottom') else None), td=4)
-    pcs = []
-    for i in range(4): pcs.append((f'Pata ({i+1}/4)', 4*9 + 8, 2*9 + 22 + 8, lambda ox, oy: leg(ox, oy)))
-    for i in range(2):
-        pcs.append((f'Joroba ({i+1}/2)', 4*14 + 8, 2*12 + 10 + 8, lambda ox, oy: M.box_net(c, ox, oy, 14, 12, 10, lambda k, r: rect(c, *r, CAM), td=4)))
-    pcs.append(('Cola', 14, 36, lambda ox, oy: flat(c, ox, oy, 10, 30, 'tail', CAM, CAM3)))
-    pcs.append(('Orejas (x2)', 14, 12, lambda ox, oy: flat(c, ox, oy, 8, 10, 'ear', CAM, CAM2)))
-    pcs.append(('Orejas (x2)', 14, 12, lambda ox, oy: flat(c, ox, oy, 8, 10, 'ear', CAM, CAM2)))
-    pack_pieces(c, [(t, w, h, f) for t, w, h, f in pcs], x0=14, y0=24, xmax=283, ymax=195)
-    c.restoreState()
-    V.title(c, 'Camello · hoja 2 de 2 · patas, jorobas, cola y orejas', 'Las patas se pegan debajo del cuerpo (una en cada esquina); las jorobas, arriba.')
-    c.setFont('Helvetica-Bold', 8); c.drawRightString(287*mm, 8*mm, f'{n:02d} / {total}')
-    c.showPage()
+    # ojo, párpado y pestañas
+    ex, ey = ox + X(31), oy + 9.2
+    ell(c, ex, ey, 2.6, 2.4, (0.14, 0.1, 0.08)); ell(c, ex + (.8 if not mirror else -.8), ey - .8, .8, .8, WHITE)
+    c.setStrokeColorRGB(.14, .1, .08); c.setLineWidth(.6)
+    p = c.beginPath(); p.moveTo(ex - 3.4, ey - .6); p.curveTo(ex - 2, ey - 3.6, ex + 2, ey - 3.6, ex + 3.4, ey - .6); c.drawPath(p, stroke=1, fill=0)
+    for k in (-2, 0, 2): line(c, ex + k, ey - 2.6, ex + k*1.4, ey - 4.2, (0.14, 0.1, 0.08), .35)
+    # fosa nasal y boca (con el labio partido)
+    ell(c, ox + X(2.6), oy + 10.2, 1.0, 1.6, (0.43, 0.24, 0.12))
+    c.setStrokeColorRGB(.3, .17, .09); c.setLineWidth(.5)
+    p = c.beginPath(); p.moveTo(ox + X(0), oy + 15.4); p.curveTo(ox + X(4), oy + 17.2, ox + X(8), oy + 16.4, ox + X(11), oy + 15.2); c.drawPath(p, stroke=1, fill=0)
+    # pliegue del cuello
+    outline_pts = pts
+    return 60, 36
+
+def camel_strip(c, ox, oy, path, col, label_marks=True):
+    ls = seglen(path); L = sum(ls)
+    tab(c, ox, oy, ox + L, oy, 0, -1, 4); tab(c, ox, oy + HT, ox + L, oy + HT, 0, 1, 4)
+    rect(c, ox, oy, L, HT, col); outline(c, (ox, oy, L, HT))
+    x = ox
+    for l in ls[:-1]:
+        x += l; fold(c, x, oy, x, oy + HT)
+    return L + 2, HT + 8
+
+def camel_front(c, ox, oy):
+    w, h = HT, 9.6
+    tab(c, ox, oy, ox + w, oy, 0, -1, 4); tab(c, ox, oy, ox, oy + h, -1, 0, 4); tab(c, ox + w, oy, ox + w, oy + h, 1, 0, 4)
+    rect(c, ox, oy, w, h, CAM2); outline(c, (ox, oy, w, h))
+    line(c, ox + w/2, oy + h*.35, ox + w/2, oy + h, (.3, .17, .09), .5)            # labio partido
+    for s in (-1, 1): ell(c, ox + w/2 + s*3.6, oy + 3.2, 1.2, 1.9, (0.43, 0.24, 0.12))
+    return w + 8, h + 8
+
+KS = 1.25
+def scaled(c, ox, oy, fn, *a, **kw):
+    c.saveState(); c.translate(ox, oy); c.scale(KS, KS); r = fn(c, 0, 0, *a, **kw); c.restoreState(); return r
+
+def build_camel_head(c):
+    """se llama dentro del marco en mm con origen arriba a la izquierda (A4 vertical)"""
+    scaled(c, 12, 26, camel_profile); caption(c, 12, 21, 'Perfil izquierdo', 3.2, True)
+    scaled(c, 84, 26, camel_profile, True); caption(c, 84, 21, 'Perfil derecho', 3.2, True)
+    flat(c, 158, 26, 11, 15, 'ear', CAM, CAM2); flat(c, 178, 26, 11, 15, 'ear', CAM, CAM2); caption(c, 158, 21, 'Orejas (x2)', 3.2, True)
+    scaled(c, 12, 74, camel_strip, TOPP, CAM); caption(c, 12, 68, 'Tira superior (frente y hocico)', 3.2, True)
+    scaled(c, 84, 74, camel_strip, BOTP, CAM2); caption(c, 84, 68, 'Tira inferior (mandíbula)', 3.2, True)
+    scaled(c, 156, 74, camel_front); caption(c, 156, 68, 'Frente del hocico', 3.2, True)
+    tube(c, 152, 100, 11, 30, lambda i, r: rect(c, *r, CAM), td=4); caption(c, 152, 95, 'Cuello (tubo): pegar atrás de la cabeza', 3.0, True)
 
 def build_camel(c, n, total):
     """Camello sobre la construcción de la base del usuario (cabeza, cuello, cuerpo con 4 patas, cola, orejas); arte propio.
     Hoja 1 (vertical): plantilla editada. Hoja 2: jorobas."""
     c.setPageSize((PW*mm, PH*mm))
     c.drawImage(os.path.join(HERE, 'camello', 'camello_base_editada.png'), 0, 0, PW*mm, PH*mm)
-    c.setFillColorRGB(.1, .1, .1); c.setFont('Helvetica-Bold', 13); c.drawString(150*mm, (PH - 128)*mm, 'Camello · hoja 1 de 2')
+    c.saveState(); c.translate(0, PH*mm); c.scale(mm, -mm); build_camel_head(c); c.restoreState()
+    c.setFillColorRGB(.1, .1, .1); c.setFont('Helvetica-Bold', 13); c.drawString(150*mm, (PH - 142)*mm, 'Camello · hoja 1 de 2')
     c.setFont('Helvetica', 7.2)
-    for i, t in enumerate(['Cuerpo, cabeza, cuello (tira de arriba),', 'orejas y cola. Armá siguiendo los números', 'de las solapas. Las jorobas (hoja 2) van', 'en los cuadros J1 y J2 del lomo.', 'Línea continua: cortar · punteada: doblar', 'Solapa blanca: pegamento.']):
-        c.drawString(150*mm, (PH - 134 - i*4.2)*mm, t)
+    for i, t in enumerate(['Cabeza (perfiles, tiras y frente del hocico),', 'cuello, orejas, cuerpo y cola. En el cuerpo', 'seguí los números de las solapas. Las jorobas', '(hoja 2) van en los cuadros J1 y J2 del lomo.', 'Línea continua: cortar · punteada: doblar', 'Solapa blanca: pegamento.']):
+        c.drawString(150*mm, (PH - 148 - i*4.2)*mm, t)
     c.setFont('Helvetica-Bold', 8); c.drawRightString(200*mm, 10*mm, f'{n:02d} / {total}')
     c.showPage()
     c.setPageSize((LW*mm, LH*mm))

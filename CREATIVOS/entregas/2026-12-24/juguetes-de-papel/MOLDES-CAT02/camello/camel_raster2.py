@@ -18,28 +18,8 @@ for i in range(1,n):
     if 190<cx<515 and 990<cy<1350 and a<14000:
         m=cv2.dilate((lab==i).astype(np.uint8),np.ones((15,15),np.uint8))>0
         out[m]=CAMB
-# --- ojos: tapar y dibujar ojos de camello
-def ell(img,c,r,col): cv2.ellipse(img,c,r,0,0,360,col,-1,cv2.LINE_AA)
-for cx in (452,790):
-    ell(out,(cx,505),(78,104),CAM2)
-    ell(out,(cx,512),(30,38),(35,25,20))
-    ell(out,(cx+11,495),(9,9),(255,255,255))
-    cv2.ellipse(out,(cx,512),(46,50),0,200,340,(35,25,20),6,cv2.LINE_AA)       # párpado/pestañas
-    cv2.ellipse(out,(cx,512),(52,56),0,205,335,(35,25,20),3,cv2.LINE_AA)
-# nariz: tapar el circulo negro y poner fosas nasales
-ell(out,(622,584),(32,32),CAM2)
-ell(out,(603,588),(8,13),(110,60,30)); ell(out,(641,588),(8,13),(110,60,30))
-# --- cuello largo: alargar la tira oscura hacia arriba
-x0,x1=566,676; ytop=214
-band=out[ytop+20:ytop+110,x0:x1].copy()           # franja uniforme
-extra=130
-# borrar linea superior original
-out[ytop-3:ytop+6,x0:x1]=band[:9,:].mean(axis=0).astype(np.uint8)[None,:,:]*np.ones((9,1,1),np.uint8)
-newtop=ytop-extra
-stack=np.concatenate([band]*3,axis=0)[:extra+6]
-out[newtop+0:newtop+extra+6,x0:x1]=stack[:extra+6]
-cv2.line(out,(x0,newtop),(x1,newtop),(0,0,0),3,cv2.LINE_AA)
-cv2.line(out,(x0,newtop),(x0,ytop+20),(0,0,0),3,cv2.LINE_AA); cv2.line(out,(x1,newtop),(x1,ytop+20),(0,0,0),3,cv2.LINE_AA)
+# --- cabeza: se rehace en vector (perfil de camello), se libera toda la zona superior
+out[0:705,:]=255
 # --- espina: color del camello
 # guias de las jorobas sobre la franja del lomo
 im=Image.fromarray(out); d=ImageDraw.Draw(im)
