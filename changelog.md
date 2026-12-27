@@ -1,3 +1,7 @@
+## 2026-12-27 (regalo Reyes Magos)
+**Procesado:** nada de RAW/
+**Cambios:** OUTPUTS/juguetes-de-papel/reyes/ (imagen de la promo de Reyes Magos hasta el 6/1: base con IA 2 créditos + textos por código).
+
 ## 2026-12-27 (métricas 26/12 completas)
 **Procesado:** CSV del 26/12 completo (usuario); nada de RAW/
 **Cambios:** historial con el día completo (2 compras, CPA 5,83, finalización de pago 25 % tras sacar el regalo de Navidad).
