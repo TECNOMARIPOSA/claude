@@ -298,37 +298,39 @@ def star3d(c, cx, cy, R1=50, R2=22):
         ell(c, cx + ux*L*.5, cy + uy*L*.5, 1.4, 1.4, WHITE)
     ell(c, cx, cy, 5, 5, WHITE, BLACK); ell(c, cx, cy, 2, 2, C('E5484D'))
 
-def star_tail(c, ox, oy, L=100, H=24):
-    """estela del cometa: franja curva que se afina; la raíz (a la derecha) lleva solapa para pegarla entre las 2 estrellas"""
-    N = 40
-    cl = lambda t: (ox + L*(1 - t), oy + H/2 + 5*math.sin(math.pi*t*.95))
-    hw = lambda t: 11*(1 - t)**.8 + .4
-    def band(f):
-        top = [(cl(t)[0], cl(t)[1] - hw(t)*f) for t in [i/N for i in range(N + 1)]]
-        bot = [(cl(t)[0], cl(t)[1] + hw(t)*f) for t in [i/N for i in range(N, -1, -1)]]
-        return top + bot
-    tab(c, ox + L, oy + H/2 - 9, ox + L, oy + H/2 + 9, 1, 0, 9)
-    poly(c, band(1.0), GOLD); stroke_poly(c, band(1.0), .5)
-    poly(c, band(.62), GOLD2)
-    poly(c, band(.28), C('FFF3B8'))
-    for t, r in ((.18, 1.3), (.35, 1.0), (.5, .8), (.66, .6)):
-        x, y = cl(t); st = star_pts(x, y - hw(t)*.45, r*1.6, r*.7, 4); poly(c, st, WHITE)
+def star_tail(c, ox, oy, L=104, H=30):
+    """estela de estrella fugaz: 3 vetas curvas que se afinan (larga al centro, dos más cortas); la raíz (a la derecha) lleva solapa"""
+    N = 40; rx, ry = ox + L, oy + H/2
+    def streak(Ls, w0, off, col, edge=True):
+        cl = lambda t: (rx - Ls*t, ry + off - 7*t**1.6 + 2.2*math.sin(math.pi*t))
+        hw = lambda t: w0*(1 - t)**.85 + .25
+        top = [(cl(t)[0], cl(t)[1] - hw(t)) for t in [i/N for i in range(N + 1)]]
+        bot = [(cl(t)[0], cl(t)[1] + hw(t)) for t in [i/N for i in range(N, -1, -1)]]
+        pts = top + bot; poly(c, pts, col)
+        if edge: stroke_poly(c, pts, .5)
+        return cl
+    tab(c, rx, ry - 11, rx, ry + 11, 1, 0, 9)
+    streak(70, 5.2, 9, GOLD2); streak(56, 4.4, -9.5, GOLD2)
+    cl = streak(L, 9, 0, GOLD)
+    streak(L*.9, 5.2, 0, GOLD2, False); streak(L*.78, 2.2, 0, C('FFF3B8'), False)
+    for t, r in ((.3, 1.7), (.52, 1.3), (.72, 1.0), (.88, .8)):
+        x, y = cl(t); st = star_pts(x, y - 8.5*(1 - t) - 2.2, r*1.8, r*.7, 4); poly(c, st, WHITE); stroke_poly(c, st, .2)
     return L + 10, H + 6
 
 def build_star(c, n, total):
     c.saveState(); c.translate(0, LH*mm); c.scale(mm, -mm)
-    star3d(c, 78, 96); star3d(c, 205, 96)
-    star_tail(c, 20, 166); star_tail(c, 150, 166)
-    caption(c, 20, 163, 'Estela (x2): pegalas espalda con espalda y ponelas entre las dos estrellas', 3.0, True)
-    caption(c, 24, 26, 'Estrella 1 (frente)', 3.2, True); caption(c, 150, 26, 'Estrella 2 (dorso)', 3.2, True)
+    star3d(c, 78, 86); star3d(c, 205, 86)
+    star_tail(c, 20, 150); star_tail(c, 150, 150)
+    caption(c, 20, 146, 'Estela (x2): pegalas espalda con espalda y ponelas entre las dos estrellas', 3.0, True)
+    caption(c, 24, 20, 'Estrella 1 (frente)', 3.2, True); caption(c, 150, 20, 'Estrella 2 (dorso)', 3.2, True)
     c.restoreState()
     V.title(c, 'Estrella de Belén · hoja única', 'Cortá las 2 estrellas y las 2 estelas. Doblá por las punteadas (hacia afuera en las puntas, hacia adentro en los valles) y las solapas hacia atrás. Pegá las estelas entre sí y metelas entre las estrellas al pegarlas. Pegá un hilo para colgarla.')
     c.setFont('Helvetica-Bold', 8); c.drawRightString(287*mm, 8*mm, f'{n:02d} / {total}'); c.showPage()
 
 # ---------- angelitos (adorno cónico, sobre la construcción del Papá Noel del adorno del usuario) ----------
 ANG = [
-    dict(name='Angelito 1 · el de la estrella', gown=C('FFFFFF'), trim=C('E8B84A'), sleeve=C('F3F6FA'), skin=C('F6C9A0'), hair=C('F2CB5A'), curly=False, wing=C('FFFFFF'), wing2=C('E8B84A'), hold='star'),
-    dict(name='Angelito 2 · el de la vela', gown=C('9ED6F2'), trim=C('FFFFFF'), sleeve=C('C6E8F8'), skin=C('A66E47'), hair=C('3A2416'), curly=True, wing=C('DFF3FC'), wing2=C('7FC3F2'), hold='candle'),
+    dict(name='Angelito 1 · el de la estrella', gown=C('FFFFFF'), trim=C('E8B84A'), sleeve=C('F3F6FA'), skin=C('F6C9A0'), hair=C('F2CB5A'), curly=False, wing=C('FFFFFF'), wing2=C('E8B84A'), hold='star', face='angelito1_circ'),
+    dict(name='Angelito 2 · el de la vela', gown=C('9ED6F2'), trim=C('FFFFFF'), sleeve=C('C6E8F8'), skin=C('A66E47'), hair=C('3A2416'), curly=True, wing=C('DFF3FC'), wing2=C('7FC3F2'), hold='candle', face=None),
 ]
 AR, ATH = 78.0, math.radians(200)
 
@@ -391,20 +393,26 @@ def angel_sheet_art(c, ox, oy, k):
     c.saveState(); p = c.beginPath(); p.moveTo(ox - 40, oy - 40); p.lineTo(ox + 40, oy - 40); p.lineTo(ox + 40, oy + Pl[1]); p.lineTo(ox - 40, oy + Pl[1]); p.close(); c.clipPath(p, stroke=0, fill=0)
     ell(c, ox, oy - 6, 16, 16, YEL, BLACK); ell(c, ox, oy - 6, 13.2, 13.2, k['gown'] if False else C('FFF3B8'))
     c.restoreState()
-    ell(c, ox, oy - 4, 11.5, 12, k['skin'], BLACK)
-    if k['curly']:
-        for a in range(-80, 81, 20):
-            ell(c, ox + 12.5*math.sin(math.radians(a)), oy - 6 - 11*math.cos(math.radians(a)), 3.6, 3.6, k['hair'])
-        for sgn in (-1, 1): ell(c, ox + sgn*11, oy - 3, 3.4, 3.4, k['hair']); ell(c, ox + sgn*10, oy + 2, 3.0, 3.0, k['hair'])
-        ell(c, ox, oy - 14.5, 6, 3.2, k['hair'])
+    if k.get('face'):
+        img = ImageReader(os.path.join(FACES3, k['face'] + '.png'))
+        c.saveState(); p = c.beginPath(); p.circle(ox, oy - 4, 12.8); c.clipPath(p, stroke=0, fill=0)
+        draw_img(c, img, (ox - 12.8, oy - 4 - 12.8, 25.6, 25.6)); c.restoreState()
+        c.setStrokeColorRGB(0, 0, 0); c.setLineWidth(.5); c.circle(ox, oy - 4, 12.8, stroke=1, fill=0)
     else:
-        hp = [(ox - 12, oy - 2), (ox - 11.5, oy - 12), (ox - 5, oy - 16.5), (ox + 5, oy - 16.5), (ox + 11.5, oy - 12), (ox + 12, oy - 2), (ox + 8.5, oy - 8.5), (ox + 3, oy - 11), (ox - 3, oy - 10.5), (ox - 8.5, oy - 8.5)]
-        poly(c, hp, k['hair']); stroke_poly(c, hp, .3)
-        for sgn in (-1, 1): ell(c, ox + sgn*11.6, oy + 1.5, 2.6, 4.5, k['hair'])
-    for sgn in (-1, 1):
-        ell(c, ox + sgn*4.2, oy - 3, 1.5, 2.0, C('2A1E1A')); ell(c, ox + sgn*4.2 + .5, oy - 3.7, .5, .5, WHITE)
-        ell(c, ox + sgn*7.2, oy + .6, 2.0, 1.2, C('F58FA0'))
-    arc_smile(c, ox, oy + 0.6, 3.0, C('7A3B2A'), .5)
+        ell(c, ox, oy - 4, 11.5, 12, k['skin'], BLACK)
+        if k['curly']:
+            for a in range(-80, 81, 20):
+                ell(c, ox + 12.5*math.sin(math.radians(a)), oy - 6 - 11*math.cos(math.radians(a)), 3.6, 3.6, k['hair'])
+            for sgn in (-1, 1): ell(c, ox + sgn*11, oy - 3, 3.4, 3.4, k['hair']); ell(c, ox + sgn*10, oy + 2, 3.0, 3.0, k['hair'])
+            ell(c, ox, oy - 14.5, 6, 3.2, k['hair'])
+        else:
+            hp = [(ox - 12, oy - 2), (ox - 11.5, oy - 12), (ox - 5, oy - 16.5), (ox + 5, oy - 16.5), (ox + 11.5, oy - 12), (ox + 12, oy - 2), (ox + 8.5, oy - 8.5), (ox + 3, oy - 11), (ox - 3, oy - 10.5), (ox - 8.5, oy - 8.5)]
+            poly(c, hp, k['hair']); stroke_poly(c, hp, .3)
+            for sgn in (-1, 1): ell(c, ox + sgn*11.6, oy + 1.5, 2.6, 4.5, k['hair'])
+        for sgn in (-1, 1):
+            ell(c, ox + sgn*4.2, oy - 3, 1.5, 2.0, C('2A1E1A')); ell(c, ox + sgn*4.2 + .5, oy - 3.7, .5, .5, WHITE)
+            ell(c, ox + sgn*7.2, oy + .6, 2.0, 1.2, C('F58FA0'))
+        arc_smile(c, ox, oy + 0.6, 3.0, C('7A3B2A'), .5)
     return out
 
 def wings_piece(c, ox, oy, k):
