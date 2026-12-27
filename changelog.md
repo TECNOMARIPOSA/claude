@@ -1,3 +1,7 @@
+## 2026-12-27 (Reyes Magos v3)
+**Procesado:** nada de RAW/
+**Cambios:** estrella de Belén como adorno 3D (2 estrellas) y 2 angelitos cónicos en REYES-MAGOS-ENTREGA/ (el PDF final se entrega cuando el usuario cierre las correcciones).
+
 ## 2026-12-27 (Reyes Magos v2)
 **Procesado:** nada de RAW/
 **Cambios:** moldes de Reyes: túnica larga (torso+piernas), zapatos, cofres grandes en hoja aparte y camello sobre la base del usuario con arte propio (REYES-MAGOS-ENTREGA/, MOLDES-CAT02/camello/).

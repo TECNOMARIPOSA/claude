@@ -160,7 +160,7 @@ def pedestal_piece(c):
         M.box_net(c, ox, oy, 20, 20, 14, paint, td=5)
     return ('Base de la estrella', 4*20 + 10, 2*20 + 14 + 10, fn)
 
-def build_star(c, n, total):
+def build_star_old(c, n, total):
     pieces = [star_piece(c), star_piece(c), pedestal_piece(c)]
     c.saveState(); c.translate(0, LH*mm); c.scale(mm, -mm)
     V.pack_pieces(c, pieces, x0=14, y0=24, xmax=283, ymax=195) if hasattr(V, 'pack_pieces') else pack_pieces(c, pieces, x0=14, y0=24, xmax=283, ymax=195)
@@ -272,12 +272,154 @@ def build_camel(c, n, total):
     c.setFont('Helvetica-Bold', 8); c.drawRightString(287*mm, 8*mm, f'{n:02d} / {total}')
     c.showPage()
 
+# ---------- estrella de Belén (adorno 3D: 2 estrellas pegadas, sobre la construcción del adorno de estrella del usuario) ----------
+def star3d(c, cx, cy, R1=50, R2=22):
+    pts = star_pts(cx, cy, R1, R2, 5)                  # 10 puntos: pares = puntas, impares = valles
+    n = len(pts)
+    # solapas en las 5 aristas punta -> valle siguiente
+    for i in range(0, n, 2):
+        a, b = pts[i], pts[(i + 1) % n]
+        mx, my = (a[0] + b[0])/2 - cx, (a[1] + b[1])/2 - cy; m = math.hypot(mx, my) or 1
+        tab(c, a[0], a[1], b[0], b[1], mx/m, my/m, 7)
+    for i in range(0, n, 2):                            # facetas: izquierda clara, derecha oscura
+        O = pts[i]; Il = pts[(i - 1) % n]; Ir = pts[(i + 1) % n]
+        poly(c, [(cx, cy), O, Il], GOLD2); poly(c, [(cx, cy), O, Ir], C('E3A92E'))
+    poly(c, pts, None) if False else None
+    c.setStrokeColorRGB(0, 0, 0); c.setLineWidth(.4)
+    p = c.beginPath(); p.moveTo(*pts[0])
+    for q in pts[1:]: p.lineTo(*q)
+    p.close(); c.drawPath(p, stroke=1, fill=0)
+    for i in range(0, n, 2):
+        O = pts[i]
+        fold(c, cx, cy, O[0], O[1])                      # pliegue hacia afuera (punta)
+        V_ = pts[(i + 1) % n]; fold(c, cx, cy, V_[0], V_[1])    # pliegue hacia adentro (valle)
+        ux, uy = O[0] - cx, O[1] - cy; L = math.hypot(ux, uy); ux, uy = ux/L, uy/L
+        ell(c, cx + ux*L*.72, cy + uy*L*.72, 3.2, 3.2, WHITE, BLACK); ell(c, cx + ux*L*.72, cy + uy*L*.72, 1.2, 1.2, C('E5484D'))
+        ell(c, cx + ux*L*.5, cy + uy*L*.5, 1.4, 1.4, WHITE)
+    ell(c, cx, cy, 5, 5, WHITE, BLACK); ell(c, cx, cy, 2, 2, C('E5484D'))
+
+def build_star(c, n, total):
+    c.saveState(); c.translate(0, LH*mm); c.scale(mm, -mm)
+    star3d(c, 78, 104); star3d(c, 205, 104)
+    caption(c, 24, 26, 'Estrella 1 (frente)', 3.2, True); caption(c, 150, 26, 'Estrella 2 (dorso)', 3.2, True)
+    c.restoreState()
+    V.title(c, 'Estrella de Belén · hoja única', 'Cortá las 2 estrellas, doblá por las punteadas (hacia afuera en las puntas, hacia adentro en los valles), doblá las solapas hacia atrás, pegalas y apretalas juntas. Pegá un hilo para colgarla.')
+    c.setFont('Helvetica-Bold', 8); c.drawRightString(287*mm, 8*mm, f'{n:02d} / {total}'); c.showPage()
+
+# ---------- angelitos (adorno cónico, sobre la construcción del Papá Noel del adorno del usuario) ----------
+ANG = [
+    dict(name='Angelito 1 · el de la estrella', gown=C('FFFFFF'), trim=C('E8B84A'), sleeve=C('F3F6FA'), skin=C('F6C9A0'), hair=C('F2CB5A'), curly=False, wing=C('FFFFFF'), wing2=C('E8B84A'), hold='star'),
+    dict(name='Angelito 2 · el de la vela', gown=C('9ED6F2'), trim=C('FFFFFF'), sleeve=C('C6E8F8'), skin=C('A66E47'), hair=C('3A2416'), curly=True, wing=C('DFF3FC'), wing2=C('7FC3F2'), hold='candle'),
+]
+AR, ATH = 78.0, math.radians(200)
+
+def angel_outline(R=AR, th=ATH, hc=(0, -6), hr=16, steps=60):
+    d = lambda a: (math.sin(a), math.cos(a))
+    # cruce de la arista derecha con el disco de la cabeza
+    dr = d(th/2); dot = dr[0]*hc[0] + dr[1]*hc[1]; t = dot + math.sqrt(dot*dot + hr*hr - hc[0]**2 - hc[1]**2)
+    Pr = (t*dr[0], t*dr[1]); Pl = (-Pr[0], Pr[1])
+    pts = [Pr, (R*dr[0], R*dr[1])]
+    for k in range(1, steps):
+        a = th/2 - th*k/steps; pts.append((R*math.sin(a), R*math.cos(a)))
+    pts.append((-R*dr[0], R*dr[1])); pts.append(Pl)
+    a0 = math.atan2(Pl[1] - hc[1], Pl[0] - hc[0]); a1 = math.atan2(Pr[1] - hc[1], Pr[0] - hc[0]) + 2*math.pi
+    if a0 < 0: a0 += 2*math.pi
+    for k in range(1, steps):
+        a = a0 + (a1 - a0)*k/steps; pts.append((hc[0] + hr*math.cos(a), hc[1] + hr*math.sin(a)))
+    return pts, Pl, Pr
+
+def angel_sheet_art(c, ox, oy, k):
+    pts, Pl, Pr = angel_outline()
+    P = lambda q: (ox + q[0], oy + q[1])
+    out = [P(q) for q in pts]
+    # solapa de pegado en el borde izquierdo
+    th = ATH; dl = (-math.sin(th/2), math.cos(th/2)); nl = (-dl[1]*-1 if False else 0, 0)
+    ex0 = P((-14*math.sin(th/2)*-1*-1, 0)) if False else None
+    a0 = (ox + 18*dl[0], oy + 18*dl[1]); a1 = (ox + AR*dl[0], oy + AR*dl[1])
+    tab(c, a0[0], a0[1], a1[0], a1[1], 0.174, -0.985, 9)
+    # túnica (todo el contorno) y bajo-túnica
+    poly(c, out, k['gown']); stroke_poly(c, out, .5)
+    c.saveState(); p = c.beginPath(); p.moveTo(*out[0])
+    for q in out[1:]: p.lineTo(*q)
+    p.close(); c.clipPath(p, stroke=0, fill=0)
+    # ribete del ruedo y estrellitas
+    for rr, col in ((AR, k['trim']),):
+        pass
+    ring = [(ox + AR*math.sin(a), oy + AR*math.cos(a)) for a in [ATH/2 - ATH*i/60 for i in range(61)]]
+    ring2 = [(ox + (AR - 7)*math.sin(a), oy + (AR - 7)*math.cos(a)) for a in [-ATH/2 + ATH*i/60 for i in range(61)]]
+    poly(c, ring + ring2, k['trim'])
+    for i in range(14):
+        a = ATH/2 - ATH*(i + .5)/14; r = AR - 3.5
+        ell(c, ox + r*math.sin(a), oy + r*math.cos(a), 1.2, 1.2, WHITE if k['trim'] != WHITE else C('7FC3F2'))
+    for (rf, af) in ((.45, .1), (.55, -.22), (.62, .3), (.7, -.05), (.5, .38), (.78, .18), (.4, -.38), (.72, -.35)):
+        a = ATH*af*0.9; r = AR*rf
+        sx, sy = ox + r*math.sin(a), oy + r*math.cos(a)
+        st = star_pts(sx, sy, 2.6, 1.1, 5); poly(c, st, k['trim'] if k['trim'] != WHITE else C('7FC3F2'))
+    # mangas y manos al frente
+    for sgn in (-1, 1):
+        sl = [(ox + sgn*7, oy + 7), (ox + sgn*17, oy + 12), (ox + sgn*15, oy + 36), (ox + sgn*6, oy + 38), (ox + sgn*5, oy + 15)]
+        poly(c, sl, k['sleeve']); stroke_poly(c, sl, .3)
+        ell(c, ox + sgn*8.5, oy + 38.5, 3.1, 3.1, k['skin'], BLACK)
+    # objeto en las manos
+    if k['hold'] == 'star':
+        st = star_pts(ox, oy + 37, 9, 3.8, 5); poly(c, st, YEL); stroke_poly(c, st, .4)
+    else:
+        rect(c, ox - 2.2, oy + 34, 4.4, 10, C('FFF6DA')); c.setStrokeColorRGB(0, 0, 0); c.setLineWidth(.3); c.rect(ox - 2.2, oy + 34, 4.4, 10, stroke=1, fill=0)
+        poly(c, [(ox, oy + 28.5), (ox - 2.1, oy + 33.5), (ox + 2.1, oy + 33.5)], C('FFB02E'))
+        ell(c, ox, oy + 32.6, 3.8, 3.8, C('FFE08A')) if False else None
+    c.restoreState()
+    # aureola, cabeza, pelo y cara
+    c.saveState(); p = c.beginPath(); p.moveTo(ox - 40, oy - 40); p.lineTo(ox + 40, oy - 40); p.lineTo(ox + 40, oy + Pl[1]); p.lineTo(ox - 40, oy + Pl[1]); p.close(); c.clipPath(p, stroke=0, fill=0)
+    ell(c, ox, oy - 6, 16, 16, YEL, BLACK); ell(c, ox, oy - 6, 13.2, 13.2, k['gown'] if False else C('FFF3B8'))
+    c.restoreState()
+    ell(c, ox, oy - 4, 11.5, 12, k['skin'], BLACK)
+    if k['curly']:
+        for a in range(-80, 81, 20):
+            ell(c, ox + 12.5*math.sin(math.radians(a)), oy - 6 - 11*math.cos(math.radians(a)), 3.6, 3.6, k['hair'])
+        for sgn in (-1, 1): ell(c, ox + sgn*11, oy - 3, 3.4, 3.4, k['hair']); ell(c, ox + sgn*10, oy + 2, 3.0, 3.0, k['hair'])
+        ell(c, ox, oy - 14.5, 6, 3.2, k['hair'])
+    else:
+        hp = [(ox - 12, oy - 2), (ox - 11.5, oy - 12), (ox - 5, oy - 16.5), (ox + 5, oy - 16.5), (ox + 11.5, oy - 12), (ox + 12, oy - 2), (ox + 8.5, oy - 8.5), (ox + 3, oy - 11), (ox - 3, oy - 10.5), (ox - 8.5, oy - 8.5)]
+        poly(c, hp, k['hair']); stroke_poly(c, hp, .3)
+        for sgn in (-1, 1): ell(c, ox + sgn*11.6, oy + 1.5, 2.6, 4.5, k['hair'])
+    for sgn in (-1, 1):
+        ell(c, ox + sgn*4.2, oy - 3, 1.5, 2.0, C('2A1E1A')); ell(c, ox + sgn*4.2 + .5, oy - 3.7, .5, .5, WHITE)
+        ell(c, ox + sgn*7.2, oy + .6, 2.0, 1.2, C('F58FA0'))
+    arc_smile(c, ox, oy + 0.6, 3.0, C('7A3B2A'), .5)
+    return out
+
+def wings_piece(c, ox, oy, k):
+    """par de alas con solapa central; se pega en la espalda del cono"""
+    W = 54
+    tab(c, ox + W - 8, oy + 22, ox + W + 8, oy + 22, 0, 1, 9)
+    base = [(0, -4), (8, -22), (24, -34), (42, -38), (50, -34), (47, -26), (52, -24), (46, -16), (50, -12), (42, -6), (45, -1), (36, 4), (38, 10), (26, 12), (24, 18), (14, 16), (10, 20), (0, 14)]
+    for sgn in (-1, 1):
+        pts = [(ox + W + sgn*x, oy + 20 + y) for x, y in base]
+        poly(c, pts, k['wing']); stroke_poly(c, pts, .5)
+        # plumas: tramo interior de color y lineas de pluma
+        inner = [(ox + W + sgn*x*0.62, oy + 20 + y*0.8 - 1) for x, y in base]
+        poly(c, inner, k['wing2']); stroke_poly(c, inner, .25)
+        for (x, y) in ((47, -26), (46, -16), (42, -6), (36, 4), (26, 12), (14, 16)):
+            line(c, ox + W + sgn*2, oy + 20 + y*0.2, ox + W + sgn*x, oy + 20 + y, (0.45, 0.45, 0.5), .25)
+    return 2*W, 52
+
+def build_angels(c, first, total):
+    for i, k in enumerate(ANG):
+        c.saveState(); c.translate(0, LH*mm); c.scale(mm, -mm)
+        out = angel_sheet_art(c, 92, 50, k)
+        caption(c, 20, 18, k['name'], 4.0, True)
+        wings_piece(c, 178, 74, k)
+        caption(c, 178, 34, 'Alas (se pegan en la espalda)', 3.2, True)
+        c.restoreState()
+        V.title(c, f'{k["name"]} · hoja única', 'Cortá por la línea negra, poné pegamento en la solapa, enrollá en cono y pegá. Pegá las alas atrás y un hilo detrás de la cabeza para colgarlo. Imprimir al 100% en A4 apaisado.')
+        c.setFont('Helvetica-Bold', 8); c.drawRightString(287*mm, 8*mm, f'{first + i:02d} / {total}'); c.showPage()
+
 def cover(c):
     c.setFont('Helvetica-Bold', 24); c.drawString(20*mm, (LH - 28)*mm, 'Colección Reyes Magos · moldes de papel')
     c.setFont('Helvetica', 11)
     lines = ['Colección Mundo Papel · diseños originales (caras ilustradas con IA).',
              'Incluye: Melchor, Gaspar y Baltasar (cabeza cúbica, cuerpo con las proporciones del molde de ejemplo), corona 3D, barba para pegar,',
-             'manto, zapatos, 3 cofres de regalo grandes en hoja aparte, estrella de Belén con su base y camello.',
+             'manto, zapatos, 3 cofres de regalo grandes en hoja aparte, estrella de Belén (adorno 3D), 2 angelitos y camello.',
              '',
              'Cada Rey Mago: 2 o 3 hojas A4 apaisadas · 1) cabeza y brazos · 2) túnica (torso y piernas en una sola pieza) y accesorios · 3) si algo no entra, accesorios.',
              'Imprimir al 100% (sin ajustar a la página), en papel de 150 a 200 g.',
@@ -285,14 +427,14 @@ def cover(c):
              'Armado: cuerpo → cabeza → barba bajo el mentón → corona alrededor de la cabeza → manto en la espalda → cofre en las manos (hoja aparte).']
     for i, l in enumerate(lines): c.drawString(20*mm, (LH - 42 - i*7)*mm, l)
     c.setFont('Helvetica-Bold', 11)
-    for i, t in enumerate(['01  Melchor', '02  Gaspar', '03  Baltasar', '04  Cofres de regalo (hoja aparte)', '05  Estrella de Belén', '06  Camello']): c.drawString(22*mm, (LH - 110 - i*7)*mm, t)
+    for i, t in enumerate(['01  Melchor', '02  Gaspar', '03  Baltasar', '04  Cofres de regalo (hoja aparte)', '05  Estrella de Belén (adorno 3D)', '06  Angelito 1 (adorno cónico)', '07  Angelito 2 (adorno cónico)', '08  Camello']): c.drawString(22*mm, (LH - 110 - i*7)*mm, t)
     c.showPage()
 
 def build(path):
     c = canvas.Canvas(path, pagesize=(LW*mm, LH*mm)); c.setTitle('Colección Reyes Magos — moldes de papel'); c.setAuthor('Mundo Papel')
     cover(c)
-    for i, k in enumerate(KINGS, 1): build_king(c, k, i, 6)
-    build_chests(c, 4, 6); build_star(c, 5, 6); build_camel(c, 6, 6)
+    for i, k in enumerate(KINGS, 1): build_king(c, k, i, 8)
+    build_chests(c, 4, 8); build_star(c, 5, 8); build_angels(c, 6, 8); build_camel(c, 8, 8)
     c.save()
 
 if __name__ == '__main__':
