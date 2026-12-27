@@ -1,3 +1,7 @@
+## 2026-12-27 (landing v11)
+**Procesado:** HTML de la landing publicada (usuario); nada de RAW/
+**Cambios:** OUTPUTS/2026-12-27-landing-juguetes-de-papel-v11-reyes-magos.html guardado y enlazado en WIKI/index.md.
+
 ## 2026-12-27 (tarjeta Reyes Magos)
 **Procesado:** nada de RAW/
 **Cambios:** OUTPUTS/juguetes-de-papel/tarjetas/01-reyes-magos.jpg (provisoria, sin créditos: recorte de la base de la promo + cartel por código) para reemplazar 01-navidad.jpg; la tarjeta con estilo de catálogo (2 créditos, cotizada) quedó bloqueada por el límite diario de Higgsfield.
