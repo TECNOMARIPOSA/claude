@@ -1,3 +1,7 @@
+## 2026-12-27 (moldes Reyes Magos)
+**Procesado:** nada de RAW/
+**Cambios:** CREATIVOS/entregas/2026-12-24/juguetes-de-papel/REYES-MAGOS-ENTREGA/ (PDF de 10 páginas: 3 Reyes con corona 3D, barba, manto y cofre; estrella de Belén; camello). Caras IA en MOLDES-CAT02/caras3 (6 créditos).
+
 ## 2026-12-27 (regalo Reyes Magos)
 **Procesado:** nada de RAW/
 **Cambios:** OUTPUTS/juguetes-de-papel/reyes/ (imagen de la promo de Reyes Magos hasta el 6/1: base con IA 2 créditos + textos por código).
