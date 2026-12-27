@@ -1,3 +1,7 @@
+## 2026-12-27 (métricas del día)
+**Procesado:** datos parciales del 27/12 (usuario); nada de RAW/
+**Cambios:** historial con el 27/12 parcial (9 pagos iniciados, 1 compra, costo ≈ 8,2) y la comparación con el período sin Navidad.
+
 ## 2026-12-27 (landing v11)
 **Procesado:** HTML de la landing publicada (usuario); nada de RAW/
 **Cambios:** OUTPUTS/2026-12-27-landing-juguetes-de-papel-v11-reyes-magos.html guardado y enlazado en WIKI/index.md.
