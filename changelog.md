@@ -1,3 +1,7 @@
+## 2026-12-27 (tarjeta Reyes Magos)
+**Procesado:** nada de RAW/
+**Cambios:** OUTPUTS/juguetes-de-papel/tarjetas/01-reyes-magos.jpg (provisoria, sin créditos: recorte de la base de la promo + cartel por código) para reemplazar 01-navidad.jpg; la tarjeta con estilo de catálogo (2 créditos, cotizada) quedó bloqueada por el límite diario de Higgsfield.
+
 ## 2026-12-27 (Reyes Magos v3)
 **Procesado:** nada de RAW/
 **Cambios:** estrella de Belén como adorno 3D (2 estrellas) y 2 angelitos cónicos en REYES-MAGOS-ENTREGA/ (el PDF final se entrega cuando el usuario cierre las correcciones).
