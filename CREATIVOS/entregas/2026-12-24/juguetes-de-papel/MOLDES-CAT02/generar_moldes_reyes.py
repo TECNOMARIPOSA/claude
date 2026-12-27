@@ -298,12 +298,31 @@ def star3d(c, cx, cy, R1=50, R2=22):
         ell(c, cx + ux*L*.5, cy + uy*L*.5, 1.4, 1.4, WHITE)
     ell(c, cx, cy, 5, 5, WHITE, BLACK); ell(c, cx, cy, 2, 2, C('E5484D'))
 
+def star_tail(c, ox, oy, L=100, H=24):
+    """estela del cometa: franja curva que se afina; la raíz (a la derecha) lleva solapa para pegarla entre las 2 estrellas"""
+    N = 40
+    cl = lambda t: (ox + L*(1 - t), oy + H/2 + 5*math.sin(math.pi*t*.95))
+    hw = lambda t: 11*(1 - t)**.8 + .4
+    def band(f):
+        top = [(cl(t)[0], cl(t)[1] - hw(t)*f) for t in [i/N for i in range(N + 1)]]
+        bot = [(cl(t)[0], cl(t)[1] + hw(t)*f) for t in [i/N for i in range(N, -1, -1)]]
+        return top + bot
+    tab(c, ox + L, oy + H/2 - 9, ox + L, oy + H/2 + 9, 1, 0, 9)
+    poly(c, band(1.0), GOLD); stroke_poly(c, band(1.0), .5)
+    poly(c, band(.62), GOLD2)
+    poly(c, band(.28), C('FFF3B8'))
+    for t, r in ((.18, 1.3), (.35, 1.0), (.5, .8), (.66, .6)):
+        x, y = cl(t); st = star_pts(x, y - hw(t)*.45, r*1.6, r*.7, 4); poly(c, st, WHITE)
+    return L + 10, H + 6
+
 def build_star(c, n, total):
     c.saveState(); c.translate(0, LH*mm); c.scale(mm, -mm)
-    star3d(c, 78, 104); star3d(c, 205, 104)
+    star3d(c, 78, 96); star3d(c, 205, 96)
+    star_tail(c, 20, 166); star_tail(c, 150, 166)
+    caption(c, 20, 163, 'Estela (x2): pegalas espalda con espalda y ponelas entre las dos estrellas', 3.0, True)
     caption(c, 24, 26, 'Estrella 1 (frente)', 3.2, True); caption(c, 150, 26, 'Estrella 2 (dorso)', 3.2, True)
     c.restoreState()
-    V.title(c, 'Estrella de Belén · hoja única', 'Cortá las 2 estrellas, doblá por las punteadas (hacia afuera en las puntas, hacia adentro en los valles), doblá las solapas hacia atrás, pegalas y apretalas juntas. Pegá un hilo para colgarla.')
+    V.title(c, 'Estrella de Belén · hoja única', 'Cortá las 2 estrellas y las 2 estelas. Doblá por las punteadas (hacia afuera en las puntas, hacia adentro en los valles) y las solapas hacia atrás. Pegá las estelas entre sí y metelas entre las estrellas al pegarlas. Pegá un hilo para colgarla.')
     c.setFont('Helvetica-Bold', 8); c.drawRightString(287*mm, 8*mm, f'{n:02d} / {total}'); c.showPage()
 
 # ---------- angelitos (adorno cónico, sobre la construcción del Papá Noel del adorno del usuario) ----------
