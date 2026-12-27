@@ -1,3 +1,7 @@
+## 2026-12-27 (métricas 26/12 completas)
+**Procesado:** CSV del 26/12 completo (usuario); nada de RAW/
+**Cambios:** historial con el día completo (2 compras, CPA 5,83, finalización de pago 25 % tras sacar el regalo de Navidad).
+
 ## 2026-12-26 (métricas día por día)
 **Procesado:** 7 CSV de Meta (20–26/12) y presupuestos por día (usuario); nada de RAW/
 **Cambios:** historial con tabla diaria, neto ≈ +41 USD, atribución al día del clic y límites de gasto por conjunto desde el 26/12.
