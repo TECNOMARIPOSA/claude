@@ -41,7 +41,7 @@ button,input,select{font:inherit;text-transform:inherit}
 .abierto .sello{opacity:0}
 .pie{height:96px;margin-top:26px;display:flex;flex-direction:column;align-items:center}
 .abierto .pie{margin-top:80px}
-.pie span{letter-spacing:2px;font-size:12px}
+.pie span{font-weight:600;font-size:16px;letter-spacing:1px;color:#46464c}
 #ingresar{display:none}
 .abierto .pie span{display:none}
 .abierto #ingresar{display:inline-block;animation:aparece .6s 1.3s both}
@@ -102,6 +102,7 @@ dialog::backdrop{background:#0007}
 #hero h1{color:var(--rosa-osc);line-height:1.2}
 #hero h1 .nombre{width:68%}
 #hero h1 small{display:block;font:500 28px 'Cormorant Garamond',serif;letter-spacing:.35em;text-indent:.35em;margin-top:6px}
+#hero .num{font-family:'Crimson Text',serif}
 #hero .reloj{justify-content:center;gap:0;margin-top:22px}
 #hero .reloj div{position:relative;flex:1;min-width:0}
 #hero .reloj div+div::before{content:":";position:absolute;left:-4px;top:0;font-size:30px;line-height:1.4}
@@ -125,7 +126,7 @@ dialog::backdrop{background:#0007}
   <section id="hero">
     <div class="foto" id="fotoPortada"><i>❀</i>Foto de portada</div>
     <div class="datos">
-      <h1><span class="nombre" role="img" aria-label="Bianca"></span><small>MIS XV</small></h1>
+      <h1><span class="nombre" role="img" aria-label="Bianca"></span><small>MIS <span class="num">15</span></small></h1>
       <div class="reloj"><div><b id="d">–</b>días</div><div><b id="h">–</b>horas</div><div><b id="m">–</b>minutos</div><div><b id="s">–</b>segundos</div></div>
     </div>
   </section>
@@ -149,7 +150,7 @@ dialog::backdrop{background:#0007}
 
   <section>
     <svg class="ico" viewBox="0 0 48 48"><path d="M13 10h22l9 11-20 21L4 21zM4 21h40M17 21l7 21 7-21-7-11z"/></svg>
-    <h2>Dress code</h2><p>Elegante</p><hr><p>El color rosa se reserva<br>para la quinceañera</p>
+    <h2>Dress code</h2><p>Elegante</p><hr><p>El color rosa y plateado se reservan<br>para la quinceañera</p>
   </section>
 
   <section class="color">
@@ -163,12 +164,6 @@ dialog::backdrop{background:#0007}
   </section>
 
   <div class="carrusel" data-carrusel="1"></div>
-
-  <section>
-    <svg class="ico" viewBox="0 0 48 48"><rect x="5" y="13" width="38" height="28" rx="3"/><path d="M16 13l3-6h10l3 6"/><circle cx="24" cy="27" r="9"/></svg>
-    <h2>Quiero ver tus fotos</h2><p>Podés subir todas tus fotos del evento a mi álbum compartido</p>
-    <a class="btn" id="album" target="_blank" rel="noopener">Ir al álbum</a>
-  </section>
 
   <section class="color">
     <svg class="ico" viewBox="0 0 48 48"><path d="M7 20h34v22H7zM4 13h40v7H4zM24 13v29M24 13c-4-11-17-7-9 0M24 13c4-11 17-7 9 0"/></svg>
@@ -188,23 +183,22 @@ dialog::backdrop{background:#0007}
   <section class="color">
     <svg class="ico" viewBox="0 0 48 48"><path d="M5 11h38v27H5zM5 13l19 14 19-14"/></svg>
     <h2>Confirmá tu asistencia</h2><p id="limite"></p>
-    <button class="btn" data-abre="valor">Ver valor tarjeta</button>
     <form class="caja" id="rsvp">
       <label class="campo">Nombre y apellido *<input name="nombre" required></label>
       <label class="campo">Cantidad de personas<select name="cantidad"></select></label>
       <label class="campo">¿Venís?<select name="asiste"><option>¡Confirmo!</option><option>No podré asistir</option></select></label>
       <label class="campo">Requerimiento de alimentación<select name="menu"><option>Ninguno</option><option>Vegetariano</option><option>Vegano</option><option>Celíaco</option><option>Otro</option></select></label>
+      <label class="campo">Cantidad de personas con el requerimiento<select name="conMenu"></select></label>
       <label class="campo">Tus buenos deseos<input name="deseos"></label>
       <button class="btn">Confirmar</button>
     </form>
   </section>
 
   <section class="color hero" style="min-height:240px;margin-bottom:0"><h1><em>Te espero</em></h1></section>
-  <footer>Mis XV Bianca · 30.01.2027</footer>
+  <footer>Mis 15 Bianca · 30.01.2027</footer>
 </main>
 
 <dialog id="cuenta"><h2>Regalos</h2><p id="datosCuenta"></p><button class="btn" onclick="this.closest('dialog').close()">Cerrar</button></dialog>
-<dialog id="valor"><h2>Valor tarjeta</h2><p id="datosValor"></p><button class="btn" onclick="this.closest('dialog').close()">Cerrar</button></dialog>
 <dialog id="info"><p id="textoInfo"></p><button class="btn" onclick="this.closest('dialog').close()">Cerrar</button></dialog>
 <button id="musica" class="oculto" aria-label="Música">♪</button>
 
@@ -214,9 +208,7 @@ const DATOS = {
   fecha: "2027-01-30T21:00:00-03:00",
   mapa: "https://www.google.com/maps/place/La+Delfina/@-37.9290428,-57.7653073,19z/data=!3m1!4b1!4m6!3m5!1s0x95852eee9b8643bd:0x62c9eb9148abac74!8m2!3d-37.9290428!4d-57.7646636!16s%2Fg%2F11cs3gb7yz",
   whatsapp: "",          // ej. "5493510000000": recibe confirmaciones y canciones
-  album: "",             // link del álbum compartido
   alias: "",             // alias para regalos
-  adultos: "", menores: "",   // valor de la tarjeta, ej. "$30.000"
   limite: "",            // fecha límite para confirmar, ej. "10 de enero"
   musica: "cancion.mp3",  // archivo de la canción, junto a index.html en el repositorio
   muestra: false,       // true: marca las fotos como "Foto de muestra"
@@ -256,10 +248,7 @@ const tic = () => {
 tic(); setInterval(tic, 1000);
 
 $('#mapa').href = DATOS.mapa;
-if (DATOS.album) $('#album').href = DATOS.album;
-else $('#album').onclick = () => info('El álbum estará disponible pronto.');
 $('#datosCuenta').textContent = DATOS.alias ? 'Alias: ' + DATOS.alias : 'Alias a confirmar';
-$('#datosValor').textContent = DATOS.adultos ? `Adultos: ${DATOS.adultos} · Menores: ${DATOS.menores}` : 'Valor a confirmar';
 $('#limite').textContent = DATOS.limite ? 'Antes del ' + DATOS.limite : '';
 document.querySelectorAll('[data-abre]').forEach(b => b.onclick = () => $('#'+b.dataset.abre).showModal());
 if (DATOS.portada) { const f = $('#fotoPortada'); f.classList.add('con-foto'); f.style.backgroundImage = `url("${DATOS.portada}")`; f.textContent = ''; }
@@ -278,13 +267,14 @@ document.querySelectorAll('[data-carrusel]').forEach(c => {
 });
 
 $('[name=cantidad]').innerHTML = [...Array(10)].map((_,i) => `<option>${i+1}</option>`).join('');
+$('[name=conMenu]').innerHTML = [...Array(11)].map((_,i) => `<option>${i}</option>`).join('');
 const enviar = texto => DATOS.whatsapp
   ? Object.assign(document.createElement('a'), {href: `https://wa.me/${DATOS.whatsapp}?text=${encodeURIComponent(texto)}`, target: '_blank', rel: 'noopener'}).click()
   : info('Todavía no está cargado el WhatsApp para recibir respuestas.');
 $('#playlist').onsubmit = e => { e.preventDefault(); enviar('Canción para los XV de Bianca: ' + e.target.tema.value); };
 $('#rsvp').onsubmit = e => {
   e.preventDefault(); const f = e.target.elements;
-  enviar(`XV de Bianca\n${f.asiste.value}\nNombre: ${f.nombre.value}\nPersonas: ${f.cantidad.value}\nAlimentación: ${f.menu.value}\nMensaje: ${f.deseos.value}`);
+  enviar(`XV de Bianca\n${f.asiste.value}\nNombre: ${f.nombre.value}\nPersonas: ${f.cantidad.value}\nAlimentación: ${f.menu.value}\nPersonas con ese requerimiento: ${f.conMenu.value}\nMensaje: ${f.deseos.value}`);
 };
 
 let n = 0, ok = 0;
