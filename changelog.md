@@ -1,3 +1,7 @@
+## 2026-12-28 (informe UTM)
+**Procesado:** XLSX UTM de Impultienda (usuario); nada de RAW/
+**Cambios:** historial con órdenes reales por anuncio, ticket medio, bumps y tráfico de Audience Network.
+
 ## 2026-12-28 (tanda nueva)
 **Procesado:** nada de RAW/
 **Cambios:** historial con la tanda cargada por el usuario (REC_05 + VAL_03 + VAL_01); pendiente leer resultados al cierre.
