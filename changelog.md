@@ -1,3 +1,7 @@
+## 2026-12-28 (tanda nueva)
+**Procesado:** nada de RAW/
+**Cambios:** historial con la tanda cargada por el usuario (REC_05 + VAL_03 + VAL_01); pendiente leer resultados al cierre.
+
 ## 2026-12-28 (métricas 27/12 cerradas)
 **Procesado:** CSV de anuncios y de campaña del 27/12 (usuario); nada de RAW/
 **Cambios:** historial con el cierre del 27/12 (4 compras, CPA 2,81) y el acumulado.
