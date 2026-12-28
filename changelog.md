@@ -2,7 +2,7 @@
 
 ## 2026-12-28
 **Procesado:** ninguno de RAW/ (cambios a la tarjeta digital)
-**Cambios:** OUTPUTS/2026-12-22-tarjeta-xv-bianca/index.html — sobre con textura plateada brillante, tipografías según la imagen de referencia, tres carruseles con espacios para fotos, portada preparada para foto y link nuevo de «Cómo llegar».
+**Cambios:** OUTPUTS/2026-12-22-tarjeta-xv-bianca/index.html — sobre con textura plateada brillante, tipografías según la imagen de referencia, tres carruseles con espacios para fotos, portada preparada para foto y link nuevo de «Cómo llegar». Después: portada como la base, sello centrado y canción de YouTube al abrir el sobre.
 
 ## 2026-12-22
 **Procesado:** ninguno de RAW/ (pedido de tarjeta digital)
