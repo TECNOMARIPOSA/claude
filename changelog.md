@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-28
+**Procesado:** ninguno de RAW/ (cambios a la tarjeta digital)
+**Cambios:** OUTPUTS/2026-12-22-tarjeta-xv-bianca/index.html — sobre con textura plateada brillante, tipografías según la imagen de referencia, tres carruseles con espacios para fotos, portada preparada para foto y link nuevo de «Cómo llegar».
+
 ## 2026-12-22
 **Procesado:** ninguno de RAW/ (pedido de tarjeta digital)
 **Cambios:** OUTPUTS/2026-12-22-tarjeta-xv-bianca/index.html — invitación «Mis XV Bianca» (sábado 30/01/2027, Complejo La Delfina). Enlace en WIKI/index.md.
