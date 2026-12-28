@@ -1,3 +1,7 @@
+## 2026-12-28 (ventas de Impultienda)
+**Procesado:** XLSX de ventas 20–28/12 (usuario; sin guardar emails); nada de RAW/
+**Cambios:** historial con conciliación Meta vs tienda, medios de pago, toma de bumps y horarios de compra.
+
 ## 2026-12-28 (informe UTM)
 **Procesado:** XLSX UTM de Impultienda (usuario); nada de RAW/
 **Cambios:** historial con órdenes reales por anuncio, ticket medio, bumps y tráfico de Audience Network.
