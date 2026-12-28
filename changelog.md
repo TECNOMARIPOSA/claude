@@ -1,3 +1,7 @@
+## 2026-12-28 (métricas 27/12 cerradas)
+**Procesado:** CSV de anuncios y de campaña del 27/12 (usuario); nada de RAW/
+**Cambios:** historial con el cierre del 27/12 (4 compras, CPA 2,81) y el acumulado.
+
 ## 2026-12-27 (métricas del día)
 **Procesado:** datos parciales del 27/12 (usuario); nada de RAW/
 **Cambios:** historial con el 27/12 parcial (9 pagos iniciados, 1 compra, costo ≈ 8,2) y la comparación con el período sin Navidad.
