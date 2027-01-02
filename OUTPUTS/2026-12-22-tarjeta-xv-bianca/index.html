@@ -208,6 +208,7 @@ const DATOS = {
   fecha: "2027-01-30T21:00:00-03:00",
   mapa: "https://www.google.com/maps/place/La+Delfina/@-37.9290428,-57.7653073,19z/data=!3m1!4b1!4m6!3m5!1s0x95852eee9b8643bd:0x62c9eb9148abac74!8m2!3d-37.9290428!4d-57.7646636!16s%2Fg%2F11cs3gb7yz",
   whatsapp: "",          // ej. "5493510000000": recibe confirmaciones y canciones
+  planilla: "",         // URL de Google Apps Script: guarda las confirmaciones
   alias: "",             // alias para regalos
   limite: "",            // fecha límite para confirmar, ej. "10 de enero"
   musica: "cancion.mp3",  // archivo de la canción, junto a index.html en el repositorio
@@ -273,8 +274,18 @@ const enviar = texto => DATOS.whatsapp
   : info('Todavía no está cargado el WhatsApp para recibir respuestas.');
 $('#playlist').onsubmit = e => { e.preventDefault(); enviar('Canción para los XV de Bianca: ' + e.target.tema.value); };
 $('#rsvp').onsubmit = e => {
-  e.preventDefault(); const f = e.target.elements;
-  enviar(`XV de Bianca\n${f.asiste.value}\nNombre: ${f.nombre.value}\nPersonas: ${f.cantidad.value}\nAlimentación: ${f.menu.value}\nPersonas con ese requerimiento: ${f.conMenu.value}\nMensaje: ${f.deseos.value}`);
+  e.preventDefault(); const form = e.target, f = form.elements;
+  const datos = { nombre: f.nombre.value, asiste: f.asiste.value, personas: f.cantidad.value,
+    alimentacion: f.menu.value, conRequerimiento: f.conMenu.value, mensaje: f.deseos.value };
+  const texto = `XV de Bianca\n${datos.asiste}\nNombre: ${datos.nombre}\nPersonas: ${datos.personas}\nAlimentación: ${datos.alimentacion}\nPersonas con ese requerimiento: ${datos.conRequerimiento}\nMensaje: ${datos.mensaje}`;
+  if (!DATOS.planilla) return enviar(texto);
+  const boton = form.querySelector('button'); boton.disabled = true;
+  const guardado = fetch(DATOS.planilla, { method: 'POST', mode: 'no-cors', keepalive: true, body: new URLSearchParams(datos) });
+  if (DATOS.whatsapp) enviar(texto);
+  guardado
+    .then(() => { form.reset(); if (!DATOS.whatsapp) info('¡Gracias! Enviamos tu respuesta.'); })
+    .catch(() => info('No se pudo guardar tu respuesta. Revisá tu conexión y probá de nuevo.'))
+    .finally(() => boton.disabled = false);
 };
 
 let n = 0, ok = 0;
