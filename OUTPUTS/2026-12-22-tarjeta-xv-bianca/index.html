@@ -167,11 +167,6 @@ dialog::backdrop{background:#0007}
 
   <div class="carrusel" data-carrusel="1"></div>
 
-  <section class="color">
-    <svg class="ico" viewBox="0 0 48 48"><path d="M7 20h34v22H7zM4 13h40v7H4zM24 13v29M24 13c-4-11-17-7-9 0M24 13c4-11 17-7 9 0"/></svg>
-    <h2>Regalos</h2><p>Tu presencia será mi mejor regalo, pero si querés sumar tu toque especial te dejo mi cuenta</p>
-    <button class="btn" data-abre="cuenta">Ver cuenta</button>
-  </section>
   
 <!-- 
   <section id="trivia">
@@ -195,11 +190,15 @@ dialog::backdrop{background:#0007}
     </form>
   </section>
 
+  <section class="color">
+    <svg class="ico" viewBox="0 0 48 48"><path d="M7 20h34v22H7zM4 13h40v7H4zM24 13v29M24 13c-4-11-17-7-9 0M24 13c4-11 17-7 9 0"/></svg>
+    <h2>Regalos</h2><p>Tu presencia será mi mejor regalo, pero si querés sumar tu toque especial en el salón habrá una urna para que dejes tu presente</p>
+  </section>
+
   <section class="color hero" style="min-height:240px;margin-bottom:0"><h1><em>Te espero</em></h1></section>
   <footer>Mis 15 Bianca · 30.01.2027</footer>
 </main>
 
-<dialog id="cuenta"><h2>Regalos</h2><p id="datosCuenta"></p><button class="btn" onclick="this.closest('dialog').close()">Cerrar</button></dialog>
 <dialog id="info"><p id="textoInfo"></p><button class="btn" onclick="this.closest('dialog').close()">Cerrar</button></dialog>
 <button id="musica" class="oculto" aria-label="Música">♪</button>
 
@@ -210,7 +209,6 @@ const DATOS = {
   mapa: "https://www.google.com/maps/place/La+Delfina/@-37.9290428,-57.7653073,19z/data=!3m1!4b1!4m6!3m5!1s0x95852eee9b8643bd:0x62c9eb9148abac74!8m2!3d-37.9290428!4d-57.7646636!16s%2Fg%2F11cs3gb7yz",
   whatsapp: "5492233445279",          // ej. "5493510000000": recibe confirmaciones y canciones
   planilla: "",          // URL /exec de Google Apps Script: guarda las confirmaciones
-  alias: "",             // alias para regalos
   limite: "15 de enero",            // fecha límite para confirmar, ej. "10 de enero"
   musica: "cancion.mp3",  // archivo de la canción, junto a index.html en el repositorio
   muestra: false,       // true: marca las fotos como "Foto de muestra"
@@ -250,9 +248,7 @@ const tic = () => {
 tic(); setInterval(tic, 1000);
 
 $('#mapa').href = DATOS.mapa;
-$('#datosCuenta').textContent = DATOS.alias ? 'Alias: ' + DATOS.alias : 'Alias a confirmar';
 $('#limite').textContent = DATOS.limite ? 'Antes del ' + DATOS.limite : '';
-document.querySelectorAll('[data-abre]').forEach(b => b.onclick = () => $('#'+b.dataset.abre).showModal());
 if (DATOS.portada) { const f = $('#fotoPortada'); f.classList.add('con-foto'); f.style.backgroundImage = `url("${DATOS.portada}")`; f.textContent = ''; }
 if (DATOS.muestra) $('main').classList.add('muestra');
 document.querySelectorAll('[data-carrusel]').forEach(c => {
